@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     Configure, build, test and (optionally) package WinShun.
 
@@ -205,6 +205,115 @@ try {
             if ($asked.ExitCode -ne 64) { throw "The deployed WinShun.exe has the previews in it (exit code $($asked.ExitCode))." }
         }
         Write-Host "Deployed to $dist"
+
+        # Bundle official library plugins and a 1-click updater so users only download one ZIP and double-click.
+        $libPluginsSrc = Join-Path $root "build\$preset\library-plugins"
+        if (Test-Path -LiteralPath $libPluginsSrc) {
+            $bundlePluginsDst = Join-Path $dist '_all_plugins'
+            if (Test-Path -LiteralPath $bundlePluginsDst) { Remove-Item -LiteralPath $bundlePluginsDst -Recurse -Force }
+            Copy-Item -LiteralPath $libPluginsSrc -Destination $bundlePluginsDst -Recurse -Force
+        }
+
+        $cmdLauncher = "@echo off`r`npowershell.exe -NoProfile -ExecutionPolicy Bypass -File `"%~dp0_install.ps1`"`r`n"
+        [System.IO.File]::WriteAllText((Join-Path $dist '點我一鍵更新.cmd'), $cmdLauncher, [System.Text.Encoding]::ASCII)
+
+        $installPs1 = @'
+param(
+    [string] $UserLocalAppData = $env:LOCALAPPDATA,
+    [string] $TargetDir = ''
+)
+$ErrorActionPreference = 'Stop'
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+
+if (-not $TargetDir) {
+    $running = Get-Process -Name 'WinShun' -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($running -and $running.Path) {
+        $TargetDir = Split-Path -Parent $running.Path
+    } else {
+        $TargetDir = 'C:\Program Files\WinShun'
+    }
+}
+
+$isAdmin = ([Security.Principal.WindowsPrincipal] [Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+if (-not $isAdmin) {
+    Write-Host '正在請求系統管理員權限以更新主程式與索引服務...' -ForegroundColor Cyan
+    $argList = @(
+        '-NoProfile',
+        '-ExecutionPolicy', 'Bypass',
+        '-File', "`"$PSCommandPath`"",
+        '-UserLocalAppData', "`"$UserLocalAppData`"",
+        '-TargetDir', "`"$TargetDir`""
+    )
+    Start-Process -FilePath 'powershell.exe' -Verb RunAs -ArgumentList $argList
+    exit 0
+}
+
+try {
+    Write-Host "目標資料夾：$TargetDir" -ForegroundColor Cyan
+    $pluginsRoot = Join-Path $UserLocalAppData 'WinShun\plugins'
+
+    Write-Host '[1/4] 停止 WinShun 服務與相關處理程序...' -ForegroundColor Cyan
+    $svcs = @(Get-Service -Name 'WinShun', 'WinShunService' -ErrorAction SilentlyContinue)
+    foreach ($svc in $svcs) {
+        if ($svc.Status -ne 'Stopped') {
+            Stop-Service -Name $svc.Name -Force -ErrorAction SilentlyContinue
+            try { $svc.WaitForStatus('Stopped', [TimeSpan]::FromSeconds(10)) } catch {}
+        }
+    }
+
+    Get-Process -ErrorAction SilentlyContinue | Where-Object {
+        try {
+            $p = $_.Path
+            $p -and ($p.StartsWith($TargetDir, [System.StringComparison]::OrdinalIgnoreCase) -or ($pluginsRoot -and $p.StartsWith($pluginsRoot, [System.StringComparison]::OrdinalIgnoreCase)))
+        } catch { $false }
+    } | Stop-Process -Force -ErrorAction SilentlyContinue
+
+    foreach ($procName in @('WinShun', 'WinShunService', 'WinShunPluginHost', 'WinShunCaptureApp', 'WinShunExtract', 'WinShunMcp')) {
+        Get-Process -Name $procName -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+    }
+    Start-Sleep -Seconds 2
+
+    Write-Host '[2/4] 更新 WinShun 主程式...' -ForegroundColor Cyan
+    if (-not (Test-Path -LiteralPath $TargetDir)) {
+        New-Item -ItemType Directory -Path $TargetDir -Force | Out-Null
+    }
+    $skipNames = @('data', '_all_plugins', '_install.ps1', '點我一鍵更新.cmd')
+    Get-ChildItem -LiteralPath $scriptDir -Force | Where-Object { $skipNames -notcontains $_.Name } | ForEach-Object {
+        Copy-Item -LiteralPath $_.FullName -Destination $TargetDir -Recurse -Force
+    }
+
+    Write-Host '[3/4] 更新已安裝的官方外掛...' -ForegroundColor Cyan
+    $bundlePlugins = Join-Path $scriptDir '_all_plugins'
+    $updatedCount = 0
+    if ((Test-Path -LiteralPath $bundlePlugins) -and (Test-Path -LiteralPath $pluginsRoot)) {
+        foreach ($srcPlugin in Get-ChildItem -LiteralPath $bundlePlugins -Directory) {
+            $dstPlugin = Join-Path $pluginsRoot $srcPlugin.Name
+            if (Test-Path -LiteralPath $dstPlugin) {
+                Remove-Item -LiteralPath $dstPlugin -Recurse -Force
+                Copy-Item -LiteralPath $srcPlugin.FullName -Destination $dstPlugin -Recurse -Force
+                $updatedCount++
+                Write-Host "  已更新外掛：$($srcPlugin.Name)" -ForegroundColor Gray
+            }
+        }
+    }
+
+    Write-Host '[4/4] 重新啟動 WinShun 服務與主程式...' -ForegroundColor Cyan
+    foreach ($svc in $svcs) {
+        Start-Service -Name $svc.Name -ErrorAction SilentlyContinue
+    }
+    $exePath = Join-Path $TargetDir 'WinShun.exe'
+    if (Test-Path -LiteralPath $exePath) {
+        Start-Process -FilePath $exePath
+    }
+
+    Write-Host "`n完成！主程式與 $updatedCount 個已安裝外掛皆已更新至最新台灣繁體中文版。" -ForegroundColor Green
+} catch {
+    Write-Host "`n更新失敗：$($_.Exception.Message)" -ForegroundColor Red
+}
+
+Read-Host '按 Enter 鍵關閉視窗'
+'@
+        [System.IO.File]::WriteAllText((Join-Path $dist '_install.ps1'), $installPs1, [System.Text.UTF8Encoding]::new($true))
     }
 } finally {
     Pop-Location
