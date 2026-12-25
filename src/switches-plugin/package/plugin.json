@@ -1,31 +1,124 @@
 {
   "manifest": 1,
   "id": "winshun.switches",
-  "name": {"zh": "系统开关", "en": "System switches"},
+  "name": {
+    "zh": "系统开关",
+    "zh_TW": "系統開關",
+    "en": "System switches"
+  },
   "version": "1.5.0",
-  "description": {"zh": "在搜索结果里调整主题、音量、蓝牙和 WLAN、资源管理器选项，保持电脑唤醒，或关机、重启、睡眠", "en": "Change theme, volume, Bluetooth/WLAN, Explorer options and keep-awake from search results, or shut down, restart and sleep"},
+  "description": {
+    "zh": "在搜索结果里调整主题、音量、蓝牙和 WLAN、资源管理器选项，保持电脑唤醒，或关机、重启、睡眠",
+    "zh_TW": "在搜尋結果裡調整主題、音量、藍芽和 WLAN、檔案總管選項，保持電腦喚醒，或關機、重新啟動、睡眠",
+    "en": "Change theme, volume, Bluetooth/WLAN, Explorer options and keep-awake from search results, or shut down, restart and sleep"
+  },
   "author": "LingCore",
   "license": "MIT",
   "homepage": "https://github.com/LingCore/WinShun",
-  "runtime": {"mode": "resident", "program": "WinShunSwitches.exe", "start": "eager", "idleExitSec": 0, "timeoutMs": 15000, "memoryMB": 128},
-  "permissions": ["ui", "system:settings"],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunSwitches.exe",
+    "start": "eager",
+    "idleExitSec": 0,
+    "timeoutMs": 15000,
+    "memoryMB": 128
+  },
+  "permissions": [
+    "ui",
+    "system:settings"
+  ],
   "systemSwitches": true,
-  "commands": [{"id": "provider", "title": {"zh": "搜索中的系统开关", "en": "System switches in search"}}],
+  "commands": [
+    {
+      "id": "provider",
+      "title": {
+        "zh": "搜索中的系统开关",
+        "zh_TW": "搜尋中的系統開關",
+        "en": "System switches in search"
+      }
+    }
+  ],
   "settings": [
-    {"key": "powerCommands", "type": "bool", "default": true,
-     "title": {"zh": "搜索结果里的系统命令", "en": "System commands in search"},
-     "hint": {"zh": "关机、重启电脑、睡眠、休眠、锁定屏幕、注销、清空回收站；除锁屏外都会先让你确认", "en": "Shut down, restart, sleep, hibernate, lock screen, sign out and empty the Recycle Bin; all but lock ask first"}},
-    {"key": "keepAwakeOnStart", "type": "bool", "default": false,
-     "title": {"zh": "启动 Win顺 时自动保持唤醒", "en": "Keep awake when WinShun starts"},
-     "hint": {"zh": "每次启动 Win顺 自动开启保持唤醒，适合电源设置受限或长期不睡眠的电脑；运行中仍可随时手动关闭。笔记本请留意电量与散热", "en": "Start keep-awake automatically each time WinShun starts, for PCs with locked power settings or meant to stay awake; you can still turn it off anytime while running. Watch battery and heat on a laptop"}},
-    {"key": "keepAwakeScreen", "type": "bool", "default": true,
-     "title": {"zh": "保持唤醒时屏幕常亮", "en": "Keep the screen on while keeping awake"},
-     "hint": {"zh": "关掉后电脑照样不睡眠，屏幕按 Windows 的设置照常熄灭，适合下载、跑任务", "en": "Off: the computer still does not sleep, and the screen turns off as Windows has it; for downloads and background tasks"}},
-    {"key": "keepAwakeLidClosed", "type": "bool", "default": false,
-     "title": {"zh": "保持唤醒时合盖也不睡眠", "en": "Keep awake with the lid closed too"},
-     "hint": {"zh": "合上盖子照常运行，适合听歌、下载；结束后自动改回。装包前记得结束", "en": "The laptop keeps running with the lid closed, for music or downloads; put back when it ends. End it before packing the laptop away"}},
-    {"key": "volumeStep", "type": "choice", "default": "5", "options": ["1", "2", "5", "10"],
-     "title": {"zh": "音量每次调整", "en": "Volume step"},
-     "hint": {"zh": "在音量行按 Alt+← / Alt+→ 一次加减多少；键盘上的音量键一次是 2", "en": "How much Alt+← / Alt+→ on the volume row changes it by; the keyboard's volume keys change it by 2"}}
+    {
+      "key": "powerCommands",
+      "type": "bool",
+      "default": true,
+      "title": {
+        "zh": "搜索结果里的系统命令",
+        "zh_TW": "搜尋結果裡的系統命令",
+        "en": "System commands in search"
+      },
+      "hint": {
+        "zh": "关机、重启电脑、睡眠、休眠、锁定屏幕、注销、清空回收站；除锁屏外都会先让你确认",
+        "zh_TW": "關機、重新啟動電腦、睡眠、休眠、鎖定螢幕、登出、清空資源回收筒；除鎖定畫面外都會先讓你確認",
+        "en": "Shut down, restart, sleep, hibernate, lock screen, sign out and empty the Recycle Bin; all but lock ask first"
+      }
+    },
+    {
+      "key": "keepAwakeOnStart",
+      "type": "bool",
+      "default": false,
+      "title": {
+        "zh": "启动 Win顺 时自动保持唤醒",
+        "zh_TW": "啟動 Win順 時自動保持喚醒",
+        "en": "Keep awake when WinShun starts"
+      },
+      "hint": {
+        "zh": "每次启动 Win顺 自动开启保持唤醒，适合电源设置受限或长期不睡眠的电脑；运行中仍可随时手动关闭。笔记本请留意电量与散热",
+        "zh_TW": "每次啟動 Win順 自動開啟保持喚醒，適合電源設定受限或長期不睡眠的電腦；執行中仍可隨時手動關閉。筆電請留意電量與散熱",
+        "en": "Start keep-awake automatically each time WinShun starts, for PCs with locked power settings or meant to stay awake; you can still turn it off anytime while running. Watch battery and heat on a laptop"
+      }
+    },
+    {
+      "key": "keepAwakeScreen",
+      "type": "bool",
+      "default": true,
+      "title": {
+        "zh": "保持唤醒时屏幕常亮",
+        "zh_TW": "保持喚醒時螢幕常亮",
+        "en": "Keep the screen on while keeping awake"
+      },
+      "hint": {
+        "zh": "关掉后电脑照样不睡眠，屏幕按 Windows 的设置照常熄灭，适合下载、跑任务",
+        "zh_TW": "關掉後電腦照樣不睡眠，螢幕按 Windows 的設定照常熄滅，適合下載、跑任務",
+        "en": "Off: the computer still does not sleep, and the screen turns off as Windows has it; for downloads and background tasks"
+      }
+    },
+    {
+      "key": "keepAwakeLidClosed",
+      "type": "bool",
+      "default": false,
+      "title": {
+        "zh": "保持唤醒时合盖也不睡眠",
+        "zh_TW": "保持喚醒時合蓋也不睡眠",
+        "en": "Keep awake with the lid closed too"
+      },
+      "hint": {
+        "zh": "合上盖子照常运行，适合听歌、下载；结束后自动改回。装包前记得结束",
+        "zh_TW": "合上蓋子照常執行，適合聽歌、下載；結束後自動改回。裝包前記得結束",
+        "en": "The laptop keeps running with the lid closed, for music or downloads; put back when it ends. End it before packing the laptop away"
+      }
+    },
+    {
+      "key": "volumeStep",
+      "type": "choice",
+      "default": "5",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10"
+      ],
+      "title": {
+        "zh": "音量每次调整",
+        "zh_TW": "音量每次調整",
+        "en": "Volume step"
+      },
+      "hint": {
+        "zh": "在音量行按 Alt+← / Alt+→ 一次加减多少；键盘上的音量键一次是 2",
+        "zh_TW": "在音量行按 Alt+← / Alt+→ 一次加減多少；鍵盤上的音量鍵一次是 2",
+        "en": "How much Alt+← / Alt+→ on the volume row changes it by; the keyboard's volume keys change it by 2"
+      }
+    }
   ]
 }

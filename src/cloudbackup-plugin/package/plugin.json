@@ -1,32 +1,187 @@
 {
   "manifest": 1,
   "id": "winshun.cloudbackup",
-  "name": {"zh": "云备份", "en": "Cloud Backup"},
+  "name": {
+    "zh": "云备份",
+    "zh_TW": "雲端備份",
+    "en": "Cloud Backup"
+  },
   "version": "1.5.0",
-  "description": {"zh": "把 Win顺 的设置备份自动传到 WebDAV（坚果云、NAS 等）或 GitHub 私有仓库，几台电脑的收藏和设置也能通过它保持同步；输入 cloud 查看云端的备份，选内容恢复、存到本机或删除", "en": "Keeps Win顺's settings backup on a WebDAV server or in a private GitHub repository, and carries settings sync between your computers; type cloud to see the backups there, restore what you choose of one, save one to this PC or remove it"},
+  "description": {
+    "zh": "把 Win顺 的设置备份自动传到 WebDAV（坚果云、NAS 等）或 GitHub 私有仓库，几台电脑的收藏和设置也能通过它保持同步；输入 cloud 查看云端的备份，选内容恢复、存到本机或删除",
+    "zh_TW": "把 Win順 的設定備份自動傳到 WebDAV（堅果雲、NAS 等）或 GitHub 私有倉庫，幾臺電腦的收藏和設定也能透過它保持同步；輸入 cloud 檢視雲端的備份，選內容恢復、存到本機或刪除",
+    "en": "Keeps Win顺's settings backup on a WebDAV server or in a private GitHub repository, and carries settings sync between your computers; type cloud to see the backups there, restore what you choose of one, save one to this PC or remove it"
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",
   "minWinShun": "0.54.0",
-  "runtime": {"mode": "resident", "program": "WinShunCloudBackup.exe", "start": "eager", "timeoutMs": 5000, "idleExitSec": 0},
-  "permissions": ["winshun:backup", "network", "notifications", "files:write"],
-  "commands": [{
-    "id": "cloud",
-    "keyword": ["cloud", "云备份"],
-    "title": {"zh": "云备份", "en": "Cloud backup"},
-    "description": {"zh": "立即备份到云端；云端的备份可以恢复、存到本机或删除", "en": "Back up to the cloud now; restore a backup there, save it to this PC or remove it"},
-    "icon": "ph:cloud-arrow-up",
-    "hint": {"zh": "Enter 恢复 · Ctrl+Enter 存到本机 · Shift+Enter 删除", "en": "Enter restores · Ctrl+Enter saves · Shift+Enter removes"}
-  }],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunCloudBackup.exe",
+    "start": "eager",
+    "timeoutMs": 5000,
+    "idleExitSec": 0
+  },
+  "permissions": [
+    "winshun:backup",
+    "network",
+    "notifications",
+    "files:write"
+  ],
+  "commands": [
+    {
+      "id": "cloud",
+      "keyword": [
+        "cloud",
+        "云备份"
+      ],
+      "title": {
+        "zh": "云备份",
+        "zh_TW": "雲端備份",
+        "en": "Cloud backup"
+      },
+      "description": {
+        "zh": "立即备份到云端；云端的备份可以恢复、存到本机或删除",
+        "zh_TW": "立即備份到雲端；雲端的備份可以恢復、存到本機或刪除",
+        "en": "Back up to the cloud now; restore a backup there, save it to this PC or remove it"
+      },
+      "icon": "ph:cloud-arrow-up",
+      "hint": {
+        "zh": "Enter 恢复 · Ctrl+Enter 存到本机 · Shift+Enter 删除",
+        "zh_TW": "Enter 恢復 · Ctrl+Enter 存到本機 · Shift+Enter 刪除",
+        "en": "Enter restores · Ctrl+Enter saves · Shift+Enter removes"
+      }
+    }
+  ],
   "settings": [
-    {"key": "webdavUrl", "type": "text", "title": {"zh": "WebDAV 服务器地址", "en": "WebDAV server address"}, "hint": {"zh": "填 WebDAV 地址（坚果云填 https://dav.jianguoyun.com/dav/，AList/NAS 填带 /dav/ 的地址，也可直接写到具体文件夹）；不用 WebDAV 就留空", "en": "WebDAV server or folder URL (e.g. https://dav.example.com/dav/ or .../dav/WinShun); leave empty to not use WebDAV"}, "default": ""},
-    {"key": "webdavPath", "type": "text", "title": {"zh": "WebDAV 备份目录（可选）", "en": "WebDAV backup folder (optional)"}, "hint": {"zh": "拼在上面地址后面的子目录，如 WinShun 或 Backups/WinShun（多层不存在会自动建）；留空时直接用上面的地址（坚果云 /dav/ 根目录会自动放进 WinShun 子目录）", "en": "Subfolder appended to the address above, e.g. WinShun or Backups/WinShun (created automatically); leave empty to use the address as-is"}, "default": ""},
-    {"key": "webdavUser", "type": "text", "title": {"zh": "WebDAV 用户名", "en": "WebDAV user name"}, "default": ""},
-    {"key": "webdavPassword", "type": "password", "title": {"zh": "WebDAV 密码", "en": "WebDAV password"}, "hint": {"zh": "坚果云等要填“应用密码”。存在 Windows 凭据管理器里，不进设置文件；设了备份密码才加密后进备份", "en": "Some services want an app password. Kept in Windows Credential Manager, not in the settings file; in a backup only encrypted, once a backup password is set"}},
-    {"key": "githubRepo", "type": "text", "title": {"zh": "GitHub 私有仓库", "en": "Private GitHub repository"}, "hint": {"zh": "写成 用户名/仓库名，或贴仓库网址。必须是私有仓库，公开仓库不会上传；不用 GitHub 就留空", "en": "owner/name, or the repository's address. It must be private: nothing is uploaded to a public one. Leave empty to not use GitHub"}, "default": ""},
-    {"key": "githubToken", "type": "password", "title": {"zh": "GitHub 令牌", "en": "GitHub token"}, "hint": {"zh": "细粒度令牌只选这一个仓库，给 Contents 读写权限。存在 Windows 凭据管理器里", "en": "A fine-grained token for this repository only, with Contents: read and write. Kept in Windows Credential Manager"}},
-    {"key": "githubApi", "type": "text", "title": {"zh": "GitHub API 地址", "en": "GitHub API address"}, "hint": {"zh": "一般留空；GitHub Enterprise 填 https://你的服务器/api/v3", "en": "Usually empty; GitHub Enterprise: https://your-server/api/v3"}, "default": ""},
-    {"key": "automatic", "type": "bool", "title": {"zh": "自动备份", "en": "Back up automatically"}, "hint": {"zh": "启动两分钟后检查一次，之后每半小时一次；设置没变就不上传。关掉后只在输入 cloud 按 Enter 时备份", "en": "Checked two minutes after start and every half hour; nothing is uploaded while the settings are the same. Off: only when you type cloud and press Enter"}, "default": true},
-    {"key": "keep", "type": "number", "title": {"zh": "云端保留几份", "en": "Backups kept in the cloud"}, "hint": {"zh": "每台电脑各留这么多份，超出的旧备份会从云端删掉", "en": "For each computer; older ones are removed from the cloud"}, "default": 10}
+    {
+      "key": "webdavUrl",
+      "type": "text",
+      "title": {
+        "zh": "WebDAV 服务器地址",
+        "zh_TW": "WebDAV 伺服器地址",
+        "en": "WebDAV server address"
+      },
+      "hint": {
+        "zh": "填 WebDAV 地址（坚果云填 https://dav.jianguoyun.com/dav/，AList/NAS 填带 /dav/ 的地址，也可直接写到具体文件夹）；不用 WebDAV 就留空",
+        "zh_TW": "填 WebDAV 地址（堅果雲填 https://dav.jianguoyun.com/dav/，AList/NAS 填帶 /dav/ 的地址，也可直接寫到具體資料夾）；不用 WebDAV 就留空",
+        "en": "WebDAV server or folder URL (e.g. https://dav.example.com/dav/ or .../dav/WinShun); leave empty to not use WebDAV"
+      },
+      "default": ""
+    },
+    {
+      "key": "webdavPath",
+      "type": "text",
+      "title": {
+        "zh": "WebDAV 备份目录（可选）",
+        "zh_TW": "WebDAV 備份目錄（可選）",
+        "en": "WebDAV backup folder (optional)"
+      },
+      "hint": {
+        "zh": "拼在上面地址后面的子目录，如 WinShun 或 Backups/WinShun（多层不存在会自动建）；留空时直接用上面的地址（坚果云 /dav/ 根目录会自动放进 WinShun 子目录）",
+        "zh_TW": "拼在上面地址後面的子目錄，如 WinShun 或 Backups/WinShun（多層不存在會自動建）；留空時直接用上面的地址（堅果雲 /dav/ 根目錄會自動放進 WinShun 子目錄）",
+        "en": "Subfolder appended to the address above, e.g. WinShun or Backups/WinShun (created automatically); leave empty to use the address as-is"
+      },
+      "default": ""
+    },
+    {
+      "key": "webdavUser",
+      "type": "text",
+      "title": {
+        "zh": "WebDAV 用户名",
+        "zh_TW": "WebDAV 使用者名稱",
+        "en": "WebDAV user name"
+      },
+      "default": ""
+    },
+    {
+      "key": "webdavPassword",
+      "type": "password",
+      "title": {
+        "zh": "WebDAV 密码",
+        "zh_TW": "WebDAV 密碼",
+        "en": "WebDAV password"
+      },
+      "hint": {
+        "zh": "坚果云等要填“应用密码”。存在 Windows 凭据管理器里，不进设置文件；设了备份密码才加密后进备份",
+        "zh_TW": "堅果雲等要填「應用密碼」。存在 Windows 認證管理員裡，不進設定檔案；設了備份密碼才加密後進備份",
+        "en": "Some services want an app password. Kept in Windows Credential Manager, not in the settings file; in a backup only encrypted, once a backup password is set"
+      }
+    },
+    {
+      "key": "githubRepo",
+      "type": "text",
+      "title": {
+        "zh": "GitHub 私有仓库",
+        "zh_TW": "GitHub 私有倉庫",
+        "en": "Private GitHub repository"
+      },
+      "hint": {
+        "zh": "写成 用户名/仓库名，或贴仓库网址。必须是私有仓库，公开仓库不会上传；不用 GitHub 就留空",
+        "zh_TW": "寫成 使用者名稱/倉庫名，或貼倉庫網址。必須是私有倉庫，公開倉庫不會上傳；不用 GitHub 就留空",
+        "en": "owner/name, or the repository's address. It must be private: nothing is uploaded to a public one. Leave empty to not use GitHub"
+      },
+      "default": ""
+    },
+    {
+      "key": "githubToken",
+      "type": "password",
+      "title": {
+        "zh": "GitHub 令牌",
+        "zh_TW": "GitHub 令牌",
+        "en": "GitHub token"
+      },
+      "hint": {
+        "zh": "细粒度令牌只选这一个仓库，给 Contents 读写权限。存在 Windows 凭据管理器里",
+        "zh_TW": "細粒度令牌只選這一個倉庫，給 Contents 讀寫權限。存在 Windows 認證管理員裡",
+        "en": "A fine-grained token for this repository only, with Contents: read and write. Kept in Windows Credential Manager"
+      }
+    },
+    {
+      "key": "githubApi",
+      "type": "text",
+      "title": {
+        "zh": "GitHub API 地址",
+        "zh_TW": "GitHub API 地址",
+        "en": "GitHub API address"
+      },
+      "hint": {
+        "zh": "一般留空；GitHub Enterprise 填 https://你的服务器/api/v3",
+        "zh_TW": "一般留空；GitHub Enterprise 填 https://你的服务器/api/v3",
+        "en": "Usually empty; GitHub Enterprise: https://your-server/api/v3"
+      },
+      "default": ""
+    },
+    {
+      "key": "automatic",
+      "type": "bool",
+      "title": {
+        "zh": "自动备份",
+        "zh_TW": "自動備份",
+        "en": "Back up automatically"
+      },
+      "hint": {
+        "zh": "启动两分钟后检查一次，之后每半小时一次；设置没变就不上传。关掉后只在输入 cloud 按 Enter 时备份",
+        "zh_TW": "啟動兩分鐘後檢查一次，之後每半小時一次；設定沒變就不上傳。關掉後只在輸入 cloud 按 Enter 時備份",
+        "en": "Checked two minutes after start and every half hour; nothing is uploaded while the settings are the same. Off: only when you type cloud and press Enter"
+      },
+      "default": true
+    },
+    {
+      "key": "keep",
+      "type": "number",
+      "title": {
+        "zh": "云端保留几份",
+        "zh_TW": "雲端保留幾份",
+        "en": "Backups kept in the cloud"
+      },
+      "hint": {
+        "zh": "每台电脑各留这么多份，超出的旧备份会从云端删掉",
+        "zh_TW": "每臺電腦各留這麼多份，超出的舊備份會從雲端刪掉",
+        "en": "For each computer; older ones are removed from the cloud"
+      },
+      "default": 10
+    }
   ]
 }

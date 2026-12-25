@@ -358,11 +358,11 @@
     </message>
     <message>
         <source>按住组合键拖动移动窗口</source>
-        <translation>按住組合鍵拖動移動視窗</translation>
+        <translation>按住組合鍵拖曳移動視窗</translation>
     </message>
     <message>
         <source>按住组合键拖动调整窗口大小</source>
-        <translation>按住組合鍵拖動調整視窗大小</translation>
+        <translation>按住組合鍵拖曳調整視窗大小</translation>
     </message>
     <message>
         <source>修饰键</source>
@@ -425,7 +425,7 @@
     </message>
     <message>
         <source>按住组合键拖动指针下方的窗口（最大化窗口会先还原），按 Esc 取消；只点一下仍原样放行。与修饰键手势冲突时以此项优先，可在下方排除名单避开特定软件</source>
-        <translation>按住組合鍵拖動指標下方的視窗（最大化視窗會先還原），按 Esc 取消；只點一下仍原樣放行。與修飾鍵手勢衝突時以此項優先，可在下方排除名單避開特定軟體</translation>
+        <translation>按住組合鍵拖曳指標下方的視窗（最大化視窗會先還原），按 Esc 取消；只點一下仍原樣放行。與修飾鍵手勢衝突時以此項優先，可在下方排除名單避開特定軟體</translation>
     </message>
     <message>
         <source>按窗口九宫格分区缩放，按 Esc 恢复原大小；最大化或固定大小的窗口不动，只点一下仍原样放行</source>
@@ -445,7 +445,7 @@
     </message>
     <message>
         <source>将清除所有自定义手势、角落、屏幕边和滚轮规则，确定吗？</source>
-        <translation>將清除所有自定義手勢、角落、螢幕邊和滾輪規則，確定嗎？</translation>
+        <translation>將清除所有自訂手勢、角落、螢幕邊和滾輪規則，確定嗎？</translation>
     </message>
 </context>
 <context>
@@ -464,7 +464,7 @@
     </message>
     <message>
         <source>拖选或双击文字后弹出快捷操作条（含浏览器），点击别处或按任意键收起</source>
-        <translation>拖選或雙擊文字後彈出快捷操作條（含瀏覽器），點選別處或按任意鍵收起</translation>
+        <translation>拖選或按兩下文字後彈出快捷操作條（含瀏覽器），點選別處或按任意鍵收起</translation>
     </message>
     <message>
         <source>停用画手势、角落、屏幕边、滚轮和快捷键，原规则保留</source>
@@ -603,7 +603,7 @@
     </message>
     <message>
         <source>按住手势键画一下，松开选动作：横、竖、斜线 ↗ ↘、画圈 ↻ 都行</source>
-        <translation>按住手勢鍵畫一下，鬆開選動作：橫、豎、斜線 ↗ ↘、畫圈 ↻ 都行</translation>
+        <translation>按住手勢鍵畫一下，放開選動作：橫、豎、斜線 ↗ ↘、畫圈 ↻ 都行</translation>
     </message>
     <message>
         <source>再点另一个鼠标键，或按住 Ctrl、Alt、Shift 画，是另一个手势</source>
@@ -611,15 +611,15 @@
     </message>
     <message>
         <source>已记录组合键，松开后选它要做的事</source>
-        <translation>已記錄組合鍵，鬆開後選它要做的事</translation>
+        <translation>已記錄組合鍵，放開後選它要做的事</translation>
     </message>
     <message>
         <source>松开选动作，或再点另一个鼠标键组合</source>
-        <translation>鬆開選動作，或再點另一個滑鼠鍵組合</translation>
+        <translation>放開選動作，或再點另一個滑鼠鍵組合</translation>
     </message>
     <message>
         <source>拖动画出方向，或直接点另一个鼠标键组合</source>
-        <translation>拖動畫出方向，或直接點另一個滑鼠鍵組合</translation>
+        <translation>拖曳畫出方向，或直接點另一個滑鼠鍵組合</translation>
     </message>
 </context>
 <context>
@@ -797,7 +797,7 @@
     </message>
     <message>
         <source>常规</source>
-        <translation>常規</translation>
+        <translation>一般</translation>
     </message>
     <message>
         <source>鼠标手势</source>
@@ -809,7 +809,7 @@
     </message>
     <message>
         <source>手势已暂停，在“常规”里恢复</source>
-        <translation>手勢已暫停，在「常規」裡恢復</translation>
+        <translation>手勢已暫停，在「一般」裡恢復</translation>
     </message>
     <message>
         <source>“仅使用划词工具条”开着，这一页不起作用</source>
@@ -901,7 +901,7 @@
     </message>
     <message>
         <source>新建分组</source>
-        <translation>新建分組</translation>
+        <translation>新增分組</translation>
     </message>
     <message>
         <source>分组名，如 浏览器</source>
@@ -909,7 +909,7 @@
     </message>
     <message>
         <source>确定新建分组</source>
-        <translation>確定新建分組</translation>
+        <translation>確定新增分組</translation>
     </message>
     <message>
         <source>单个程序</source>
@@ -973,7 +973,7 @@
     </message>
     <message>
         <source>可以给同类程序新建分组统一设置手势，也可以给单个程序单独设置。先在左边新建分组或添加程序</source>
-        <translation>可以給同類程式新建分組統一設定手勢，也可以給單個程式單獨設定。先在左邊新建分組或新增程式</translation>
+        <translation>可以給同類程式新增分組統一設定手勢，也可以給單個程式單獨設定。先在左邊新增分組或新增程式</translation>
     </message>
 </context>
 <context>
@@ -1070,7 +1070,7 @@
     </message>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
 </context>
 </TS>

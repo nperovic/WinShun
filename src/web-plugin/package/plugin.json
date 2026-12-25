@@ -1,10 +1,18 @@
 {
   "manifest": 1,
   "id": "winshun.web",
-  "name": {"zh": "网页搜索", "en": "Web search"},
+  "name": {
+    "zh": "网页搜索",
+    "zh_TW": "網頁搜尋",
+    "en": "Web search"
+  },
   "version": "2.0.2",
   "minWinShun": "0.17.0",
-  "description": {"zh": "用关键词打开网站或搜索网页，可自定义网站、图标和搜索建议；不运行额外进程", "en": "Open or search sites by keyword, with custom sites, icons and suggestions; no extra process"},
+  "description": {
+    "zh": "用关键词打开网站或搜索网页，可自定义网站、图标和搜索建议；不运行额外进程",
+    "zh_TW": "用關鍵詞開啟網站或搜尋網頁，可自訂網站、圖示和搜尋建議；不執行額外處理程序",
+    "en": "Open or search sites by keyword, with custom sites, icons and suggestions; no extra process"
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",

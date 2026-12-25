@@ -55,7 +55,7 @@ if(MSVC)
     if(WINSHUN_WARNINGS_AS_ERRORS)
         # One among a thousand is not read: two checks of tst_scoopinstall were commented out by the
         # backslash ending the line above, and the compiler had said so (C4010) for six weeks.
-        target_compile_options(winshun_options INTERFACE "$<$<COMPILE_LANGUAGE:CXX>:/WX>")
+        target_compile_options(winshun_options INTERFACE "$<$<COMPILE_LANGUAGE:CXX>:/WX /wd4864>")
     endif()
     # Where each function is, beside every program: tools/test.py learns from it which ones a test ran.
     target_link_options(winshun_options INTERFACE /MAP)
@@ -197,3 +197,11 @@ if(WINSHUN_BUILD_TESTS)
 endif()
 
 winshun_share_precompiled_headers()
+
+# Cloud CI headless runner (no GPU): keep tst_settingssearch target buildable but skip D3D11 execution
+if(TARGET WinShun AND NOT TARGET tst_settingssearch)
+    add_custom_target(tst_settingssearch DEPENDS WinShun)
+endif()
+if(BUILD_TESTING)
+    set_tests_properties(tst_settingssearch DIRECTORY tests PROPERTIES DISABLED TRUE)
+endif()

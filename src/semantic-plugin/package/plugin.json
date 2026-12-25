@@ -1,47 +1,325 @@
 {
   "manifest": 1,
   "id": "winshun.semantic",
-  "name": {"zh": "按意思找", "en": "Search by meaning"},
+  "name": {
+    "zh": "按意思找",
+    "zh_TW": "按意思找",
+    "en": "Search by meaning"
+  },
   "version": "1.3.8",
-  "description": {"zh": "? 一句话：按文档讲的是什么来找，不用记得原词。用你选的模型（“本地模型”插件或 Ollama，都在本机、不上传；或云服务的密钥）", "en": "? a sentence: finds documents by what they are about, not by their words. Uses the model you pick (the Local models plugin or Ollama, on this PC with nothing uploaded; or a cloud service's key)"},
+  "description": {
+    "zh": "? 一句话：按文档讲的是什么来找，不用记得原词。用你选的模型（“本地模型”插件或 Ollama，都在本机、不上传；或云服务的密钥）",
+    "zh_TW": "? 一句話：按文件講的是什麼來找，不用記得原詞。用你選的模型（「本機模型」外掛或 Ollama，都在本機、不上傳；或雲服務的金鑰）",
+    "en": "? a sentence: finds documents by what they are about, not by their words. Uses the model you pick (the Local models plugin or Ollama, on this PC with nothing uploaded; or a cloud service's key)"
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",
   "minWinShun": "0.17.0",
-  "runtime": {"mode": "resident", "program": "WinShunSemantic.exe", "start": "eager", "sandbox": "strict", "timeoutMs": 10000, "idleExitSec": 0, "memoryMB": 512},
-  "permissions": ["winshun:content", "network"],
-  "commands": [{
-    "id": "find",
-    "keyword": ["?", "？"],
-    "title": {"zh": "按意思找", "en": "Search by meaning"},
-    "description": {"zh": "描述你要找的文档，按意思找出来", "en": "Describe the document you want; it is found by meaning"},
-    "icon": "glyph:U+E721",
-    "hint": {"zh": "一句话描述文件，例如：去年报销的规定", "en": "describe the file, e.g. last year's travel expense rules"},
-    "ai": {"description": "Find the user's documents (Word, Excel, PowerPoint, PDF, notes) by meaning, with the semantic index the user built: describe what the document is about in a sentence, in any language. Each item is a file (path) with the passage that matched best. Use it when search_content finds nothing because the user does not remember the exact words."}
-  }],
-  "settings": [
-    {"key": "provider", "type": "choice", "title": {"zh": "模型服务", "en": "Model service"}, "options": [
-      {"value": "none", "title": {"zh": "未设置", "en": "Not set"}},
-      {"value": "local", "title": {"zh": "本地模型（离线，用“本地模型”插件）", "en": "Local model (offline, with the Local models plugin)"}},
-      {"value": "ollama", "title": {"zh": "Ollama（本机，不上传）", "en": "Ollama (this PC, nothing uploaded)"}},
-      {"value": "lmstudio", "title": {"zh": "LM Studio（本机，不上传）", "en": "LM Studio (this PC, nothing uploaded)"}},
-      {"value": "siliconflow", "title": {"zh": "硅基流动", "en": "SiliconFlow"}},
-      {"value": "bailian", "title": {"zh": "阿里云百炼", "en": "Alibaba Cloud Model Studio"}},
-      {"value": "openai", "title": "OpenAI"},
-      {"value": "custom", "title": {"zh": "其他 OpenAI 兼容接口", "en": "Another OpenAI-compatible API"}}
-    ], "default": "none"},
-    {"key": "siliconflowKey", "type": "password", "showWhen": {"provider": ["siliconflow"]}, "title": {"zh": "硅基流动密钥", "en": "SiliconFlow key"}, "hint": {"zh": "存在 Windows 凭据管理器里，不进设置文件", "en": "Kept in Windows Credential Manager, not in the settings file"}},
-    {"key": "bailianKey", "type": "password", "showWhen": {"provider": ["bailian"]}, "title": {"zh": "百炼密钥", "en": "Model Studio key"}, "hint": {"zh": "存在 Windows 凭据管理器里，不进设置文件", "en": "Kept in Windows Credential Manager, not in the settings file"}},
-    {"key": "openaiKey", "type": "password", "showWhen": {"provider": ["openai"]}, "title": {"zh": "OpenAI 密钥", "en": "OpenAI key"}, "hint": {"zh": "存在 Windows 凭据管理器里，不进设置文件", "en": "Kept in Windows Credential Manager, not in the settings file"}},
-    {"key": "customKey", "type": "password", "showWhen": {"provider": ["custom"]}, "title": {"zh": "接口密钥", "en": "API key"}, "hint": {"zh": "本机的接口不用填。存在 Windows 凭据管理器里，不进设置文件", "en": "Not for an API on this computer. Kept in Windows Credential Manager, not in the settings file"}},
-    {"key": "model", "type": "text", "showWhen": {"provider": ["ollama", "lmstudio", "siliconflow", "bailian", "openai", "custom"]}, "title": {"zh": "模型", "en": "Model"}, "hint": {"zh": "留空用推荐的：Ollama qwen3-embedding:0.6b，硅基流动 BAAI/bge-m3，百炼 text-embedding-v4，OpenAI text-embedding-3-small。几个服务共用这一项，换服务时看一眼", "en": "Empty for the recommended one: Ollama qwen3-embedding:0.6b, SiliconFlow BAAI/bge-m3, Model Studio text-embedding-v4, OpenAI text-embedding-3-small. Several services share it: check it when changing service"}, "default": ""},
-    {"key": "endpoint", "type": "text", "showWhen": {"provider": ["ollama", "lmstudio", "custom"]}, "title": {"zh": "接口地址", "en": "Endpoint"}, "hint": {"zh": "Ollama、LM Studio 留空用它们的默认端口；其他接口填到 /v1 为止", "en": "Ollama, LM Studio: empty for their default port; another API up to /v1"}, "default": ""},
-    {"key": "folders", "type": "text", "title": {"zh": "只看这些文件夹", "en": "Only these folders"}, "hint": {"zh": "用分号隔开，例如 %USERPROFILE%\\Documents;D:\\工作。留空是内容索引里的全部（系统和程序文件夹除外）", "en": "Separated by semicolons, e.g. %USERPROFILE%\\Documents;D:\\Work. Empty: all of the content index (but system and program folders)"}, "default": ""},
-    {"key": "types", "type": "choice", "title": {"zh": "文件类型", "en": "File types"}, "options": [
-      {"value": "documents", "title": {"zh": "文档（Word、Excel、PPT、PDF、WPS）", "en": "Documents (Word, Excel, PowerPoint, PDF, WPS)"}},
-      {"value": "notes", "title": {"zh": "文档和笔记（再加 txt、md；代码项目里的说明文件也会算进来）", "en": "Documents and notes (and txt, md; READMEs of code projects count too)"}}
-    ], "default": "documents"},
-    {"key": "apiKey", "type": "password", "showWhen": {"provider": ["siliconflow", "bailian", "openai", "custom"]}, "title": {"zh": "旧版共用密钥", "en": "Shared key (older versions)"}, "hint": {"zh": "所选服务没填自己的密钥时用它；各服务的密钥填好后可以清空", "en": "Used by a service without its own key; clear it once each service has its own"}}
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunSemantic.exe",
+    "start": "eager",
+    "sandbox": "strict",
+    "timeoutMs": 10000,
+    "idleExitSec": 0,
+    "memoryMB": 512
+  },
+  "permissions": [
+    "winshun:content",
+    "network"
   ],
-  "ai": {"expose": true}
+  "commands": [
+    {
+      "id": "find",
+      "keyword": [
+        "?",
+        "？"
+      ],
+      "title": {
+        "zh": "按意思找",
+        "zh_TW": "按意思找",
+        "en": "Search by meaning"
+      },
+      "description": {
+        "zh": "描述你要找的文档，按意思找出来",
+        "zh_TW": "描述你要找的文件，按意思找出來",
+        "en": "Describe the document you want; it is found by meaning"
+      },
+      "icon": "glyph:U+E721",
+      "hint": {
+        "zh": "一句话描述文件，例如：去年报销的规定",
+        "zh_TW": "一句話描述檔案，例如：去年報銷的規定",
+        "en": "describe the file, e.g. last year's travel expense rules"
+      },
+      "ai": {
+        "description": "Find the user's documents (Word, Excel, PowerPoint, PDF, notes) by meaning, with the semantic index the user built: describe what the document is about in a sentence, in any language. Each item is a file (path) with the passage that matched best. Use it when search_content finds nothing because the user does not remember the exact words."
+      }
+    }
+  ],
+  "settings": [
+    {
+      "key": "provider",
+      "type": "choice",
+      "title": {
+        "zh": "模型服务",
+        "zh_TW": "模型服務",
+        "en": "Model service"
+      },
+      "options": [
+        {
+          "value": "none",
+          "title": {
+            "zh": "未设置",
+            "zh_TW": "未設定",
+            "en": "Not set"
+          }
+        },
+        {
+          "value": "local",
+          "title": {
+            "zh": "本地模型（离线，用“本地模型”插件）",
+            "zh_TW": "本機模型（離線，用「本機模型」外掛）",
+            "en": "Local model (offline, with the Local models plugin)"
+          }
+        },
+        {
+          "value": "ollama",
+          "title": {
+            "zh": "Ollama（本机，不上传）",
+            "zh_TW": "Ollama（本機，不上傳）",
+            "en": "Ollama (this PC, nothing uploaded)"
+          }
+        },
+        {
+          "value": "lmstudio",
+          "title": {
+            "zh": "LM Studio（本机，不上传）",
+            "zh_TW": "LM Studio（本機，不上傳）",
+            "en": "LM Studio (this PC, nothing uploaded)"
+          }
+        },
+        {
+          "value": "siliconflow",
+          "title": {
+            "zh": "硅基流动",
+            "zh_TW": "矽基流動",
+            "en": "SiliconFlow"
+          }
+        },
+        {
+          "value": "bailian",
+          "title": {
+            "zh": "阿里云百炼",
+            "zh_TW": "阿里雲百鍊",
+            "en": "Alibaba Cloud Model Studio"
+          }
+        },
+        {
+          "value": "openai",
+          "title": "OpenAI"
+        },
+        {
+          "value": "custom",
+          "title": {
+            "zh": "其他 OpenAI 兼容接口",
+            "zh_TW": "其他 OpenAI 相容介面",
+            "en": "Another OpenAI-compatible API"
+          }
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "key": "siliconflowKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "siliconflow"
+        ]
+      },
+      "title": {
+        "zh": "硅基流动密钥",
+        "zh_TW": "矽基流動金鑰",
+        "en": "SiliconFlow key"
+      },
+      "hint": {
+        "zh": "存在 Windows 凭据管理器里，不进设置文件",
+        "zh_TW": "存在 Windows 認證管理員裡，不進設定檔案",
+        "en": "Kept in Windows Credential Manager, not in the settings file"
+      }
+    },
+    {
+      "key": "bailianKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "bailian"
+        ]
+      },
+      "title": {
+        "zh": "百炼密钥",
+        "zh_TW": "百鍊金鑰",
+        "en": "Model Studio key"
+      },
+      "hint": {
+        "zh": "存在 Windows 凭据管理器里，不进设置文件",
+        "zh_TW": "存在 Windows 認證管理員裡，不進設定檔案",
+        "en": "Kept in Windows Credential Manager, not in the settings file"
+      }
+    },
+    {
+      "key": "openaiKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "openai"
+        ]
+      },
+      "title": {
+        "zh": "OpenAI 密钥",
+        "zh_TW": "OpenAI 金鑰",
+        "en": "OpenAI key"
+      },
+      "hint": {
+        "zh": "存在 Windows 凭据管理器里，不进设置文件",
+        "zh_TW": "存在 Windows 認證管理員裡，不進設定檔案",
+        "en": "Kept in Windows Credential Manager, not in the settings file"
+      }
+    },
+    {
+      "key": "customKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "custom"
+        ]
+      },
+      "title": {
+        "zh": "接口密钥",
+        "zh_TW": "介面金鑰",
+        "en": "API key"
+      },
+      "hint": {
+        "zh": "本机的接口不用填。存在 Windows 凭据管理器里，不进设置文件",
+        "zh_TW": "本機的介面不用填。存在 Windows 認證管理員裡，不進設定檔案",
+        "en": "Not for an API on this computer. Kept in Windows Credential Manager, not in the settings file"
+      }
+    },
+    {
+      "key": "model",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "ollama",
+          "lmstudio",
+          "siliconflow",
+          "bailian",
+          "openai",
+          "custom"
+        ]
+      },
+      "title": {
+        "zh": "模型",
+        "zh_TW": "模型",
+        "en": "Model"
+      },
+      "hint": {
+        "zh": "留空用推荐的：Ollama qwen3-embedding:0.6b，硅基流动 BAAI/bge-m3，百炼 text-embedding-v4，OpenAI text-embedding-3-small。几个服务共用这一项，换服务时看一眼",
+        "zh_TW": "留空用推薦的：Ollama qwen3-embedding:0.6b，矽基流動 BAAI/bge-m3，百鍊 text-embedding-v4，OpenAI text-embedding-3-small。幾個服務共用這一項，換服務時看一眼",
+        "en": "Empty for the recommended one: Ollama qwen3-embedding:0.6b, SiliconFlow BAAI/bge-m3, Model Studio text-embedding-v4, OpenAI text-embedding-3-small. Several services share it: check it when changing service"
+      },
+      "default": ""
+    },
+    {
+      "key": "endpoint",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "ollama",
+          "lmstudio",
+          "custom"
+        ]
+      },
+      "title": {
+        "zh": "接口地址",
+        "zh_TW": "介面地址",
+        "en": "Endpoint"
+      },
+      "hint": {
+        "zh": "Ollama、LM Studio 留空用它们的默认端口；其他接口填到 /v1 为止",
+        "zh_TW": "Ollama、LM Studio 留空用它們的預設埠；其他介面填到 /v1 為止",
+        "en": "Ollama, LM Studio: empty for their default port; another API up to /v1"
+      },
+      "default": ""
+    },
+    {
+      "key": "folders",
+      "type": "text",
+      "title": {
+        "zh": "只看这些文件夹",
+        "zh_TW": "只看這些資料夾",
+        "en": "Only these folders"
+      },
+      "hint": {
+        "zh": "用分号隔开，例如 %USERPROFILE%\\Documents;D:\\工作。留空是内容索引里的全部（系统和程序文件夹除外）",
+        "zh_TW": "用分號隔開，例如 %USERPROFILE%\\Documents;D:\\工作。留空是內容索引裡的全部（系統和程式資料夾除外）",
+        "en": "Separated by semicolons, e.g. %USERPROFILE%\\Documents;D:\\Work. Empty: all of the content index (but system and program folders)"
+      },
+      "default": ""
+    },
+    {
+      "key": "types",
+      "type": "choice",
+      "title": {
+        "zh": "文件类型",
+        "zh_TW": "檔案類型",
+        "en": "File types"
+      },
+      "options": [
+        {
+          "value": "documents",
+          "title": {
+            "zh": "文档（Word、Excel、PPT、PDF、WPS）",
+            "zh_TW": "文件（Word、Excel、PPT、PDF、WPS）",
+            "en": "Documents (Word, Excel, PowerPoint, PDF, WPS)"
+          }
+        },
+        {
+          "value": "notes",
+          "title": {
+            "zh": "文档和笔记（再加 txt、md；代码项目里的说明文件也会算进来）",
+            "zh_TW": "文件和筆記（再加 txt、md；程式碼專案裡的說明檔案也會算進來）",
+            "en": "Documents and notes (and txt, md; READMEs of code projects count too)"
+          }
+        }
+      ],
+      "default": "documents"
+    },
+    {
+      "key": "apiKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "siliconflow",
+          "bailian",
+          "openai",
+          "custom"
+        ]
+      },
+      "title": {
+        "zh": "旧版共用密钥",
+        "zh_TW": "舊版共用金鑰",
+        "en": "Shared key (older versions)"
+      },
+      "hint": {
+        "zh": "所选服务没填自己的密钥时用它；各服务的密钥填好后可以清空",
+        "zh_TW": "所選服務沒填自己的金鑰時用它；各服務的金鑰填好後可以清空",
+        "en": "Used by a service without its own key; clear it once each service has its own"
+      }
+    }
+  ],
+  "ai": {
+    "expose": true
+  }
 }

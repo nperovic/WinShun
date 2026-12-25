@@ -449,7 +449,7 @@
     </message>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
 </context>
 <context>

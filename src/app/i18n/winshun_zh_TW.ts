@@ -108,7 +108,7 @@
     </message>
     <message>
         <source>每次截屏前都会弹窗确认</source>
-        <translation>每次螢幕截圖前都會彈窗確認</translation>
+        <translation>每次螢幕截圖前都會跳出視窗確認</translation>
     </message>
     <message>
         <source>AI 每次要截屏，屏幕上都会弹出确认，写明是谁、截哪块屏幕；你点“允许”才截，拒绝或 30 秒不理就不截。截下的图不进剪贴板历史</source>
@@ -132,11 +132,11 @@
     </message>
     <message>
         <source>每次修改前弹窗确认，说明改什么和原因</source>
-        <translation>每次修改前彈窗確認，說明改什麼和原因</translation>
+        <translation>每次修改前跳出視窗確認，說明改什麼和原因</translation>
     </message>
     <message>
         <source>开机自启、索引方式、网站搜索等涉及安全的设置，无论选哪项都会先弹窗确认</source>
-        <translation>開機自啟、索引方式、網站搜尋等涉及安全的設定，無論選哪項都會先彈窗確認</translation>
+        <translation>開機自動啟動、索引方式、網站搜尋等涉及安全的設定，無論選哪項都會先跳出視窗確認</translation>
     </message>
     <message>
         <source>每次先问我</source>
@@ -199,7 +199,7 @@
     </message>
     <message>
         <source>点“连接”就写进那个客户端的配置（原文件先备份成 .bak）。装了的客户端才列出来。Claude Code 还可以“装 Skill”：让它在终端里用命令行 ws，比 MCP 更省上下文。</source>
-        <translation>點「連線」就寫進那個用戶端的配置（原檔案先備份成 .bak）。裝了的用戶端才列出來。Claude Code 還可以「裝 Skill」：讓它在終端機裡用命令列 ws，比 MCP 更省上下文。</translation>
+        <translation>點「連線」就寫進那個用戶端的設定檔（原檔案先備份成 .bak）。裝了的用戶端才列出來。Claude Code 還可以「裝 Skill」：讓它在終端機裡用命令列 ws，比 MCP 更省上下文。</translation>
     </message>
     <message>
         <source>连接;配置;MCP;AI;Skill;%1</source>
@@ -243,7 +243,7 @@
     </message>
     <message>
         <source>复制配置</source>
-        <translation>複製配置</translation>
+        <translation>複製設定</translation>
     </message>
     <message>
         <source>其他支持 MCP 的客户端</source>
@@ -432,7 +432,7 @@
     </message>
     <message>
         <source>悬停预览</source>
-        <translation>懸停預覽</translation>
+        <translation>游標預覽</translation>
     </message>
     <message>
         <source>显示行内按钮</source>
@@ -556,11 +556,11 @@
     </message>
     <message>
         <source>双击 Ctrl、Alt 或 Shift 打开</source>
-        <translation>雙擊 Ctrl、Alt 或 Shift 開啟</translation>
+        <translation>按兩下 Ctrl、Alt 或 Shift 開啟</translation>
     </message>
     <message>
         <source>双击哪个键</source>
-        <translation>雙擊哪個鍵</translation>
+        <translation>按兩下哪個鍵</translation>
     </message>
     <message>
         <source>用哪一边</source>
@@ -580,15 +580,15 @@
     </message>
     <message>
         <source>玩游戏时不响应双击 Ctrl、Alt 或 Shift</source>
-        <translation>玩遊戲時不響應雙擊 Ctrl、Alt 或 Shift</translation>
+        <translation>玩遊戲時不回應按兩下 Ctrl、Alt 或 Shift</translation>
     </message>
     <message>
         <source>任何程序全屏时都不响应双击 Ctrl、Alt 或 Shift</source>
-        <translation>任何程式全螢幕時都不響應雙擊 Ctrl、Alt 或 Shift</translation>
+        <translation>任何程式全螢幕時都不回應按兩下 Ctrl、Alt 或 Shift</translation>
     </message>
     <message>
         <source>在这些程序里不响应双击 Ctrl、Alt 或 Shift</source>
-        <translation>在這些程式裡不響應雙擊 Ctrl、Alt 或 Shift</translation>
+        <translation>在這些程式裡不回應按兩下 Ctrl、Alt 或 Shift</translation>
     </message>
     <message>
         <source>快捷键</source>
@@ -636,11 +636,11 @@
     </message>
     <message>
         <source>左键单击托盘图标</source>
-        <translation>左鍵單擊系統匣圖示</translation>
+        <translation>左鍵按一下系統匣圖示</translation>
     </message>
     <message>
         <source>中键单击托盘图标</source>
-        <translation>中鍵單擊系統匣圖示</translation>
+        <translation>中鍵按一下系統匣圖示</translation>
     </message>
     <message>
         <source>打开搜索框</source>
@@ -676,7 +676,7 @@
     </message>
     <message>
         <source>其他（自定义）</source>
-        <translation>其他（自定義）</translation>
+        <translation>其他（自訂）</translation>
     </message>
     <message>
         <source>其他文件管理器的命令</source>
@@ -716,7 +716,7 @@
     </message>
     <message>
         <source>双击空白处弹出文件夹菜单</source>
-        <translation>雙擊空白處彈出資料夾選單</translation>
+        <translation>按兩下空白處彈出資料夾選單</translation>
     </message>
     <message>
         <source>开</source>
@@ -732,11 +732,11 @@
     </message>
     <message>
         <source>在资源管理器的空白处双击</source>
-        <translation>在檔案總管的空白處雙擊</translation>
+        <translation>在檔案總管的空白處按兩下</translation>
     </message>
     <message>
         <source>在桌面的空白处双击</source>
-        <translation>在桌面的空白處雙擊</translation>
+        <translation>在桌面的空白處按兩下</translation>
     </message>
     <message>
         <source>菜单里列出收藏的文件夹</source>
@@ -908,23 +908,23 @@
     </message>
     <message>
         <source>悬停提示</source>
-        <translation>懸停提示</translation>
+        <translation>工具提示</translation>
     </message>
     <message>
         <source>悬停提示：界面与按钮</source>
-        <translation>懸停提示：介面與按鈕</translation>
+        <translation>工具提示：介面與按鈕</translation>
     </message>
     <message>
         <source>悬停提示：结果行操作</source>
-        <translation>懸停提示：結果行操作</translation>
+        <translation>工具提示：結果行操作</translation>
     </message>
     <message>
         <source>悬停提示：路径与详情</source>
-        <translation>懸停提示：路徑與詳情</translation>
+        <translation>工具提示：路徑與詳細資訊</translation>
     </message>
     <message>
         <source>显示哪些悬停提示</source>
-        <translation>顯示哪些懸停提示</translation>
+        <translation>顯示哪些工具提示</translation>
     </message>
     <message>
         <source>记住辅助窗口大小</source>
@@ -1012,7 +1012,7 @@
     </message>
     <message>
         <source>对话框常用位置列出收藏夹</source>
-        <translation>對話方塊常用位置列出收藏夾</translation>
+        <translation>對話方塊常用位置列出最愛</translation>
     </message>
     <message>
         <source>对话框常用位置列出最近使用的文件夹</source>
@@ -1168,11 +1168,11 @@
     </message>
     <message>
         <source>双击打开结果</source>
-        <translation>雙擊開啟結果</translation>
+        <translation>按兩下開啟結果</translation>
     </message>
     <message>
         <source>单击预览</source>
-        <translation>單擊預覽</translation>
+        <translation>按一下預覽</translation>
     </message>
     <message>
         <source>默认使用系统右键菜单</source>
@@ -1272,7 +1272,7 @@
     </message>
     <message>
         <source>Windows 终端（默认配置）</source>
-        <translation>Windows 終端機（預設配置）</translation>
+        <translation>Windows 終端機（預設設定檔）</translation>
     </message>
     <message>
         <source>Git Bash</source>
@@ -1284,11 +1284,11 @@
     </message>
     <message>
         <source>自定义命令</source>
-        <translation>自定義命令</translation>
+        <translation>自訂命令</translation>
     </message>
     <message>
         <source>自定义终端命令</source>
-        <translation>自定義終端機命令</translation>
+        <translation>自訂終端機命令</translation>
     </message>
     <message>
         <source>回到上次的位置</source>
@@ -1416,7 +1416,7 @@
     </message>
     <message>
         <source>单击一条时</source>
-        <translation>單擊一條時</translation>
+        <translation>按一下一條時</translation>
     </message>
     <message>
         <source>仅选中</source>
@@ -1524,11 +1524,11 @@
     </message>
     <message>
         <source>双击按键打开</source>
-        <translation>雙擊按鍵開啟</translation>
+        <translation>按兩下按鍵開啟</translation>
     </message>
     <message>
         <source>按住连按快捷键，松开粘贴</source>
-        <translation>按住連按快捷鍵，鬆開貼上</translation>
+        <translation>按住連按快捷鍵，放開貼上</translation>
     </message>
     <message>
         <source>粘贴到以管理员身份运行的程序</source>
@@ -1662,11 +1662,11 @@
     </message>
     <message>
         <source>常规</source>
-        <translation>常規</translation>
+        <translation>一般</translation>
     </message>
     <message>
         <source>快捷键与双击 Ctrl、Alt 或 Shift</source>
-        <translation>快捷鍵與雙擊 Ctrl、Alt 或 Shift</translation>
+        <translation>快捷鍵與按兩下 Ctrl、Alt 或 Shift</translation>
     </message>
     <message>
         <source>任务栏</source>
@@ -1694,7 +1694,7 @@
     </message>
     <message>
         <source>收藏夹</source>
-        <translation>收藏夾</translation>
+        <translation>最愛</translation>
     </message>
     <message>
         <source>剪贴板</source>
@@ -1746,7 +1746,7 @@
     </message>
     <message>
         <source>用鼠标左键双击打开文件夹菜单</source>
-        <translation>用滑鼠左鍵雙擊開啟資料夾選單</translation>
+        <translation>用滑鼠左鍵按兩下開啟資料夾選單</translation>
     </message>
     <message>
         <source>同时用中键打开文件夹菜单</source>
@@ -1774,27 +1774,27 @@
     </message>
     <message>
         <source>收藏夹里显示的类型</source>
-        <translation>收藏夾裡顯示的類型</translation>
+        <translation>最愛裡顯示的類型</translation>
     </message>
     <message>
         <source>文件夹菜单的收藏夹显示文件夹</source>
-        <translation>資料夾選單的收藏夾顯示資料夾</translation>
+        <translation>資料夾選單的最愛顯示資料夾</translation>
     </message>
     <message>
         <source>文件夹菜单的收藏夹显示文件</source>
-        <translation>資料夾選單的收藏夾顯示檔案</translation>
+        <translation>資料夾選單的最愛顯示檔案</translation>
     </message>
     <message>
         <source>文件夹菜单的收藏夹显示应用</source>
-        <translation>資料夾選單的收藏夾顯示應用</translation>
+        <translation>資料夾選單的最愛顯示應用</translation>
     </message>
     <message>
         <source>文件夹菜单的收藏夹显示系统设置</source>
-        <translation>資料夾選單的收藏夾顯示系統設定</translation>
+        <translation>資料夾選單的最愛顯示系統設定</translation>
     </message>
     <message>
         <source>文件夹菜单的收藏夹显示自定义命令</source>
-        <translation>資料夾選單的收藏夾顯示自定義命令</translation>
+        <translation>資料夾選單的最愛顯示自訂命令</translation>
     </message>
     <message>
         <source>文件夹菜单里展开收藏的应用</source>
@@ -1802,7 +1802,7 @@
     </message>
     <message>
         <source>收藏夹显示方式</source>
-        <translation>收藏夾顯示方式</translation>
+        <translation>最愛顯示方式</translation>
     </message>
     <message>
         <source>最近的文件夹显示方式</source>
@@ -1862,7 +1862,7 @@
     </message>
     <message>
         <source>全屏时不响应剪贴板快捷键</source>
-        <translation>全螢幕時不響應剪貼簿快捷鍵</translation>
+        <translation>全螢幕時不回應剪貼簿快捷鍵</translation>
     </message>
     <message>
         <source>粘贴为纯文本的快捷键</source>
@@ -1922,7 +1922,7 @@
     </message>
     <message>
         <source>在 Arke 的空白处双击</source>
-        <translation>在 Arke 的空白處雙擊</translation>
+        <translation>在 Arke 的空白處按兩下</translation>
     </message>
     <message>
         <source>鼠标停在对话框旁的搜索框上就展开列表</source>
@@ -1976,11 +1976,11 @@
     <name>AppsGrid</name>
     <message>
         <source>从收藏夹移除</source>
-        <translation>從收藏夾移除</translation>
+        <translation>從最愛移除</translation>
     </message>
     <message>
         <source>加入收藏夹</source>
-        <translation>加入收藏夾</translation>
+        <translation>加入最愛</translation>
     </message>
     <message>
         <source>%1，在托盘里</source>
@@ -2083,11 +2083,11 @@
     </message>
     <message>
         <source>滚轮缩放 · Alt+滚轮 滚动 · 双击原尺寸 · Esc 关闭</source>
-        <translation>滾輪縮放 · Alt+滾輪 捲動 · 雙擊原尺寸 · Esc 關閉</translation>
+        <translation>滾輪縮放 · Alt+滾輪 捲動 · 按兩下原尺寸 · Esc 關閉</translation>
     </message>
     <message>
         <source>滚轮 / Ctrl+± 缩放 · 双击原尺寸 · Esc 关闭</source>
-        <translation>滾輪 / Ctrl+± 縮放 · 雙擊原尺寸 · Esc 關閉</translation>
+        <translation>滾輪 / Ctrl+± 縮放 · 按兩下原尺寸 · Esc 關閉</translation>
     </message>
     <message>
         <source>关闭</source>
@@ -2211,7 +2211,7 @@
     </message>
     <message>
         <source>拖动调整顺序</source>
-        <translation>拖動調整順序</translation>
+        <translation>拖曳調整順序</translation>
     </message>
     <message>
         <source>预览</source>
@@ -2309,7 +2309,7 @@
     </message>
     <message>
         <source>固定的始终排在最前（可拖动调整顺序）。点一下改为平时按时间</source>
-        <translation>固定的始終排在最前（可拖動調整順序）。點一下改為平時按時間</translation>
+        <translation>固定的始終排在最前（可拖曳調整順序）。點一下改為平時按時間</translation>
     </message>
     <message>
         <source>平时按时间，搜索时固定优先。点一下让平时也固定排在最前</source>
@@ -2317,7 +2317,7 @@
     </message>
     <message>
         <source>新建分组：放进分组的内容不会过期</source>
-        <translation>新建分組：放進分組的內容不會過期</translation>
+        <translation>新增分組：放進分組的內容不會過期</translation>
     </message>
     <message>
         <source>不用颜色</source>
@@ -2387,7 +2387,7 @@
     </message>
     <message>
         <source>松开粘贴</source>
-        <translation>鬆開貼上</translation>
+        <translation>放開貼上</translation>
     </message>
     <message>
         <source>取消</source>
@@ -2551,7 +2551,7 @@
     </message>
     <message>
         <source>选择左侧文件查看详情</source>
-        <translation>選擇左側檔案檢視詳情</translation>
+        <translation>選擇左側檔案檢視詳細資訊</translation>
     </message>
 </context>
 <context>
@@ -2753,7 +2753,7 @@
     </message>
     <message>
         <source>内容详情</source>
-        <translation>內容詳情</translation>
+        <translation>詳細內容</translation>
     </message>
     <message>
         <source>打开</source>
@@ -2769,7 +2769,7 @@
     </message>
     <message>
         <source>收起内容详情</source>
-        <translation>收起內容詳情</translation>
+        <translation>收起詳細內容</translation>
     </message>
     <message>
         <source>摘要</source>
@@ -2945,7 +2945,7 @@
     </message>
     <message>
         <source>选择左侧文件查看详情</source>
-        <translation>選擇左側檔案檢視詳情</translation>
+        <translation>選擇左側檔案檢視詳細資訊</translation>
     </message>
 </context>
 <context>
@@ -3222,7 +3222,7 @@
     </message>
     <message>
         <source>Win顺 正以另一个账户的管理员身份运行，收藏圆盘无法使用。请用你自己的账户运行 Win顺。</source>
-        <translation>Win順 正以另一個賬戶的系統管理員身份執行，收藏圓盤無法使用。請用你自己的賬戶執行 Win順。</translation>
+        <translation>Win順 正以另一個帳戶的系統管理員身份執行，收藏圓盤無法使用。請用你自己的帳戶執行 Win順。</translation>
     </message>
     <message>
         <source>Windows 没有让圆盘以普通权限启动（错误 %1）。Win顺 会自动再试，也可以点此马上重试。</source>
@@ -3234,7 +3234,7 @@
     </message>
     <message>
         <source>圆盘启动后一直没有响应。Win顺 会自动再试，也可以点此马上重试。</source>
-        <translation>圓盤啟動後一直沒有響應。Win順 會自動再試，也可以點此馬上重試。</translation>
+        <translation>圓盤啟動後一直沒有回應。Win順 會自動再試，也可以點此馬上重試。</translation>
     </message>
 </context>
 <context>
@@ -3299,7 +3299,7 @@
     </message>
     <message>
         <source>自定义图标已随收藏保存，移动或删除原文件也不受影响</source>
-        <translation>自定義圖示已隨收藏儲存，移動或刪除原檔案也不受影響</translation>
+        <translation>自訂圖示已隨收藏儲存，移動或刪除原檔案也不受影響</translation>
     </message>
     <message>
         <source>自动使用程序图标；也可选择 PNG、ICO、SVG，或从其他程序、快捷方式提取</source>
@@ -3431,7 +3431,7 @@
     </message>
     <message>
         <source>例如：新建文件夹</source>
-        <translation>例如：新建資料夾</translation>
+        <translation>例如：新增資料夾</translation>
     </message>
     <message>
         <source>只输入它，按 Enter 执行</source>
@@ -3471,7 +3471,7 @@
     </message>
     <message>
         <source>新建分组</source>
-        <translation>新建分組</translation>
+        <translation>新增分組</translation>
     </message>
     <message>
         <source>分组名称，如：工作</source>
@@ -3487,7 +3487,7 @@
     </message>
     <message>
         <source>从浏览器地址栏复制过来即可，只写域名也行</source>
-        <translation>從瀏覽器位址列複製過來即可，只寫域名也行</translation>
+        <translation>從瀏覽器位址列複製過來即可，只寫網域也行</translation>
     </message>
     <message>
         <source>不填就用网页标题</source>
@@ -3533,7 +3533,7 @@
     </message>
     <message>
         <source>这个分组还没有收藏，可拖动图标到分组名，或点右侧 + 添加</source>
-        <translation>這個分組還沒有收藏，可拖動圖示到分組名，或點右側 + 新增</translation>
+        <translation>這個分組還沒有收藏，可拖曳圖示到分組名，或點右側 + 新增</translation>
     </message>
 </context>
 <context>
@@ -3556,11 +3556,11 @@
     </message>
     <message>
         <source>在文件上按住左键（不用拖动），再按数字 1 左边那个键（一般是 `，中文输入法下是 ·），或点一下鼠标中键。朝文件夹的方向拖，松开就放进去：同一个盘里移动，到别的盘复制，按住 Ctrl 复制、按住 Shift 移动。拖到“收藏”上，就把它们加进收藏（都已收藏时是取消收藏）</source>
-        <translation>在檔案上按住左鍵（不用拖動），再按數字 1 左邊那個鍵（一般是 `，中文輸入法下是 ·），或點一下滑鼠中鍵。朝資料夾的方向拖，鬆開就放進去：同一個盤裡移動，到別的盤複製，按住 Ctrl 複製、按住 Shift 移動。拖到「收藏」上，就把它們加進收藏（都已收藏時是取消收藏）</translation>
+        <translation>在檔案上按住左鍵（不用拖曳），再按數字 1 左邊那個鍵（一般是 `，中文輸入法下是 ·），或點一下滑鼠中鍵。朝資料夾的方向拖，放開就放進去：同一個盤裡移動，到別的盤複製，按住 Ctrl 複製、按住 Shift 移動。拖到「收藏」上，就把它們加進收藏（都已收藏時是取消收藏）</translation>
     </message>
     <message>
         <source>拖放;拖动;拖拽;圆盘;按键;中键;移动;复制;收藏;drag;drop;pie;key;middle;favorite</source>
-        <translation>拖放;拖動;拖拽;圓盤;按鍵;中鍵;移動;複製;收藏;drag;drop;pie;key;middle;favorite</translation>
+        <translation>拖放;拖曳;拖拽;圓盤;按鍵;中鍵;移動;複製;收藏;drag;drop;pie;key;middle;favorite</translation>
     </message>
     <message>
         <source>文件夹快捷菜单中的收藏</source>
@@ -3572,7 +3572,7 @@
     </message>
     <message>
         <source>菜单里未勾选“收藏夹”；可在此设置显示类型、展开方式与菜单操作</source>
-        <translation>選單裡未勾選「收藏夾」；可在此設定顯示類型、展開方式與選單操作</translation>
+        <translation>選單裡未勾選「最愛」；可在此設定顯示類型、展開方式與選單操作</translation>
     </message>
     <message>
         <source>二级菜单</source>
@@ -3704,11 +3704,11 @@
     </message>
     <message>
         <source>找到 %1 个应用，收藏夹已有 %2 个应用；点击加入或移出</source>
-        <translation>找到 %1 個應用，收藏夾已有 %2 個應用；點選加入或移出</translation>
+        <translation>找到 %1 個應用，最愛已有 %2 個應用；點選加入或移出</translation>
     </message>
     <message>
         <source>共 %1 个应用，收藏夹已有 %2 个应用；点击加入或移出</source>
-        <translation>共 %1 個應用，收藏夾已有 %2 個應用；點選加入或移出</translation>
+        <translation>共 %1 個應用，最愛已有 %2 個應用；點選加入或移出</translation>
     </message>
     <message>
         <source>没有匹配的应用；绿色软件可点右上角“选择程序…”添加</source>
@@ -3728,11 +3728,11 @@
     </message>
     <message>
         <source>从收藏夹移除 %1</source>
-        <translation>從收藏夾移除 %1</translation>
+        <translation>從最愛移除 %1</translation>
     </message>
     <message>
         <source>将 %1 加入收藏夹</source>
-        <translation>將 %1 加入收藏夾</translation>
+        <translation>將 %1 加入最愛</translation>
     </message>
     <message>
         <source>重新选择</source>
@@ -3740,7 +3740,7 @@
     </message>
     <message>
         <source>在搜索结果上右键“加入收藏夹”，或点“添加应用”“添加网址”，或把文件、文件夹、浏览器里的链接拖到这里</source>
-        <translation>在搜尋結果上右鍵「加入收藏夾」，或點「新增應用」「新增網址」，或把檔案、資料夾、瀏覽器裡的連結拖到這裡</translation>
+        <translation>在搜尋結果上右鍵「加入最愛」，或點「新增應用」「新增網址」，或把檔案、資料夾、瀏覽器裡的連結拖到這裡</translation>
     </message>
     <message>
         <source>拖文件时按 ` 键或点中键，弹出收藏圆盘</source>
@@ -3757,7 +3757,7 @@
     <message numerus="yes">
         <source>%n 项，拖动把手或点列头排序</source>
         <translation>
-            <numerusform>%n 項，拖動把手或點列頭排序</numerusform>
+            <numerusform>%n 項，拖曳把手或點列頭排序</numerusform>
         </translation>
     </message>
     <message>
@@ -3806,7 +3806,7 @@
     </message>
     <message>
         <source>收藏;常用;书签;网址;链接;网站;固定;分组;分类;关键词;自定义命令;命令;参数;命令图标;自定义图标;快捷键;组合键;按键;command;favorites;bookmark;url;link;website;pin;group;category;icon;shortcut;keys</source>
-        <translation>收藏;常用;書籤;網址;連結;網站;固定;分組;分類;關鍵詞;自定義命令;命令;引數;命令圖示;自定義圖示;快捷鍵;組合鍵;按鍵;command;favorites;bookmark;url;link;website;pin;group;category;icon;shortcut;keys</translation>
+        <translation>收藏;常用;書籤;網址;連結;網站;固定;分組;分類;關鍵詞;自訂命令;命令;引數;命令圖示;自訂圖示;快捷鍵;組合鍵;按鍵;command;favorites;bookmark;url;link;website;pin;group;category;icon;shortcut;keys</translation>
     </message>
     <message>
         <source>添加快捷键</source>
@@ -3818,11 +3818,11 @@
     </message>
     <message>
         <source>%1 项，%2 个分组，拖动把手或点列头排序</source>
-        <translation>%1 項，%2 個分組，拖動把手或點列頭排序</translation>
+        <translation>%1 項，%2 個分組，拖曳把手或點列頭排序</translation>
     </message>
     <message>
         <source>新建分组</source>
-        <translation>新建分組</translation>
+        <translation>新增分組</translation>
     </message>
     <message>
         <source>分组名称，如：工作、常用工具</source>
@@ -3890,7 +3890,7 @@
     </message>
     <message>
         <source>在搜索结果上右键“加入收藏夹”，或点“添加应用”“添加网址”，或把文件、文件夹拖到这里</source>
-        <translation>在搜尋結果上右鍵「加入收藏夾」，或點「新增應用」「新增網址」，或把檔案、資料夾拖到這裡</translation>
+        <translation>在搜尋結果上右鍵「加入最愛」，或點「新增應用」「新增網址」，或把檔案、資料夾拖到這裡</translation>
     </message>
 </context>
 <context>
@@ -3913,7 +3913,7 @@
     </message>
     <message>
         <source>类型;扩展名;后缀;筛选;前缀;快捷键;搜索范围;目录;顺序;排序;拖动;所有文件;只要文件;folder;filter;type;extension;order;all files</source>
-        <translation>類型;副檔名;字尾;篩選;字首;快捷鍵;搜尋範圍;目錄;順序;排序;拖動;所有檔案;只要檔案;folder;filter;type;extension;order;all files</translation>
+        <translation>類型;副檔名;字尾;篩選;字首;快捷鍵;搜尋範圍;目錄;順序;排序;拖曳;所有檔案;只要檔案;folder;filter;type;extension;order;all files</translation>
     </message>
     <message>
         <source>搜索框下面类型条上的分类。拖左边的把手调整顺序</source>
@@ -3921,7 +3921,7 @@
     </message>
     <message>
         <source>扩展名填 * 表示所有文件（不含文件夹），只想分文件和文件夹时用。前缀不区分大小写，留空停用。点文件夹图标可绑定一个文件夹（含子文件夹）；例如 cw + csv，输入“cw:”直接列出该范围的 CSV。文件夹也能移动；在搜索框下的类型条上按住类型左右拖动也能调整顺序。Ctrl+Tab 按这个顺序切换。</source>
-        <translation>副檔名填 * 表示所有檔案（不含資料夾），只想分檔案和資料夾時用。字首不區分大小寫，留空停用。點資料夾圖示可繫結一個資料夾（含子資料夾）；例如 cw + csv，輸入「cw:」直接列出該範圍的 CSV。資料夾也能移動；在搜尋框下的類型條上按住類型左右拖動也能調整順序。Ctrl+Tab 按這個順序切換。</translation>
+        <translation>副檔名填 * 表示所有檔案（不含資料夾），只想分檔案和資料夾時用。字首不區分大小寫，留空停用。點資料夾圖示可繫結一個資料夾（含子資料夾）；例如 cw + csv，輸入「cw:」直接列出該範圍的 CSV。資料夾也能移動；在搜尋框下的類型條上按住類型左右拖曳也能調整順序。Ctrl+Tab 按這個順序切換。</translation>
     </message>
     <message>
         <source>恢复默认</source>
@@ -4411,11 +4411,11 @@
     </message>
     <message>
         <source>有任何建议，或想对开发者说的话，欢迎到官网反馈</source>
-        <translation>有任何建議，或想對開發者說的話，歡迎到官網反饋</translation>
+        <translation>有任何建議，或想對開發者說的話，歡迎到官網回報</translation>
     </message>
     <message>
         <source>进官网反馈</source>
-        <translation>進官網反饋</translation>
+        <translation>前往官網回報</translation>
     </message>
     <message>
         <source>感谢%1收录推荐</source>
@@ -4578,7 +4578,7 @@
     </message>
     <message>
         <source>装上“截图与录屏”插件就能用</source>
-        <translation>裝上「截圖與螢幕錄影」外掛就能用</translation>
+        <translation>裝上「螢幕截圖與錄影」外掛就能用</translation>
     </message>
     <message>
         <source>在别的软件里</source>
@@ -4598,11 +4598,11 @@
     </message>
     <message>
         <source>双击空白处，去常用的文件夹</source>
-        <translation>雙擊空白處，去常用的資料夾</translation>
+        <translation>按兩下空白處，去常用的資料夾</translation>
     </message>
     <message>
         <source>在资源管理器或桌面的空白处双击，弹出文件夹菜单</source>
-        <translation>在檔案總管或桌面的空白處雙擊，彈出資料夾選單</translation>
+        <translation>在檔案總管或桌面的空白處按兩下，彈出資料夾選單</translation>
     </message>
     <message>
         <source>拖文件时按 ` 键或点中键，扔进收藏的文件夹</source>
@@ -4874,7 +4874,7 @@
     </message>
     <message>
         <source>还没有收藏应用：在搜到的应用上点右键，选“加入收藏夹”</source>
-        <translation>還沒有收藏應用：在搜到的應用上點右鍵，選「加入收藏夾」</translation>
+        <translation>還沒有收藏應用：在搜到的應用上點右鍵，選「加入最愛」</translation>
     </message>
     <message>
         <source>收藏</source>
@@ -4936,7 +4936,7 @@
     </message>
     <message>
         <source>%1 不是标准的 JSON（可能带注释），没有改动它。请“复制配置”后自己加进去。</source>
-        <translation>%1 不是標準的 JSON（可能帶註釋），沒有改動它。請「複製配置」後自己加進去。</translation>
+        <translation>%1 不是標準的 JSON（可能帶註釋），沒有改動它。請「複製設定」後自己加進去。</translation>
     </message>
     <message>
         <source>写不了 %1</source>
@@ -5047,7 +5047,7 @@
     </message>
     <message>
         <source>下载的文件校验不对</source>
-        <translation>下載的檔案校驗不對</translation>
+        <translation>下載的檔案驗證不對</translation>
     </message>
     <message>
         <source>读不出下载的插件</source>
@@ -5063,7 +5063,7 @@
     </message>
     <message>
         <source>截图与录屏</source>
-        <translation>截圖與螢幕錄影</translation>
+        <translation>螢幕截圖與錄影</translation>
     </message>
     <message>
         <source>局域网传输</source>
@@ -5091,7 +5091,7 @@
     </message>
     <message>
         <source>云备份</source>
-        <translation>雲備份</translation>
+        <translation>雲端備份</translation>
     </message>
     <message>
         <source>开发工具</source>
@@ -5111,7 +5111,7 @@
     </message>
     <message>
         <source>本地模型</source>
-        <translation>本地模型</translation>
+        <translation>本機模型</translation>
     </message>
     <message>
         <source>媒体预览增强</source>
@@ -5131,7 +5131,7 @@
     </message>
     <message>
         <source>两步验证码</source>
-        <translation>兩步驗證碼</translation>
+        <translation>兩步驟驗證碼</translation>
     </message>
     <message>
         <source>系统开关</source>
@@ -5177,7 +5177,7 @@
     </message>
     <message>
         <source>只在发布新作品时弹窗，每款一次，不会反复打扰。</source>
-        <translation>只在釋出新作品時彈窗，每款一次，不會反覆打擾。</translation>
+        <translation>只在釋出新作品時彈出視窗，每款一次，不會反覆打擾。</translation>
     </message>
     <message>
         <source>知道了</source>
@@ -5423,15 +5423,15 @@
     </message>
     <message>
         <source>双击 Ctrl</source>
-        <translation>雙擊 Ctrl</translation>
+        <translation>按兩下 Ctrl</translation>
     </message>
     <message>
         <source>双击 Alt</source>
-        <translation>雙擊 Alt</translation>
+        <translation>按兩下 Alt</translation>
     </message>
     <message>
         <source>双击 Shift</source>
-        <translation>雙擊 Shift</translation>
+        <translation>按兩下 Shift</translation>
     </message>
     <message>
         <source>快捷键</source>
@@ -5554,7 +5554,7 @@
     </message>
     <message>
         <source>新建快捷筛选</source>
-        <translation>新建快捷篩選</translation>
+        <translation>新增快捷篩選</translation>
     </message>
     <message>
         <source>修改时间</source>
@@ -5578,7 +5578,7 @@
     </message>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
     <message>
         <source>筛选放到左侧</source>
@@ -5690,15 +5690,15 @@
     </message>
     <message>
         <source>右键选择列；拖动表头调整顺序，拖动分隔线调整宽度，双击适合内容</source>
-        <translation>右鍵選擇列；拖動表頭調整順序，拖動分隔線調整寬度，雙擊適合內容</translation>
+        <translation>右鍵選擇列；拖曳表頭調整順序，拖曳分隔線調整寬度，按兩下適合內容</translation>
     </message>
     <message>
         <source>拖动调整列宽，双击适合内容</source>
-        <translation>拖動調整列寬，雙擊適合內容</translation>
+        <translation>拖曳調整列寬，按兩下適合內容</translation>
     </message>
     <message>
         <source>文件夹大小按索引估算，不包含未索引内容；拖动分隔线调整宽度，双击适合内容</source>
-        <translation>資料夾大小按索引估算，不包含未索引內容；拖動分隔線調整寬度，雙擊適合內容</translation>
+        <translation>資料夾大小按索引估算，不包含未索引內容；拖曳分隔線調整寬度，按兩下適合內容</translation>
     </message>
     <message>
         <source>把常用的搜索条件存起来，点一下就套用，例如 %1 排除回收站</source>
@@ -5706,11 +5706,11 @@
     </message>
     <message>
         <source>收起内容详情</source>
-        <translation>收起內容詳情</translation>
+        <translation>收起詳細內容</translation>
     </message>
     <message>
         <source>显示内容详情</source>
-        <translation>顯示內容詳情</translation>
+        <translation>顯示詳細內容</translation>
     </message>
     <message>
         <source>输入名称或拼音，或加筛选条件</source>
@@ -5722,11 +5722,11 @@
     </message>
     <message>
         <source>内容详情宽度，左右方向键调整，双击快速切换宽视野</source>
-        <translation>內容詳情寬度，左右方向鍵調整，雙擊快速切換寬視野</translation>
+        <translation>詳細內容寬度，左右方向鍵調整，按兩下快速切換寬視野</translation>
     </message>
     <message>
         <source>内容详情高度，上下方向键调整</source>
-        <translation>內容詳情高度，上下方向鍵調整</translation>
+        <translation>詳細內容高度，上下方向鍵調整</translation>
     </message>
 </context>
 <context>
@@ -5744,7 +5744,7 @@
     <name>PasteFileCard</name>
     <message>
         <source>粘贴为文件;PasteEx;Paste As File;剪贴板;新建文本文档;保存图片;另存为文件;txt;png;Ctrl+V;右键菜单</source>
-        <translation>貼上為檔案;PasteEx;Paste As File;剪貼簿;新建文字文件;儲存圖片;另存新檔檔案;txt;png;Ctrl+V;右鍵選單</translation>
+        <translation>貼上為檔案;PasteEx;Paste As File;剪貼簿;新增文字文件;儲存圖片;另存新檔;txt;png;Ctrl+V;右鍵選單</translation>
     </message>
     <message>
         <source>粘贴为文件</source>
@@ -5752,7 +5752,7 @@
     </message>
     <message>
         <source>把剪贴板里的文字或图片直接存成文件，不用先新建一个文本文档再粘贴</source>
-        <translation>把剪貼簿裡的文字或圖片直接存成檔案，不用先新建一個文字文件再貼上</translation>
+        <translation>把剪貼簿裡的文字或圖片直接存成檔案，不用先新增一個文字文件再貼上</translation>
     </message>
     <message>
         <source>开着：在资源管理器或桌面按 Ctrl+V，或右键空白处选“粘贴为文件”</source>
@@ -5952,7 +5952,7 @@
     </message>
     <message>
         <source>向作者反馈问题</source>
-        <translation>向作者反饋問題</translation>
+        <translation>向作者回報問題</translation>
     </message>
     <message>
         <source>打开文件夹</source>
@@ -6017,7 +6017,7 @@
     </message>
     <message>
         <source>模板;新建;创建;PowerShell;Python;界面;零代码;template;new;ui</source>
-        <translation>模板;新建;建立;PowerShell;Python;介面;零程式碼;template;new;ui</translation>
+        <translation>模板;新增;建立;PowerShell;Python;介面;零程式碼;template;new;ui</translation>
     </message>
     <message>
         <source>按模板在插件文件夹里建一个，SDK 文件一起放进去：PowerShell、Python、Python 主程序界面、C++ 常驻，Python 一次性，或零代码</source>
@@ -6041,7 +6041,7 @@
     </message>
     <message>
         <source>新建插件</source>
-        <translation>新建外掛</translation>
+        <translation>新增外掛</translation>
     </message>
     <message>
         <source>Python 一次性</source>
@@ -6176,7 +6176,7 @@
     </message>
     <message>
         <source>这是未审核的原生插件，包含可执行程序或动态库。校验值只能核对下载是否完整，不代表代码安全。请自行查看来源并判断是否信任；此类插件每次更新都需要确认。</source>
-        <translation>這是未稽核的原生外掛，包含可執行程式或動態庫。校驗值只能核對下載是否完整，不代表程式碼安全。請自行檢視來源並判斷是否信任；此類外掛每次更新都需要確認。</translation>
+        <translation>這是未審核的原生外掛，包含可執行程式或動態連結函式庫。驗證值只能核對下載是否完整，不代表程式碼安全。請自行檢視來源並判斷是否信任；此類外掛每次更新都需要確認。</translation>
     </message>
     <message>
         <source>已经有一个同名文件夹，但它不是已安装的插件（可能是上次卸载时它的程序还在运行、没删干净，也可能是你自己放的文件）：
@@ -6259,7 +6259,7 @@
     </message>
     <message>
         <source>要 Win顺 %1 或更新的版本，可以在“常规”里检查更新</source>
-        <translation>要 Win順 %1 或更新的版本，可以在「常規」裡檢查更新</translation>
+        <translation>要 Win順 %1 或更新的版本，可以在「一般」裡檢查更新</translation>
     </message>
     <message>
         <source>新版本要更多权限：%1，更新时会问你</source>
@@ -6582,11 +6582,11 @@
     </message>
     <message>
         <source>详情</source>
-        <translation>詳情</translation>
+        <translation>詳細資訊</translation>
     </message>
     <message>
         <source>%1详情</source>
-        <translation>%1詳情</translation>
+        <translation>%1詳細資訊</translation>
     </message>
     <message>
         <source>设置</source>
@@ -6806,7 +6806,7 @@
     </message>
     <message>
         <source>粘贴为文件;PasteEx;Paste As File;剪贴板;新建文本文档;保存图片;另存为文件;txt;png;Ctrl+V;右键菜单</source>
-        <translation>貼上為檔案;PasteEx;Paste As File;剪貼簿;新建文字文件;儲存圖片;另存新檔檔案;txt;png;Ctrl+V;右鍵選單</translation>
+        <translation>貼上為檔案;PasteEx;Paste As File;剪貼簿;新增文字文件;儲存圖片;另存新檔;txt;png;Ctrl+V;右鍵選單</translation>
     </message>
     <message>
         <source>文件夹菜单</source>
@@ -6814,7 +6814,7 @@
     </message>
     <message>
         <source>双击空白处;收藏的文件夹;最近的文件夹;Listary;folder menu</source>
-        <translation>雙擊空白處;收藏的資料夾;最近的資料夾;Listary;folder menu</translation>
+        <translation>按兩下空白處;收藏的資料夾;最近的資料夾;Listary;folder menu</translation>
     </message>
     <message>
         <source>对话框搜索框</source>
@@ -6870,7 +6870,7 @@
     </message>
     <message>
         <source>在资源管理器或桌面的空白处双击，弹出收藏的、最近的和别的窗口里的文件夹</source>
-        <translation>在檔案總管或桌面的空白處雙擊，彈出收藏的、最近的和別的視窗裡的資料夾</translation>
+        <translation>在檔案總管或桌面的空白處按兩下，彈出收藏的、最近的和別的視窗裡的資料夾</translation>
     </message>
     <message>
         <source>更多设置</source>
@@ -6924,7 +6924,7 @@
     </message>
     <message>
         <source>超出上限时最久未用的先退出，再用时自动重启</source>
-        <translation>超出上限時最久未用的先退出，再用時自動重啟</translation>
+        <translation>超出上限時最久未用的先退出，再用時自動重新啟動</translation>
     </message>
     <message>
         <source>全部保持常驻，开启越多占内存越多</source>
@@ -6944,7 +6944,7 @@
     </message>
     <message>
         <source>松开就安装</source>
-        <translation>鬆開就安裝</translation>
+        <translation>放開就安裝</translation>
     </message>
     <message>
         <source>没有找到“%1”</source>
@@ -7115,7 +7115,7 @@
     </message>
     <message>
         <source>读取时间比平时长，文件所在的磁盘或网络位置可能没有响应</source>
-        <translation>讀取時間比平時長，檔案所在的磁碟或網路位置可能沒有響應</translation>
+        <translation>讀取時間比平時長，檔案所在的磁碟或網路位置可能沒有回應</translation>
     </message>
 </context>
 <context>
@@ -7203,7 +7203,7 @@
         <source>用手机 QQ 扫码，进群一起交流
 建议和问题请到官网反馈</source>
         <translation>用手機 QQ 掃碼，進群一起交流
-建議和問題請到官網反饋</translation>
+建議和問題請到官網回報</translation>
     </message>
     <message>
         <source>在电脑 QQ 中打开</source>
@@ -7391,11 +7391,11 @@
     </message>
     <message>
         <source>加入收藏夹</source>
-        <translation>加入收藏夾</translation>
+        <translation>加入最愛</translation>
     </message>
     <message>
         <source>从收藏夹移除</source>
-        <translation>從收藏夾移除</translation>
+        <translation>從最愛移除</translation>
     </message>
     <message>
         <source>在终端中打开（Shift+点击以管理员身份）</source>
@@ -7613,11 +7613,11 @@
     </message>
     <message>
         <source>加入收藏夹，已收藏的再点一次移除</source>
-        <translation>加入收藏夾，已收藏的再點一次移除</translation>
+        <translation>加入最愛，已收藏的再點一次移除</translation>
     </message>
     <message>
         <source>显示的按钮，从左到右；拖动调整顺序，点一下取消显示</source>
-        <translation>顯示的按鈕，從左到右；拖動調整順序，點一下取消顯示</translation>
+        <translation>顯示的按鈕，從左到右；拖曳調整順序，點一下取消顯示</translation>
     </message>
     <message>
         <source>现在结果行上没有按钮；点下面的按钮把它加上</source>
@@ -7700,7 +7700,7 @@
     <name>SearchBar</name>
     <message>
         <source>收藏夹</source>
-        <translation>收藏夾</translation>
+        <translation>最愛</translation>
     </message>
     <message>
         <source>在文件夹中搜索…</source>
@@ -7732,7 +7732,7 @@
     </message>
     <message>
         <source>模糊匹配（FZF）已始终开启：常规结果优先，模糊结果排后 · 点击退出始终开启</source>
-        <translation>模糊匹配（FZF）已始終開啟：常規結果優先，模糊結果排後 · 點選退出始終開啟</translation>
+        <translation>模糊匹配（FZF）已始終開啟：一般結果優先，模糊結果排後 · 點選退出始終開啟</translation>
     </message>
     <message>
         <source>靠上</source>
@@ -7744,7 +7744,7 @@
     </message>
     <message>
         <source>恢复上次拖动位置</source>
-        <translation>恢復上次拖動位置</translation>
+        <translation>恢復上次拖曳位置</translation>
     </message>
     <message>
         <source>保持显示</source>
@@ -7795,8 +7795,8 @@
 右键：%2 · 拖动：移动窗口
 双击横条：展开／收回搜索面板</source>
         <translation>左鍵：設定 · 中鍵：%1
-右鍵：%2 · 拖動：移動視窗
-雙擊橫條：展開／收回搜尋面板</translation>
+右鍵：%2 · 拖曳：移動視窗
+按兩下橫條：展開／收回搜尋面板</translation>
     </message>
     <message>
         <source>正则模式</source>
@@ -8112,11 +8112,11 @@
     <name>SettingsNotice</name>
     <message>
         <source>重启资源管理器后生效</source>
-        <translation>重啟檔案總管後生效</translation>
+        <translation>重新啟動檔案總管後生效</translation>
     </message>
     <message>
         <source>重启 Win顺 后生效</source>
-        <translation>重啟 Win順 後生效</translation>
+        <translation>重新啟動 Win順 後生效</translation>
     </message>
     <message>
         <source>设置已被 AI 修改</source>
@@ -8144,7 +8144,7 @@
     </message>
     <message>
         <source>重启资源管理器</source>
-        <translation>重啟檔案總管</translation>
+        <translation>重新啟動檔案總管</translation>
     </message>
     <message>
         <source>打开设置</source>
@@ -8173,7 +8173,7 @@
     <name>SettingsWindow</name>
     <message>
         <source>悬停预览</source>
-        <translation>懸停預覽</translation>
+        <translation>游標預覽</translation>
     </message>
     <message>
         <source>显示行内按钮</source>
@@ -8221,7 +8221,7 @@
     </message>
     <message>
         <source>再按空格或 Esc 关闭，方向键换下一个；按住空格看，松开就关。点标题栏的图钉，它固定在文件夹窗口旁边。重命名、地址栏、文件名框、打字定位文件时空格照常；开着 QuickLook 或 Seer 时由它们来预览</source>
-        <translation>再按空格或 Esc 關閉，方向鍵換下一個；按住空格看，鬆開就關。點標題列的圖釘，它固定在資料夾視窗旁邊。重新命名、位址列、檔名框、打字定位檔案時空格照常；開著 QuickLook 或 Seer 時由它們來預覽</translation>
+        <translation>再按空格或 Esc 關閉，方向鍵換下一個；按住空格看，放開就關。點標題列的圖釘，它固定在資料夾視窗旁邊。重新命名、位址列、檔名框、打字定位檔案時空格照常；開著 QuickLook 或 Seer 時由它們來預覽</translation>
     </message>
     <message>
         <source>在资源管理器里按空格预览</source>
@@ -8277,11 +8277,11 @@
     </message>
     <message>
         <source>%1。现在的历史和分组会被它替换，Win顺 会重启一次</source>
-        <translation>%1。現在的歷史和分組會被它替換，Win順 會重啟一次</translation>
+        <translation>%1。現在的歷史和分組會被它替換，Win順 會重新啟動一次</translation>
     </message>
     <message>
         <source>还原并重启</source>
-        <translation>還原並重啟</translation>
+        <translation>還原並重新啟動</translation>
     </message>
     <message>
         <source>搜索“%1”</source>
@@ -8309,7 +8309,7 @@
     </message>
     <message>
         <source>管理收藏夹</source>
-        <translation>管理收藏夾</translation>
+        <translation>管理最愛</translation>
     </message>
     <message>
         <source>其他功能的快捷键</source>
@@ -8349,7 +8349,7 @@
     </message>
     <message>
         <source>未设置；也可在资源管理器或桌面空白处双击或按中键弹出</source>
-        <translation>未設定；也可在檔案總管或桌面空白處雙擊或按中鍵彈出</translation>
+        <translation>未設定；也可在檔案總管或桌面空白處按兩下或按中鍵彈出</translation>
     </message>
     <message>
         <source>系统整合 › 文件夹菜单</source>
@@ -8385,7 +8385,7 @@
     </message>
     <message>
         <source>常规 › 存储</source>
-        <translation>常規 › 儲存</translation>
+        <translation>一般 › 儲存</translation>
     </message>
     <message>
         <source>未开启 · 轻按修饰键后按字母直接粘贴（含第九条以后），启动器和剪贴板共用</source>
@@ -8409,7 +8409,7 @@
     </message>
     <message>
         <source>规则;自定义;对话框;识别;添加数据;ArcGIS;CAD;dialogs.json</source>
-        <translation>規則;自定義;對話方塊;辨識;新增資料;ArcGIS;CAD;dialogs.json</translation>
+        <translation>規則;自訂;對話方塊;辨識;新增資料;ArcGIS;CAD;dialogs.json</translation>
     </message>
     <message>
         <source>等待中…</source>
@@ -8481,7 +8481,7 @@
     </message>
     <message>
         <source>重启后应用</source>
-        <translation>重啟後應用</translation>
+        <translation>重新啟動後應用</translation>
     </message>
     <message>
         <source>键盘提示</source>
@@ -8545,7 +8545,7 @@
     </message>
     <message>
         <source>通知;弹窗;提醒;频繁;打扰;更新;新版本;notification;update</source>
-        <translation>通知;彈窗;提醒;頻繁;打擾;更新;新版本;notification;update</translation>
+        <translation>通知;彈出視窗;提醒;頻繁;打擾;更新;新版本;notification;update</translation>
     </message>
     <message>
         <source>自动更新插件</source>
@@ -8597,7 +8597,7 @@
     </message>
     <message>
         <source>只管“全部”范围里列表自动选中的收藏文件夹（如第一行）。用 ↑ ↓ 或单击选中的文件夹，按 Tab 都会进入。Shift+Tab 仍反向切换范围。</source>
-        <translation>只管「全部」範圍裡列表自動選中的收藏資料夾（如第一行）。用 ↑ ↓ 或單擊選中的資料夾，按 Tab 都會進入。Shift+Tab 仍反向切換範圍。</translation>
+        <translation>只管「全部」範圍裡列表自動選中的收藏資料夾（如第一行）。用 ↑ ↓ 或按一下選中的資料夾，按 Tab 都會進入。Shift+Tab 仍反向切換範圍。</translation>
     </message>
     <message>
         <source>切换范围</source>
@@ -8637,11 +8637,11 @@
     </message>
     <message>
         <source>收藏夹</source>
-        <translation>收藏夾</translation>
+        <translation>最愛</translation>
     </message>
     <message>
         <source>收藏夹和命令</source>
-        <translation>收藏夾和命令</translation>
+        <translation>最愛和命令</translation>
     </message>
     <message>
         <source>AI 助手</source>
@@ -8749,11 +8749,11 @@
     </message>
     <message>
         <source>双击 Ctrl、Alt 或 Shift 打开</source>
-        <translation>雙擊 Ctrl、Alt 或 Shift 開啟</translation>
+        <translation>按兩下 Ctrl、Alt 或 Shift 開啟</translation>
     </message>
     <message>
         <source>双击;连按;呼出;唤出;double ctrl;double alt;double shift</source>
-        <translation>雙擊;連按;喚出;喚出;double ctrl;double alt;double shift</translation>
+        <translation>按兩下;連按;喚出;喚出;double ctrl;double alt;double shift</translation>
     </message>
     <message>
         <source>用哪个 %1</source>
@@ -8773,15 +8773,15 @@
     </message>
     <message>
         <source>玩游戏时不响应双击 %1</source>
-        <translation>玩遊戲時不響應雙擊 %1</translation>
+        <translation>玩遊戲時不回應按兩下 %1</translation>
     </message>
     <message>
         <source>任何程序全屏时都不响应双击 %1</source>
-        <translation>任何程式全螢幕時都不響應雙擊 %1</translation>
+        <translation>任何程式全螢幕時都不回應按兩下 %1</translation>
     </message>
     <message>
         <source>在这些程序里不响应双击 %1</source>
-        <translation>在這些程式裡不響應雙擊 %1</translation>
+        <translation>在這些程式裡不回應按兩下 %1</translation>
     </message>
     <message>
         <source>排除;程序;游戏;exe</source>
@@ -8801,7 +8801,7 @@
     </message>
     <message>
         <source>没找到任务栏；重启资源管理器后会再放</source>
-        <translation>沒找到工作列；重啟檔案總管後會再放</translation>
+        <translation>沒找到工作列；重新啟動檔案總管後會再放</translation>
     </message>
     <message>
         <source>任务栏收起来了，显示出来时就会放上</source>
@@ -8949,7 +8949,7 @@
     </message>
     <message>
         <source>双击;空白;空白处;收藏;收藏夹;最近;文件夹菜单;文件夹快捷菜单;资源管理器;桌面;Listary;double-click;folder menu</source>
-        <translation>雙擊;空白;空白處;收藏;收藏夾;最近;資料夾選單;資料夾快捷選單;檔案總管;桌面;Listary;double-click;folder menu</translation>
+        <translation>按兩下;空白;空白處;收藏;最愛;最近;資料夾選單;資料夾快捷選單;檔案總管;桌面;Listary;double-click;folder menu</translation>
     </message>
     <message>
         <source>文件夹的子列也列出文件</source>
@@ -8993,7 +8993,7 @@
     </message>
     <message>
         <source>大批量文件留到空闲且接电源时再读，适合易发热的笔记本</source>
-        <translation>大批次檔案留到空閒且接電源時再讀，適合易發熱的筆記本</translation>
+        <translation>大批次檔案留到空閒且接電源時再讀，適合易發熱的筆電</translation>
     </message>
     <message>
         <source>底栏也可切换（Ctrl+S 轮换前三项）</source>
@@ -9049,7 +9049,7 @@
     </message>
     <message>
         <source>图标模式可一屏放更多收藏，按住图标稍等再拖动可调整顺序</source>
-        <translation>圖示模式可一屏放更多收藏，按住圖示稍等再拖動可調整順序</translation>
+        <translation>圖示模式可一屏放更多收藏，按住圖示稍等再拖曳可調整順序</translation>
     </message>
     <message>
         <source>可填 1–10 行，默认 3 行</source>
@@ -9065,7 +9065,7 @@
     </message>
     <message>
         <source>拖动排序、点击增减；未显示的仍在右键菜单里</source>
-        <translation>拖動排序、點選增減；未顯示的仍在右鍵選單裡</translation>
+        <translation>拖曳排序、點選增減；未顯示的仍在右鍵選單裡</translation>
     </message>
     <message>
         <source>开启后右键打开系统菜单，Shift+右键打开 Win顺 菜单</source>
@@ -9133,7 +9133,7 @@
     </message>
     <message>
         <source>刚复制了一行文字后在这么多秒内打开搜索框就自动填入（全选着，打字即替换）；超时、多行或文件不填。装了“网页搜索”插件，复制网址时第一行就是打开它</source>
-        <translation>剛複製了一行文字後在這麼多秒內開啟搜尋框就自動填入（全選著，打字即替換）；超時、多行或檔案不填。裝了「網頁搜尋」外掛，複製網址時第一行就是開啟它</translation>
+        <translation>剛複製了一行文字後在這麼多秒內開啟搜尋框就自動填入（全選著，打字即替換）；逾時、多行或檔案不填。裝了「網頁搜尋」外掛，複製網址時第一行就是開啟它</translation>
     </message>
     <message>
         <source>除 Enter 外再设一个打开结果的键，如 Alt+Q 或 F1（Enter 照常可用，空格不可选）。Backspace 清除，Esc 取消。</source>
@@ -9177,11 +9177,11 @@
     </message>
     <message>
         <source>需开启“双击修饰键呼出”</source>
-        <translation>需開啟「雙擊修飾鍵喚出」</translation>
+        <translation>需開啟「按兩下修飾鍵喚出」</translation>
     </message>
     <message>
         <source>用双击 %1 进入“打开/另存为”搜索栏时显示字母；鼠标点进去照常打字</source>
-        <translation>用雙擊 %1 進入「開啟/另存新檔」搜尋欄時顯示字母；滑鼠點進去照常打字</translation>
+        <translation>用按兩下 %1 進入「開啟/另存新檔」搜尋欄時顯示字母；滑鼠點進去照常打字</translation>
     </message>
     <message>
         <source>0 为立即，上限 5000；上方三项共用</source>
@@ -9225,7 +9225,7 @@
     </message>
     <message>
         <source>在文件管理器里用快捷键或双击呼出 Win顺 后，打开文件夹或按 Ctrl+Enter 定位单项时直接跳回当前标签页。支持资源管理器、Total Commander、Directory Opus、XYplorer、OneCommander、Arke 和 Tessoa（0.31.2+）；Pulse 和 Rustyfiles 按自身规则切回</source>
-        <translation>在檔案管理器裡用快捷鍵或雙擊喚出 Win順 後，開啟資料夾或按 Ctrl+Enter 定位單項時直接跳回目前分頁。支援檔案總管、Total Commander、Directory Opus、XYplorer、OneCommander、Arke 和 Tessoa（0.31.2+）；Pulse 和 Rustyfiles 按自身規則切回</translation>
+        <translation>在檔案管理器裡用快捷鍵或按兩下喚出 Win順 後，開啟資料夾或按 Ctrl+Enter 定位單項時直接跳回目前分頁。支援檔案總管、Total Commander、Directory Opus、XYplorer、OneCommander、Arke 和 Tessoa（0.31.2+）；Pulse 和 Rustyfiles 按自身規則切回</translation>
     </message>
     <message>
         <source>Windows 11 在“显示更多选项”里</source>
@@ -9285,11 +9285,11 @@
     </message>
     <message>
         <source>在空白处双击或按中键弹出常用文件夹菜单，选中后在当前窗口打开。Listary 运行时会自动交由其处理；Total Commander 等可用下方快捷键弹出</source>
-        <translation>在空白處雙擊或按中鍵彈出常用資料夾選單，選中後在目前視窗開啟。Listary 執行時會自動交由其處理；Total Commander 等可用下方快捷鍵彈出</translation>
+        <translation>在空白處按兩下或按中鍵彈出常用資料夾選單，選中後在目前視窗開啟。Listary 執行時會自動交由其處理；Total Commander 等可用下方快捷鍵彈出</translation>
     </message>
     <message>
         <source>Opus 里双击空白处已设成“%1”；换成 Win顺 的菜单后，点“取消设置”能换回来</source>
-        <translation>Opus 裡雙擊空白處已設成「%1」；換成 Win順 的選單後，點「取消設定」能換回來</translation>
+        <translation>Opus 裡按兩下空白處已設成「%1」；換成 Win順 的選單後，點「取消設定」能換回來</translation>
     </message>
     <message>
         <source>正在设置 Opus…</source>
@@ -9301,7 +9301,7 @@
     </message>
     <message>
         <source>会重启 Opus，再点一次</source>
-        <translation>會重啟 Opus，再點一次</translation>
+        <translation>會重新啟動 Opus，再點一次</translation>
     </message>
     <message>
         <source>取消设置</source>
@@ -9445,11 +9445,11 @@
     </message>
     <message>
         <source>截图用着 Win+Shift+S，Win+S 由 Win顺 转给 Windows 搜索。还给 Windows 时资源管理器会重启</source>
-        <translation>截圖用著 Win+Shift+S，Win+S 由 Win順 轉給 Windows 搜尋。還給 Windows 時檔案總管會重啟</translation>
+        <translation>截圖用著 Win+Shift+S，Win+S 由 Win順 轉給 Windows 搜尋。還給 Windows 時檔案總管會重新啟動</translation>
     </message>
     <message>
         <source>资源管理器重启后，Win+S 和 Win+Shift+S 回到 Windows 自带的</source>
-        <translation>檔案總管重啟後，Win+S 和 Win+Shift+S 回到 Windows 自帶的</translation>
+        <translation>檔案總管重新啟動後，Win+S 和 Win+Shift+S 回到 Windows 自帶的</translation>
     </message>
     <message>
         <source>没能修改 Windows 的设置，Win+S 仍是 Windows 搜索</source>
@@ -9681,11 +9681,11 @@
     </message>
     <message>
         <source>资源管理器重启后生效，下次登录 Windows 时也会自动生效</source>
-        <translation>檔案總管重啟後生效，下次登入 Windows 時也會自動生效</translation>
+        <translation>檔案總管重新啟動後生效，下次登入 Windows 時也會自動生效</translation>
     </message>
     <message>
         <source>资源管理器重启后，Win+V 回到 Windows 自带的剪贴板</source>
-        <translation>檔案總管重啟後，Win+V 回到 Windows 自帶的剪貼簿</translation>
+        <translation>檔案總管重新啟動後，Win+V 回到 Windows 自帶的剪貼簿</translation>
     </message>
     <message>
         <source>没能修改 Windows 的设置，Win+V 仍是 Windows 自带的剪贴板</source>
@@ -9697,7 +9697,7 @@
     </message>
     <message>
         <source>现在重启资源管理器</source>
-        <translation>現在重啟檔案總管</translation>
+        <translation>現在重新啟動檔案總管</translation>
     </message>
     <message>
         <source>资源管理器</source>
@@ -9709,7 +9709,7 @@
     </message>
     <message>
         <source>文件管理器;资源管理器;文件浏览器;默认文件管理器;打开文件夹;打开所在位置;Total Commander;Directory Opus;TC;Opus;XYplorer;Pulse;OneCommander;Arke;Rustyfiles;Q-Dir;QDir;自定义;其他;Tessoa;custom</source>
-        <translation>檔案管理器;檔案總管;檔案瀏覽器;預設檔案管理器;開啟資料夾;開啟所在位置;Total Commander;Directory Opus;TC;Opus;XYplorer;Pulse;OneCommander;Arke;Rustyfiles;Q-Dir;QDir;自定義;其他;Tessoa;custom</translation>
+        <translation>檔案管理器;檔案總管;檔案瀏覽器;預設檔案管理器;開啟資料夾;開啟所在位置;Total Commander;Directory Opus;TC;Opus;XYplorer;Pulse;OneCommander;Arke;Rustyfiles;Q-Dir;QDir;自訂;其他;Tessoa;custom</translation>
     </message>
     <message>
         <source>从文件管理器呼出时在原标签页打开</source>
@@ -9717,7 +9717,7 @@
     </message>
     <message>
         <source>原标签页;当前标签页;回到来源窗口;文件管理器;原地跳转;双击 Ctrl;快捷键;资源管理器;Total Commander;Directory Opus;XYplorer;Pulse;OneCommander;Arke;Tessoa;Rustyfiles;origin;tab;in place</source>
-        <translation>原分頁;目前分頁;回到來源視窗;檔案管理器;原地跳轉;雙擊 Ctrl;快捷鍵;檔案總管;Total Commander;Directory Opus;XYplorer;Pulse;OneCommander;Arke;Tessoa;Rustyfiles;origin;tab;in place</translation>
+        <translation>原分頁;目前分頁;回到來源視窗;檔案管理器;原地跳轉;按兩下 Ctrl;快捷鍵;檔案總管;Total Commander;Directory Opus;XYplorer;Pulse;OneCommander;Arke;Tessoa;Rustyfiles;origin;tab;in place</translation>
     </message>
     <message>
         <source>Ctrl+G 转到文件管理器的文件夹</source>
@@ -9849,7 +9849,7 @@
     </message>
     <message>
         <source>文件大小;体积;精简;双击Ctrl;KB;MB;GB;size</source>
-        <translation>檔案大小;體積;精簡;雙擊Ctrl;KB;MB;GB;size</translation>
+        <translation>檔案大小;體積;精簡;按兩下Ctrl;KB;MB;GB;size</translation>
     </message>
     <message>
         <source>窗口开着时自动刷新结果</source>
@@ -9857,7 +9857,7 @@
     </message>
     <message>
         <source>刷新;实时;自动更新;新文件;新增;最新;监视;不重新打开;live;refresh;realtime;Everything;watch</source>
-        <translation>重新整理;實時;自動更新;新檔案;新增;最新;監視;不重新開啟;live;refresh;realtime;Everything;watch</translation>
+        <translation>重新整理;即時;自動更新;新檔案;新增;最新;監視;不重新開啟;live;refresh;realtime;Everything;watch</translation>
     </message>
     <message>
         <source>显示图片缩略图</source>
@@ -9869,7 +9869,7 @@
     </message>
     <message>
         <source>按钮;快捷命令;快捷按钮;自定义;顺序;删除;垃圾桶;回收站;误删;复制;路径;终端;预览;收藏;管理员;delete;trash;copy;terminal;button;action</source>
-        <translation>按鈕;快捷命令;快捷按鈕;自定義;順序;刪除;垃圾桶;資源回收筒;誤刪;複製;路徑;終端機;預覽;收藏;系統管理員;delete;trash;copy;terminal;button;action</translation>
+        <translation>按鈕;快捷命令;快捷按鈕;自訂;順序;刪除;垃圾桶;資源回收筒;誤刪;複製;路徑;終端機;預覽;收藏;系統管理員;delete;trash;copy;terminal;button;action</translation>
     </message>
     <message>
         <source>缩略图;预览;图片;照片;视频;PDF;thumbnail;preview</source>
@@ -9905,7 +9905,7 @@
     </message>
     <message>
         <source>空闲;闲时;发热;风扇;笔记本;卡顿;idle</source>
-        <translation>空閒;閒時;發熱;風扇;筆記本;卡頓;idle</translation>
+        <translation>空閒;閒時;發熱;風扇;筆電;卡頓;idle</translation>
     </message>
     <message>
         <source>网址;网页;搜索引擎;书签;添加;url</source>
@@ -9925,7 +9925,7 @@
     </message>
     <message>
         <source>双击按键打开</source>
-        <translation>雙擊按鍵開啟</translation>
+        <translation>按兩下按鍵開啟</translation>
     </message>
     <message>
         <source>快捷键;热键;组合键;hotkey</source>
@@ -9933,11 +9933,11 @@
     </message>
     <message>
         <source>按住连按快捷键，松开粘贴</source>
-        <translation>按住連按快捷鍵，鬆開貼上</translation>
+        <translation>按住連按快捷鍵，放開貼上</translation>
     </message>
     <message>
         <source>快捷键;按住;连按;松开;选择;Ditto;hotkey</source>
-        <translation>快捷鍵;按住;連按;鬆開;選擇;Ditto;hotkey</translation>
+        <translation>快捷鍵;按住;連按;放開;選擇;Ditto;hotkey</translation>
     </message>
     <message>
         <source>快捷键;数字键;序号;Alt+1;Ctrl+1;冲突;hotkey</source>
@@ -9985,7 +9985,7 @@
     </message>
     <message>
         <source>过期;天数;自动删除;自定义;一直保留</source>
-        <translation>過期;天數;自動刪除;自定義;一直保留</translation>
+        <translation>過期;天數;自動刪除;自訂;一直保留</translation>
     </message>
     <message>
         <source>天</source>
@@ -10044,15 +10044,15 @@
     </message>
     <message>
         <source>PowerToys 的“查找鼠标”也是双击左 Ctrl，两边会一起出来。</source>
-        <translation>PowerToys 的「查詢滑鼠」也是雙擊左 Ctrl，兩邊會一起出來。</translation>
+        <translation>PowerToys 的「查詢滑鼠」也是按兩下左 Ctrl，兩邊會一起出來。</translation>
     </message>
     <message>
         <source>PowerToys 的“查找鼠标”也是双击右 Ctrl，两边会一起出来。</source>
-        <translation>PowerToys 的「查詢滑鼠」也是雙擊右 Ctrl，兩邊會一起出來。</translation>
+        <translation>PowerToys 的「查詢滑鼠」也是按兩下右 Ctrl，兩邊會一起出來。</translation>
     </message>
     <message>
         <source>Pulse 的全局搜索也是双击 Ctrl，两边会一起出来。可在 Pulse 设置里关掉“连按两次 Ctrl 呼出”，或给 Win顺 换个键。</source>
-        <translation>Pulse 的全域搜尋也是雙擊 Ctrl，兩邊會一起出來。可在 Pulse 設定裡關掉「連按兩次 Ctrl 喚出」，或給 Win順 換個鍵。</translation>
+        <translation>Pulse 的全域搜尋也是按兩下 Ctrl，兩邊會一起出來。可在 Pulse 設定裡關掉「連按兩次 Ctrl 喚出」，或給 Win順 換個鍵。</translation>
     </message>
     <message>
         <source>Win顺 改用右 Ctrl</source>
@@ -10126,7 +10126,7 @@
     <message>
         <source>1. 打开 Opus 的“首选项 › 文件显示栏 › 鼠标 › 背景事件”（英文版：Preferences › File Displays › Mouse › Background Events），勾上“左键双击”下的“默认”
 2. 把它右边的命令（预填的 Go UP BACK 是回上一级）换成下面这条，点“确定”</source>
-        <translation>1. 開啟 Opus 的「首選項 › 檔案顯示欄 › 滑鼠 › 背景事件」（英文版：Preferences › File Displays › Mouse › Background Events），勾上「左鍵雙擊」下的「預設」
+        <translation>1. 開啟 Opus 的「首選項 › 檔案顯示欄 › 滑鼠 › 背景事件」（英文版：Preferences › File Displays › Mouse › Background Events），勾上「左鍵按兩下」下的「預設」
 2. 把它右邊的命令（預填的 Go UP BACK 是回上一級）換成下面這條，點「確定」</translation>
     </message>
     <message>
@@ -10288,7 +10288,7 @@
     </message>
     <message>
         <source>安装官方“云备份”插件，支持 WebDAV 与 GitHub 私有仓库</source>
-        <translation>安裝官方「雲備份」外掛，支援 WebDAV 與 GitHub 私有倉庫</translation>
+        <translation>安裝官方「雲端備份」外掛，支援 WebDAV 與 GitHub 私有倉庫</translation>
     </message>
     <message>
         <source>插件未开启，在插件卡片上启用并配置</source>
@@ -10304,7 +10304,7 @@
     </message>
     <message>
         <source>通过同步盘文件夹或“云备份”插件同步多台电脑的设置</source>
-        <translation>透過同步盤資料夾或「雲備份」外掛同步多臺電腦的設定</translation>
+        <translation>透過同步盤資料夾或「雲端備份」外掛同步多臺電腦的設定</translation>
     </message>
     <message>
         <source>开启后几台电脑的收藏和分组保持一致，删改会同步；关闭则各自管理，不互发也不接收</source>
@@ -10312,7 +10312,7 @@
     </message>
     <message>
         <source>从 ZIP 备份恢复所选内容；当前设置会先自动备份，随后重启</source>
-        <translation>從 ZIP 備份恢復所選內容；目前設定會先自動備份，隨後重啟</translation>
+        <translation>從 ZIP 備份恢復所選內容；目前設定會先自動備份，隨後重新啟動</translation>
     </message>
     <message>
         <source>已开启：密码和 API 密钥加密随备份保存</source>
@@ -10352,7 +10352,7 @@
     </message>
     <message>
         <source>游戏全屏或隐藏鼠标指针时不响应，避免误触</source>
-        <translation>遊戲全螢幕或隱藏滑鼠指標時不響應，避免誤觸</translation>
+        <translation>遊戲全螢幕或隱藏滑鼠指標時不回應，避免誤觸</translation>
     </message>
     <message>
         <source>热键;组合键;搜索框;hotkey;shortcut</source>
@@ -10380,7 +10380,7 @@
     </message>
     <message>
         <source>搜索框已打开时再按一次呼出键（组合键或双击修饰键）：可直接关闭，或展开为搜索面板并保留已输入的字；面板里再按一次才关闭</source>
-        <translation>搜尋框已開啟時再按一次喚出鍵（組合鍵或雙擊修飾鍵）：可直接關閉，或展開為搜尋面板並保留已輸入的字；面板裡再按一次才關閉</translation>
+        <translation>搜尋框已開啟時再按一次喚出鍵（組合鍵或按兩下修飾鍵）：可直接關閉，或展開為搜尋面板並保留已輸入的字；面板裡再按一次才關閉</translation>
     </message>
     <message>
         <source>当前界面风格不支持透明；可切换为精修原生、品牌色彩或液态玻璃</source>
@@ -10388,7 +10388,7 @@
     </message>
     <message>
         <source>需将“常规 › 界面绘制方式”设为“显卡加速”</source>
-        <translation>需將「常規 › 介面繪製方式」設為「顯示卡加速」</translation>
+        <translation>需將「一般 › 介面繪製方式」設為「顯示卡加速」</translation>
     </message>
     <message>
         <source>需先开启 Windows 设置里的“透明效果”</source>
@@ -10412,7 +10412,7 @@
     </message>
     <message>
         <source>修改后重启生效</source>
-        <translation>修改後重啟生效</translation>
+        <translation>修改後重新啟動生效</translation>
     </message>
     <message>
         <source>也可按 Ctrl++ / Ctrl+- / Ctrl+0 快捷切换</source>
@@ -10432,7 +10432,7 @@
     </message>
     <message>
         <source>包含最大化状态；关掉后清除已记住的大小。双击边框可随时恢复默认；搜索框的打开形态请在“结果列表 › 操作习惯 › 默认打开形态”里选择</source>
-        <translation>包含最大化狀態；關掉後清除已記住的大小。雙擊邊框可隨時恢復預設；搜尋框的開啟形態請在「結果列表 › 操作習慣 › 預設開啟形態」裡選擇</translation>
+        <translation>包含最大化狀態；關掉後清除已記住的大小。按兩下邊框可隨時恢復預設；搜尋框的開啟形態請在「結果列表 › 操作習慣 › 預設開啟形態」裡選擇</translation>
     </message>
     <message>
         <source>搜索框和剪贴板打开时滑入淡入，关闭时淡出。Windows 关掉“动画效果”时始终无动画</source>
@@ -10548,7 +10548,7 @@
     </message>
     <message>
         <source>修复并重启</source>
-        <translation>修復並重啟</translation>
+        <translation>修復並重新啟動</translation>
     </message>
     <message>
         <source>索引服务装在一个别的程序能改动的位置，有安全风险。请从安装该服务的 Win顺 点“修复”，或改用为所有用户安装</source>
@@ -10584,7 +10584,7 @@
     </message>
     <message>
         <source>“Win顺 索引服务”正在运行，但无法连接或版本不匹配。点“修复并重启”重新注册并启动（需要管理员权限一次）</source>
-        <translation>「Win順 索引服務」正在執行，但無法連線或版本不匹配。點「修復並重啟」重新註冊並啟動（需要系統管理員權限一次）</translation>
+        <translation>「Win順 索引服務」正在執行，但無法連線或版本不匹配。點「修復並重新啟動」重新註冊並啟動（需要系統管理員權限一次）</translation>
     </message>
     <message>
         <source>“Win顺 索引服务”正在运行，但无法连接或版本不匹配。请重新运行安装程序修复</source>
@@ -10628,7 +10628,7 @@
     </message>
     <message>
         <source>已安装 Windows 服务“Win顺 索引服务”，它替普通权限的 Win顺 读取主文件表。这个账户不是管理员，不能卸载它</source>
-        <translation>已安裝 Windows 服務「Win順 索引服務」，它替普通權限的 Win順 讀取主檔案表。這個賬戶不是系統管理員，不能解除安裝它</translation>
+        <translation>已安裝 Windows 服務「Win順 索引服務」，它替普通權限的 Win順 讀取主檔案表。這個帳戶不是系統管理員，不能解除安裝它</translation>
     </message>
     <message>
         <source>你在这台电脑上没有管理员权限，装不了索引服务。Win顺 按文件夹遍历整个磁盘</source>
@@ -10716,11 +10716,11 @@
     </message>
     <message>
         <source>单击打开</source>
-        <translation>單擊開啟</translation>
+        <translation>按一下開啟</translation>
     </message>
     <message>
         <source>双击打开</source>
-        <translation>雙擊開啟</translation>
+        <translation>按兩下開啟</translation>
     </message>
     <message>
         <source>默认使用系统右键菜单</source>
@@ -10864,7 +10864,7 @@
     </message>
     <message>
         <source>无结果时：常规搜索完全不变，仅在无匹配时自动兜底（≥3 字符），零额外开销；始终开启：常规结果优先，模糊结果排后，搜索框旁显示 fz。关闭后仍可用 fz: 前缀按需触发（如 fz:rpt）</source>
-        <translation>無結果時：常規搜尋完全不變，僅在無匹配時自動兜底（≥3 字元），零額外開銷；始終開啟：常規結果優先，模糊結果排後，搜尋框旁顯示 fz。關閉後仍可用 fz: 字首按需觸發（如 fz:rpt）</translation>
+        <translation>無結果時：一般搜尋完全不變，僅在無匹配時自動備援（≥3 字元），零額外開銷；始終開啟：一般結果優先，模糊結果排後，搜尋框旁顯示 fz。關閉後仍可用 fz: 字首按需觸發（如 fz:rpt）</translation>
     </message>
     <message>
         <source>无结果时</source>
@@ -10904,7 +10904,7 @@
     </message>
     <message>
         <source>没有找到;无结果;默认搜索;兜底;fallback;no results;default search</source>
-        <translation>沒有找到;無結果;預設搜尋;兜底;fallback;no results;default search</translation>
+        <translation>沒有找到;無結果;預設搜尋;備援;fallback;no results;default search</translation>
     </message>
     <message>
         <source>在“全部”里什么都没找到时，列出一行用上面第一个能搜索的网站搜这些字，按 Enter 打开。想换网站，点它那一行的“置顶”</source>
@@ -10940,7 +10940,7 @@
     </message>
     <message>
         <source>单击一条时</source>
-        <translation>單擊一條時</translation>
+        <translation>按一下一條時</translation>
     </message>
     <message>
         <source>仅选中</source>
@@ -10972,7 +10972,7 @@
     </message>
     <message>
         <source>单击;点击;点一下;仅选中;不预览;关闭;off;单击复制;单击粘贴;只复制;直接粘贴;双击;远程;手机;触屏</source>
-        <translation>單擊;點選;點一下;僅選中;不預覽;關閉;off;單擊複製;單擊貼上;只複製;直接貼上;雙擊;遠端;手機;觸屏</translation>
+        <translation>按一下;點選;點一下;僅選中;不預覽;關閉;off;按一下複製;按一下貼上;只複製;直接貼上;按兩下;遠端;手機;觸屏</translation>
     </message>
     <message>
         <source>粘贴后保持位置</source>
@@ -11056,7 +11056,7 @@
     </message>
     <message>
         <source>数量;条数;上限;自定义</source>
-        <translation>數量;條數;上限;自定義</translation>
+        <translation>數量;條數;上限;自訂</translation>
     </message>
     <message>
         <source>导入剪贴板历史</source>
@@ -11136,7 +11136,7 @@
     </message>
     <message>
         <source>去掉字体、颜色、链接等格式，单击、双击、Enter、数字键和快速粘贴均生效；文件和图片照常粘贴</source>
-        <translation>去掉字型、顏色、連結等格式，單擊、雙擊、Enter、數字鍵和快速貼上均生效；檔案和圖片照常貼上</translation>
+        <translation>去掉字型、顏色、連結等格式，按一下、按兩下、Enter、數字鍵和快速貼上均生效；檔案和圖片照常貼上</translation>
     </message>
     <message>
         <source>适合禁用 Ctrl+V 的密码框或远程桌面（限 2000 字内纯文本）</source>
@@ -11144,7 +11144,7 @@
     </message>
     <message>
         <source>更长文字、图片和文件仍用常规粘贴；不开启时也可在右键菜单选“逐字输入”。中途按 Esc 或切窗立即停止，管理员程序窗口中无法模拟输入</source>
-        <translation>更長文字、圖片和檔案仍用常規貼上；不開啟時也可在右鍵選單選「逐字輸入」。中途按 Esc 或切窗立即停止，系統管理員程式視窗中無法模擬輸入</translation>
+        <translation>更長文字、圖片和檔案仍用一般貼上；不開啟時也可在右鍵選單選「逐字輸入」。中途按 Esc 或切窗立即停止，系統管理員程式視窗中無法模擬輸入</translation>
     </message>
     <message>
         <source>粘贴后不收起，适合连续粘贴多条；按 Esc 关闭，Ctrl+T 临时取消</source>
@@ -11172,7 +11172,7 @@
     </message>
     <message>
         <source>悬停;预览;中键;侧边预览;hover;preview</source>
-        <translation>懸停;預覽;中鍵;側邊預覽;hover;preview</translation>
+        <translation>游標停留;預覽;中鍵;側邊預覽;hover;preview</translation>
     </message>
     <message>
         <source>按钮;操作;右键;row buttons;actions</source>
@@ -11200,7 +11200,7 @@
     </message>
     <message>
         <source>双击 %1 已可打开，此处可再加一个键</source>
-        <translation>雙擊 %1 已可開啟，此處可再加一個鍵</translation>
+        <translation>按兩下 %1 已可開啟，此處可再加一個鍵</translation>
     </message>
     <message>
         <source>支持左右 Ctrl/Alt/Shift、Caps Lock 或 F 键</source>
@@ -11344,7 +11344,7 @@
     </message>
     <message>
         <source>备份设置、收藏夹和添加的插件，不含索引和历史记录。</source>
-        <translation>備份設定、收藏夾和新增的外掛，不含索引和歷史記錄。</translation>
+        <translation>備份設定、最愛和新增的外掛，不含索引和歷史記錄。</translation>
     </message>
     <message>
         <source>自动备份设置</source>
@@ -11360,15 +11360,15 @@
     </message>
     <message>
         <source>云备份（WebDAV / GitHub）</source>
-        <translation>雲備份（WebDAV / GitHub）</translation>
+        <translation>雲端備份（WebDAV / GitHub）</translation>
     </message>
     <message>
         <source>云备份;WebDAV;坚果云;Nextcloud;NAS;alist;GitHub;云端;备份;同步;cloud;backup;sync</source>
-        <translation>雲備份;WebDAV;堅果雲;Nextcloud;NAS;alist;GitHub;雲端;備份;同步;cloud;backup;sync</translation>
+        <translation>雲端備份;WebDAV;堅果雲;Nextcloud;NAS;alist;GitHub;雲端;備份;同步;cloud;backup;sync</translation>
     </message>
     <message>
         <source>同步;多台电脑;公司电脑;家里;换电脑;云;WebDAV;GitHub;坚果云;云备份;sync;cloud</source>
-        <translation>同步;多臺電腦;公司電腦;家裡;換電腦;雲;WebDAV;GitHub;堅果雲;雲備份;sync;cloud</translation>
+        <translation>同步;多臺電腦;公司電腦;家裡;換電腦;雲;WebDAV;GitHub;堅果雲;雲端備份;sync;cloud</translation>
     </message>
     <message>
         <source>没有同步成功：%1</source>
@@ -11376,7 +11376,7 @@
     </message>
     <message>
         <source>还没有能同步的地方：打开“自动备份设置”选一个同步盘里的文件夹，或在“云备份”插件里填 GitHub / WebDAV</source>
-        <translation>還沒有能同步的地方：開啟「自動備份設定」選一個同步盤裡的資料夾，或在「雲備份」外掛裡填 GitHub / WebDAV</translation>
+        <translation>還沒有能同步的地方：開啟「自動備份設定」選一個同步盤裡的資料夾，或在「雲端備份」外掛裡填 GitHub / WebDAV</translation>
     </message>
     <message>
         <source>已开启。在另一台电脑上连到同一个文件夹或云端，打开这个开关</source>
@@ -11476,11 +11476,11 @@
     </message>
     <message>
         <source>重启 Win顺后生效</source>
-        <translation>重啟 Win順後生效</translation>
+        <translation>重新啟動 Win順後生效</translation>
     </message>
     <message>
         <source>立即重启</source>
-        <translation>立即重啟</translation>
+        <translation>立即重新啟動</translation>
     </message>
     <message>
         <source>省内存</source>
@@ -11589,7 +11589,7 @@
     </message>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
     <message>
         <source>条</source>
@@ -11654,7 +11654,7 @@
     </message>
     <message>
         <source>切换时资源管理器会重启，打开的文件夹窗口会关闭</source>
-        <translation>切換時檔案總管會重啟，開啟的資料夾視窗會關閉</translation>
+        <translation>切換時檔案總管會重新啟動，開啟的資料夾視窗會關閉</translation>
     </message>
     <message>
         <source>再次按下快捷键时</source>
@@ -11706,7 +11706,7 @@
     </message>
     <message>
         <source>常规</source>
-        <translation>常規</translation>
+        <translation>一般</translation>
     </message>
     <message>
         <source>快捷键</source>
@@ -11723,7 +11723,7 @@
     </message>
     <message>
         <source>其他（自定义）</source>
-        <translation>其他（自定義）</translation>
+        <translation>其他（自訂）</translation>
     </message>
     <message>
         <source>其他文件管理器的命令</source>
@@ -11731,7 +11731,7 @@
     </message>
     <message>
         <source>文件管理器;自定义;命令;命令行;其他;Tessoa;custom;command</source>
-        <translation>檔案管理器;自定義;命令;命令列;其他;Tessoa;custom;command</translation>
+        <translation>檔案管理器;自訂;命令;命令列;其他;Tessoa;custom;command</translation>
     </message>
     <message>
         <source>打开文件夹</source>
@@ -11811,7 +11811,7 @@
     </message>
     <message>
         <source>字母直达;打开;默认;直接;对话框;另存为;双击</source>
-        <translation>字母直達;開啟;預設;直接;對話方塊;另存新檔;雙擊</translation>
+        <translation>字母直達;開啟;預設;直接;對話方塊;另存新檔;按兩下</translation>
     </message>
     <message>
         <source>快捷键;字母;单手;vim;vi;提示;跳转;直达;hint</source>
@@ -11864,11 +11864,11 @@
     </message>
     <message>
         <source>诊断;日志;索引慢;排查;反馈;显示;字体;错字;乱码;截图;光标;指针;卡顿;diagnostics;log;capture;cursor</source>
-        <translation>診斷;日誌;索引慢;排查;反饋;顯示;字型;錯字;亂碼;截圖;游標;指標;卡頓;diagnostics;log;capture;cursor</translation>
+        <translation>診斷;日誌;索引慢;排查;回饋;顯示;字型;錯字;亂碼;截圖;游標;指標;卡頓;diagnostics;log;capture;cursor</translation>
     </message>
     <message>
         <source>导出后会打开文件夹，把 WinShun-diagnostics.zip 发给开发者即可。包含索引耗时和错误、截图的耗时和卡顿、鼠标指针设置、界面显示和字体的状态，可能含文件路径；不含设置、剪贴板或文档正文。界面显示不对时先导出再重启，重启后就查不到了。诊断记录最多 3 MB，过期自动清理；诊断包只保留一份</source>
-        <translation>匯出後會開啟資料夾，把 WinShun-diagnostics.zip 發給開發者即可。包含索引耗時和錯誤、截圖的耗時和卡頓、滑鼠指標設定、介面顯示和字型的狀態，可能含檔案路徑；不含設定、剪貼簿或文件正文。介面顯示不對時先匯出再重啟，重啟後就查不到了。診斷記錄最多 3 MB，過期自動清理；診斷包只保留一份</translation>
+        <translation>匯出後會開啟資料夾，把 WinShun-diagnostics.zip 發給開發者即可。包含索引耗時和錯誤、截圖的耗時和卡頓、滑鼠指標設定、介面顯示和字型的狀態，可能含檔案路徑；不含設定、剪貼簿或文件正文。介面顯示不對時先匯出再重新啟動，重新啟動後就查不到了。診斷記錄最多 3 MB，過期自動清理；診斷包只保留一份</translation>
     </message>
     <message>
         <source>正在导出…</source>
@@ -11896,7 +11896,7 @@
     </message>
     <message>
         <source>双击 %1</source>
-        <translation>雙擊 %1</translation>
+        <translation>按兩下 %1</translation>
     </message>
     <message>
         <source>剪贴板 · %1</source>
@@ -12103,19 +12103,19 @@
     </message>
     <message>
         <source>悬停提示</source>
-        <translation>懸停提示</translation>
+        <translation>工具提示</translation>
     </message>
     <message>
         <source>悬停;提示;气泡;工具提示;说明;遮挡;tooltip;hover;tip</source>
-        <translation>懸停;提示;氣泡;工具提示;說明;遮擋;tooltip;hover;tip</translation>
+        <translation>游標停留;提示;氣泡;工具提示;說明;遮擋;tooltip;hover;tip</translation>
     </message>
     <message>
         <source>显示哪些悬停提示</source>
-        <translation>顯示哪些懸停提示</translation>
+        <translation>顯示哪些工具提示</translation>
     </message>
     <message>
         <source>悬停;提示;分类;界面;按钮;类型条;结果行;操作;剪贴板;文件夹菜单;路径;tooltip;hover;actions;paths</source>
-        <translation>懸停;提示;分類;介面;按鈕;類型條;結果行;操作;剪貼簿;資料夾選單;路徑;tooltip;hover;actions;paths</translation>
+        <translation>游標停留;提示;分類;介面;按鈕;類型條;結果行;操作;剪貼簿;資料夾選單;路徑;tooltip;hover;actions;paths</translation>
     </message>
     <message>
         <source>界面与按钮</source>
@@ -12127,7 +12127,7 @@
     </message>
     <message>
         <source>路径与详情</source>
-        <translation>路徑與詳情</translation>
+        <translation>路徑與詳細資訊</translation>
     </message>
     <message>
         <source>索引范围;范围;整个磁盘;选中的文件夹;工作文件夹;普通用户;没有管理员权限;scope</source>
@@ -12241,7 +12241,7 @@
     </message>
     <message>
         <source>常用;常用应用;应用;图标;任务栏;搜索框;收藏;隐藏;关闭;自定义;frequent;apps;taskbar</source>
-        <translation>常用;常用應用;應用;圖示;工作列;搜尋框;收藏;隱藏;關閉;自定義;frequent;apps;taskbar</translation>
+        <translation>常用;常用應用;應用;圖示;工作列;搜尋框;收藏;隱藏;關閉;自訂;frequent;apps;taskbar</translation>
     </message>
     <message>
         <source>打开最多的</source>
@@ -12265,7 +12265,7 @@
     </message>
     <message>
         <source>收藏;图标;平铺;网格;多行;排序;拖动;favorite;icon;grid</source>
-        <translation>收藏;圖示;平鋪;網格;多行;排序;拖動;favorite;icon;grid</translation>
+        <translation>收藏;圖示;平鋪;網格;多行;排序;拖曳;favorite;icon;grid</translation>
     </message>
     <message>
         <source>收藏图标最多显示行数</source>
@@ -12306,11 +12306,11 @@
     </message>
     <message>
         <source>单击;双击;点击;鼠标;误触;打开;选中;预览;看内容;click;double;preview</source>
-        <translation>單擊;雙擊;點選;滑鼠;誤觸;開啟;選中;預覽;看內容;click;double;preview</translation>
+        <translation>按一下;按兩下;點選;滑鼠;誤觸;開啟;選中;預覽;看內容;click;double;preview</translation>
     </message>
     <message>
         <source>单击预览</source>
-        <translation>單擊預覽</translation>
+        <translation>按一下預覽</translation>
     </message>
     <message>
         <source>回到上次的位置</source>
@@ -12386,7 +12386,7 @@
     </message>
     <message>
         <source>文件夹菜单;收藏夹;收藏;类型;隐藏;过滤;文件夹;文件;应用;系统设置;自定义命令;插件功能;折叠;展开;favorites;apps;plugins;hide;fold;collapse</source>
-        <translation>資料夾選單;收藏夾;收藏;類型;隱藏;過濾;資料夾;檔案;應用;系統設定;自定義命令;外掛功能;摺疊;展開;favorites;apps;plugins;hide;fold;collapse</translation>
+        <translation>資料夾選單;最愛;收藏;類型;隱藏;過濾;資料夾;檔案;應用;系統設定;自訂命令;外掛功能;摺疊;展開;favorites;apps;plugins;hide;fold;collapse</translation>
     </message>
     <message>
         <source>命令、网址和插件功能</source>
@@ -12398,7 +12398,7 @@
     </message>
     <message>
         <source>双击;中键;空白;此电脑;文件夹菜单;Directory Opus;Opus;dopus</source>
-        <translation>雙擊;中鍵;空白;本機;資料夾選單;Directory Opus;Opus;dopus</translation>
+        <translation>按兩下;中鍵;空白;本機;資料夾選單;Directory Opus;Opus;dopus</translation>
     </message>
     <message>
         <source>已在 Opus 的设置里加好，按“触发方式”弹出</source>
@@ -12422,7 +12422,7 @@
     </message>
     <message>
         <source>常用位置;弹出;已打开;目录;文件夹;剪贴板;收藏夹;最近;隐私;对话框;open;clipboard;favorites;recent;privacy</source>
-        <translation>常用位置;彈出;已開啟;目錄;資料夾;剪貼簿;收藏夾;最近;隱私;對話方塊;open;clipboard;favorites;recent;privacy</translation>
+        <translation>常用位置;彈出;已開啟;目錄;資料夾;剪貼簿;最愛;最近;隱私;對話方塊;open;clipboard;favorites;recent;privacy</translation>
     </message>
     <message>
         <source>已打开文件夹</source>
@@ -12612,7 +12612,7 @@
     </message>
     <message>
         <source>代理;翻墙;梯子;科学上网;Clash;v2ray;GitHub;连不上;超时;插件库;更新;网络;proxy;vpn;timeout</source>
-        <translation>代理;翻牆;梯子;科學上網;Clash;v2ray;GitHub;連不上;超時;外掛庫;更新;網路;proxy;vpn;timeout</translation>
+        <translation>代理;翻牆;梯子;科學上網;Clash;v2ray;GitHub;連不上;逾時;外掛庫;更新;網路;proxy;vpn;timeout</translation>
     </message>
     <message>
         <source>不使用代理</source>
@@ -12628,7 +12628,7 @@
     </message>
     <message>
         <source>HTTP 代理，地址写 127.0.0.1:7890 或 http://127.0.0.1:7890。改完马上生效，不用重启</source>
-        <translation>HTTP 代理，地址寫 127.0.0.1:7890 或 http://127.0.0.1:7890。改完馬上生效，不用重啟</translation>
+        <translation>HTTP 代理，地址寫 127.0.0.1:7890 或 http://127.0.0.1:7890。改完馬上生效，不用重新啟動</translation>
     </message>
     <message>
         <source>预览文件</source>
@@ -12640,7 +12640,7 @@
     </message>
     <message>
         <source>预览;跟随;鼠标;悬停;指向;划过;选中;大文件;卡;hover;preview</source>
-        <translation>預覽;跟隨;滑鼠;懸停;指向;劃過;選中;大檔案;卡;hover;preview</translation>
+        <translation>預覽;跟隨;滑鼠;游標停留;指向;劃過;選中;大檔案;卡;hover;preview</translation>
     </message>
     <message>
         <source>鼠标所指</source>
@@ -12676,7 +12676,7 @@
     </message>
     <message>
         <source>最近;历史;数量;条数;上限;自定义;recent</source>
-        <translation>最近;歷史;數量;條數;上限;自定義;recent</translation>
+        <translation>最近;歷史;數量;條數;上限;自訂;recent</translation>
     </message>
     <message>
         <source>不输入时显示收藏</source>
@@ -12688,7 +12688,7 @@
     </message>
     <message>
         <source>全屏时不响应剪贴板快捷键</source>
-        <translation>全螢幕時不響應剪貼簿快捷鍵</translation>
+        <translation>全螢幕時不回應剪貼簿快捷鍵</translation>
     </message>
     <message>
         <source>全屏;游戏;快捷键;屏蔽;暂停;clipboard;fullscreen</source>
@@ -12696,7 +12696,7 @@
     </message>
     <message>
         <source>双击修饰键呼出</source>
-        <translation>雙擊修飾鍵喚出</translation>
+        <translation>按兩下修飾鍵喚出</translation>
     </message>
     <message>
         <source>全局组合键与连按行为</source>
@@ -12872,7 +12872,7 @@
     </message>
     <message>
         <source>输入法用 Shift 切换中英文时，双击会切换两次并回到原状态。管理员或部分输入法窗口中需要 Win顺 服务支持</source>
-        <translation>輸入法用 Shift 切換中英文時，雙擊會切換兩次並回到原狀態。系統管理員或部分輸入法視窗中需要 Win順 服務支援</translation>
+        <translation>輸入法用 Shift 切換中英文時，按兩下會切換兩次並回到原狀態。系統管理員或部分輸入法視窗中需要 Win順 服務支援</translation>
     </message>
     <message>
         <source>管理员或部分输入法窗口中需要 Win顺 服务支持</source>
@@ -12888,7 +12888,7 @@
     </message>
     <message>
         <source>自定义文件管理器不支持读取当前正在显示的文件夹：对话框 Ctrl+G 与搜索框建议仅支持资源管理器、Total Commander、Directory Opus、XYplorer、Pulse、OneCommander、Arke、Tessoa 和 Rustyfiles</source>
-        <translation>自定義檔案管理器不支援讀取目前正在顯示的資料夾：對話方塊 Ctrl+G 與搜尋框建議僅支援檔案總管、Total Commander、Directory Opus、XYplorer、Pulse、OneCommander、Arke、Tessoa 和 Rustyfiles</translation>
+        <translation>自訂檔案管理器不支援讀取目前正在顯示的資料夾：對話方塊 Ctrl+G 與搜尋框建議僅支援檔案總管、Total Commander、Directory Opus、XYplorer、Pulse、OneCommander、Arke、Tessoa 和 Rustyfiles</translation>
     </message>
     <message>
         <source>搜索时可按 Ctrl+Shift+D 临时切换范围</source>
@@ -12904,11 +12904,11 @@
     </message>
     <message>
         <source>双击;左键;中键;鼠标;滚轮;空白;文件夹菜单;Listary;double-click;middle</source>
-        <translation>雙擊;左鍵;中鍵;滑鼠;滾輪;空白;資料夾選單;Listary;double-click;middle</translation>
+        <translation>按兩下;左鍵;中鍵;滑鼠;滾輪;空白;資料夾選單;Listary;double-click;middle</translation>
     </message>
     <message>
         <source>双击鼠标左键</source>
-        <translation>雙擊滑鼠左鍵</translation>
+        <translation>按兩下滑鼠左鍵</translation>
     </message>
     <message>
         <source>触发位置</source>
@@ -12948,11 +12948,11 @@
     </message>
     <message>
         <source>收藏夹中包含收藏的文件夹、文件、应用和自定义命令。最近文件夹取自 Windows 的“最近使用”记录和 Win顺 自己的历史（打开的是文件就算它所在的文件夹），新的在前，不含网络盘；关掉“记住搜索和打开过的项目”后不列</source>
-        <translation>收藏夾中包含收藏的資料夾、檔案、應用和自定義命令。最近資料夾取自 Windows 的「最近使用」記錄和 Win順 自己的歷史（開啟的是檔案就算它所在的資料夾），新的在前，不含網路盤；關掉「記住搜尋和開啟過的專案」後不列</translation>
+        <translation>最愛中包含收藏的資料夾、檔案、應用和自訂命令。最近資料夾取自 Windows 的「最近使用」記錄和 Win順 自己的歷史（開啟的是檔案就算它所在的資料夾），新的在前，不含網路盤；關掉「記住搜尋和開啟過的專案」後不列</translation>
     </message>
     <message>
         <source>双击;文件夹菜单;收藏;收藏夹;自定义命令;最近;最近打开;其他窗口;别的窗口;已打开</source>
-        <translation>雙擊;資料夾選單;收藏;收藏夾;自定義命令;最近;最近開啟;其他視窗;別的視窗;已開啟</translation>
+        <translation>按兩下;資料夾選單;收藏;最愛;自訂命令;最近;最近開啟;其他視窗;別的視窗;已開啟</translation>
     </message>
     <message>
         <source>支持资源管理器、桌面、Directory Opus、Total Commander、XYplorer、OneCommander、Arke 及“打开/另存为”对话框（在当前窗口跳转）；在 Pulse 中交给 Pulse 处理；在其他窗口中用默认文件管理器打开。再按一次关闭</source>
@@ -12960,11 +12960,11 @@
     </message>
     <message>
         <source>可拖动搜索框左右边缘调宽，双击边缘恢复默认</source>
-        <translation>可拖動搜尋框左右邊緣調寬，雙擊邊緣恢復預設</translation>
+        <translation>可拖曳搜尋框左右邊緣調寬，按兩下邊緣恢復預設</translation>
     </message>
     <message>
         <source>文件名仍显示不全时，鼠标悬停在该行上会显示完整名称和路径</source>
-        <translation>檔名仍顯示不全時，滑鼠懸停在該行上會顯示完整名稱和路徑</translation>
+        <translation>檔名仍顯示不全時，滑鼠游標停留在該行上會顯示完整名稱和路徑</translation>
     </message>
     <message>
         <source>搜索框显示行数</source>
@@ -13032,7 +13032,7 @@
     </message>
     <message>
         <source>按住快捷键里的 Ctrl、Alt、Shift 或 Win，每再按一下就往下选一条，松开就粘贴；按住约一秒再松开，粘贴第一条；按住时按 Esc 不粘贴。开启后按住再按快捷键不再关闭窗口</source>
-        <translation>按住快捷鍵裡的 Ctrl、Alt、Shift 或 Win，每再按一下就往下選一條，鬆開就貼上；按住約一秒再鬆開，貼上第一條；按住時按 Esc 不貼上。開啟後按住再按快捷鍵不再關閉視窗</translation>
+        <translation>按住快捷鍵裡的 Ctrl、Alt、Shift 或 Win，每再按一下就往下選一條，放開就貼上；按住約一秒再放開，貼上第一條；按住時按 Esc 不貼上。開啟後按住再按快捷鍵不再關閉視窗</translation>
     </message>
     <message>
         <source>桌面</source>
@@ -13080,23 +13080,23 @@
     </message>
     <message>
         <source>左键单击托盘图标</source>
-        <translation>左鍵單擊系統匣圖示</translation>
+        <translation>左鍵按一下系統匣圖示</translation>
     </message>
     <message>
         <source>托盘;通知区域;左键;单击;点击;图标;tray;left click</source>
-        <translation>系統匣;通知區域;左鍵;單擊;點選;圖示;tray;left click</translation>
+        <translation>系統匣;通知區域;左鍵;按一下;點選;圖示;tray;left click</translation>
     </message>
     <message>
         <source>中键单击托盘图标</source>
-        <translation>中鍵單擊系統匣圖示</translation>
+        <translation>中鍵按一下系統匣圖示</translation>
     </message>
     <message>
         <source>托盘;通知区域;中键;滚轮;单击;点击;设置;截图历史;tray;middle click</source>
-        <translation>系統匣;通知區域;中鍵;滾輪;單擊;點選;設定;截圖歷史;tray;middle click</translation>
+        <translation>系統匣;通知區域;中鍵;滾輪;按一下;點選;設定;截圖歷史;tray;middle click</translation>
     </message>
     <message>
         <source>收藏夹里显示的类型</source>
-        <translation>收藏夾裡顯示的類型</translation>
+        <translation>最愛裡顯示的類型</translation>
     </message>
     <message>
         <source>文件</source>
@@ -13112,7 +13112,7 @@
     </message>
     <message>
         <source>收藏夹显示方式</source>
-        <translation>收藏夾顯示方式</translation>
+        <translation>最愛顯示方式</translation>
     </message>
     <message>
         <source>最近的文件夹显示方式</source>
@@ -13148,7 +13148,7 @@
     </message>
     <message>
         <source>文件夹菜单;直接显示收藏夹;直接显示;收藏;收藏夹;一级;二级;平铺;全部;数量;更多;展开;折叠;Listary;inline;favorites</source>
-        <translation>資料夾選單;直接顯示收藏夾;直接顯示;收藏;收藏夾;一級;二級;平鋪;全部;數量;更多;展開;摺疊;Listary;inline;favorites</translation>
+        <translation>資料夾選單;直接顯示最愛;直接顯示;收藏;最愛;一級;二級;平鋪;全部;數量;更多;展開;摺疊;Listary;inline;favorites</translation>
     </message>
     <message>
         <source>文件夹菜单;直接显示最近的文件夹;直接显示;最近;一级;二级;平铺;全部;数量;更多;展开;折叠;Listary;inline;recent;folders</source>
@@ -13160,7 +13160,7 @@
     </message>
     <message>
         <source>启动时请求管理员权限，直接读取主文件表和变更日志；取消后本次用普通权限，保留选择。开机自启也以管理员身份</source>
-        <translation>啟動時請求系統管理員權限，直接讀取主檔案表和變更日誌；取消後本次用普通權限，保留選擇。開機自啟也以系統管理員身分</translation>
+        <translation>啟動時請求系統管理員權限，直接讀取主檔案表和變更日誌；取消後本次用普通權限，保留選擇。開機自動啟動也以系統管理員身分</translation>
     </message>
     <message>
         <source>记住搜索和打开过的项目</source>
@@ -13196,7 +13196,7 @@
     </message>
     <message>
         <source>管理员窗口里双击没反应</source>
-        <translation>系統管理員視窗裡雙擊沒反應</translation>
+        <translation>系統管理員視窗裡按兩下沒反應</translation>
     </message>
     <message>
         <source>管理员;任务管理器;注册表;没反应;提权;索引服务;admin;task manager;registry</source>
@@ -13208,11 +13208,11 @@
     </message>
     <message>
         <source>双击后做什么</source>
-        <translation>雙擊後做什麼</translation>
+        <translation>按兩下後做什麼</translation>
     </message>
     <message>
         <source>剪贴板;截图;插件;双击;动作;clipboard;plugin;double tap</source>
-        <translation>剪貼簿;截圖;外掛;雙擊;動作;clipboard;plugin;double tap</translation>
+        <translation>剪貼簿;截圖;外掛;按兩下;動作;clipboard;plugin;double tap</translation>
     </message>
     <message>
         <source>纯净搜索模式</source>
@@ -13248,7 +13248,7 @@
     </message>
     <message>
         <source>每个双击键只执行一个动作。列表只显示支持此功能的已启用插件；原组合键仍可使用</source>
-        <translation>每個雙擊鍵只執行一個動作。列表只顯示支援此功能的已啟用外掛；原組合鍵仍可使用</translation>
+        <translation>每個按兩下鍵只執行一個動作。列表只顯示支援此功能的已啟用外掛；原組合鍵仍可使用</translation>
     </message>
     <message>
         <source>右键 Logo 的行为</source>
@@ -13260,7 +13260,7 @@
     </message>
     <message>
         <source>右键;Logo;位置;归位;靠上;居中;拖动;logo;position</source>
-        <translation>右鍵;Logo;位置;歸位;靠上;居中;拖動;logo;position</translation>
+        <translation>右鍵;Logo;位置;歸位;靠上;居中;拖曳;logo;position</translation>
     </message>
     <message>
         <source>位置菜单</source>
@@ -13276,7 +13276,7 @@
     </message>
     <message>
         <source>上次拖动位置</source>
-        <translation>上次拖動位置</translation>
+        <translation>上次拖曳位置</translation>
     </message>
     <message>
         <source>再次打开时恢复预览</source>
@@ -13340,7 +13340,7 @@
     </message>
     <message>
         <source>恢复并重启</source>
-        <translation>恢復並重啟</translation>
+        <translation>恢復並重新啟動</translation>
     </message>
     <message>
         <source>恢复这份备份？</source>
@@ -13360,7 +13360,7 @@
     </message>
     <message>
         <source>收藏夹，和“打开/另存为”对话框里固定的文件夹</source>
-        <translation>收藏夾，和「開啟/另存新檔」對話方塊裡固定的資料夾</translation>
+        <translation>最愛，和「開啟/另存新檔」對話方塊裡固定的資料夾</translation>
     </message>
     <message>
         <source>新的备份密码</source>
@@ -13416,7 +13416,7 @@
     </message>
     <message>
         <source>快捷键;按键;自定义;贴图;贴到屏幕;F3;钉住;Ctrl+T;预览;Alt+P;分组;Ctrl+G;固定;Ctrl+P;编辑;Ctrl+E;保存;Ctrl+S;备注;遮住;clipboard;shortcut;hotkey</source>
-        <translation>快捷鍵;按鍵;自定義;貼圖;貼到螢幕;F3;釘住;Ctrl+T;預覽;Alt+P;分組;Ctrl+G;固定;Ctrl+P;編輯;Ctrl+E;儲存;Ctrl+S;備註;遮住;clipboard;shortcut;hotkey</translation>
+        <translation>快捷鍵;按鍵;自訂;貼圖;貼到螢幕;F3;釘住;Ctrl+T;預覽;Alt+P;分組;Ctrl+G;固定;Ctrl+P;編輯;Ctrl+E;儲存;Ctrl+S;備註;遮住;clipboard;shortcut;hotkey</translation>
     </message>
     <message>
         <source>固定后的条目不会过期</source>
@@ -13448,15 +13448,15 @@
     </message>
     <message>
         <source>选同步盘里的文件夹（OneDrive、坚果云等），备份会跟着同步到云上；要直连 WebDAV 或 GitHub 私有仓库，请用下方的“云备份”插件。</source>
-        <translation>選同步盤裡的資料夾（OneDrive、堅果雲等），備份會跟著同步到雲上；要直連 WebDAV 或 GitHub 私有倉庫，請用下方的「雲備份」外掛。</translation>
+        <translation>選同步盤裡的資料夾（OneDrive、堅果雲等），備份會跟著同步到雲上；要直連 WebDAV 或 GitHub 私有倉庫，請用下方的「雲端備份」外掛。</translation>
     </message>
     <message>
         <source>双击;连按;呼出;剪切板;自定义;double tap;double ctrl;double alt;double shift;caps lock</source>
-        <translation>雙擊;連按;喚出;剪貼簿;自定義;double tap;double ctrl;double alt;double shift;caps lock</translation>
+        <translation>按兩下;連按;喚出;剪貼簿;自訂;double tap;double ctrl;double alt;double shift;caps lock</translation>
     </message>
     <message>
         <source>按一下想双击的键…</source>
-        <translation>按一下想雙擊的鍵…</translation>
+        <translation>按一下想按兩下的鍵…</translation>
     </message>
     <message>
         <source>点击设置按键</source>
@@ -13472,7 +13472,7 @@
     </message>
     <message>
         <source>自定义操作;快捷键;编辑器;打开方式;action;open with</source>
-        <translation>自定義操作;快捷鍵;編輯器;開啟方式;action;open with</translation>
+        <translation>自訂操作;快捷鍵;編輯器;開啟方式;action;open with</translation>
     </message>
     <message>
         <source>添加程序…</source>
@@ -13512,7 +13512,7 @@
     </message>
     <message>
         <source>收藏夹独立;两台电脑收藏不一样;favorites sync</source>
-        <translation>收藏夾獨立;兩臺電腦收藏不一樣;favorites sync</translation>
+        <translation>最愛獨立;兩臺電腦收藏不一樣;favorites sync</translation>
     </message>
     <message>
         <source>打开搜索框</source>
@@ -13532,7 +13532,7 @@
     </message>
     <message>
         <source>悬停;鼠标;停留;自动展开;收藏;最近;对话框;hover</source>
-        <translation>懸停;滑鼠;停留;自動展開;收藏;最近;對話方塊;hover</translation>
+        <translation>游標停留;滑鼠;停留;自動展開;收藏;最近;對話方塊;hover</translation>
     </message>
     <message>
         <source>在空白处弹出文件夹快捷菜单</source>
@@ -13548,7 +13548,7 @@
     </message>
     <message>
         <source>悬停;鼠标;停留;自动展开;历史;history;hover</source>
-        <translation>懸停;滑鼠;停留;自動展開;歷史;history;hover</translation>
+        <translation>游標停留;滑鼠;停留;自動展開;歷史;history;hover</translation>
     </message>
     <message>
         <source>也搜索 Win顺 自己的数据文件夹</source>
@@ -13602,7 +13602,7 @@
     </message>
     <message>
         <source>自定义时段</source>
-        <translation>自定義時段</translation>
+        <translation>自訂時段</translation>
     </message>
     <message>
         <source>每天 %1–%2（单独）</source>
@@ -13689,11 +13689,11 @@
     </message>
     <message>
         <source>Windows 终端（默认配置）</source>
-        <translation>Windows 終端機（預設配置）</translation>
+        <translation>Windows 終端機（預設設定檔）</translation>
     </message>
     <message>
         <source>自定义命令</source>
-        <translation>自定義命令</translation>
+        <translation>自訂命令</translation>
     </message>
 </context>
 <context>
@@ -13775,11 +13775,11 @@
     </message>
     <message>
         <source>选中多行，也可 Ctrl+单击、Shift+单击</source>
-        <translation>選中多行，也可 Ctrl+單擊、Shift+單擊</translation>
+        <translation>選中多行，也可 Ctrl+按一下、Shift+按一下</translation>
     </message>
     <message>
         <source>进入用 ↑ ↓ 或单击选中的文件夹，列出里面的内容；路径输入一半时补全文件夹</source>
-        <translation>進入用 ↑ ↓ 或單擊選中的資料夾，列出裡面的內容；路徑輸入一半時補全資料夾</translation>
+        <translation>進入用 ↑ ↓ 或按一下選中的資料夾，列出裡面的內容；路徑輸入一半時補全資料夾</translation>
     </message>
     <message>
         <source>返回上一级：退出文件夹，回到进入前的搜索</source>
@@ -13907,7 +13907,7 @@
     </message>
     <message>
         <source>按住连按往下选，松开粘贴</source>
-        <translation>按住連按往下選，鬆開貼上</translation>
+        <translation>按住連按往下選，放開貼上</translation>
     </message>
     <message>
         <source>移动与选择</source>
@@ -13919,7 +13919,7 @@
     </message>
     <message>
         <source>选中多条，也可 Ctrl+单击、Shift+单击；按选的顺序一起粘贴</source>
-        <translation>選中多條，也可 Ctrl+單擊、Shift+單擊；按選的順序一起貼上</translation>
+        <translation>選中多條，也可 Ctrl+按一下、Shift+按一下；按選的順序一起貼上</translation>
     </message>
     <message>
         <source>打开或关闭预览</source>
@@ -13991,7 +13991,7 @@
     </message>
     <message>
         <source>拖动顶部</source>
-        <translation>拖動頂部</translation>
+        <translation>拖曳頂部</translation>
     </message>
     <message>
         <source>移动窗口；要每次都开在那里，选“上次的位置”</source>
@@ -14016,7 +14016,7 @@
     <name>ToggleSwitch</name>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
     <message>
         <source>开</source>
@@ -14063,7 +14063,7 @@
     </message>
     <message>
         <source>收藏夹里的应用</source>
-        <translation>收藏夾裡的應用</translation>
+        <translation>最愛裡的應用</translation>
     </message>
     <message>
         <source>开始菜单里的所有应用</source>
@@ -14229,7 +14229,7 @@
     </message>
     <message>
         <source>正在校验安装包…</source>
-        <translation>正在校驗安裝包…</translation>
+        <translation>正在驗證安裝檔…</translation>
     </message>
     <message>
         <source>正在下载插件（%1 / %2）… %3 / %4 MB</source>
@@ -14265,11 +14265,11 @@
     </message>
     <message>
         <source>你现在用的是 %1。下载并校验后自动替换程序文件并重新打开，data 文件夹里的设置和索引原样保留。</source>
-        <translation>你現在用的是 %1。下載並校驗後自動替換程式檔案並重新開啟，data 資料夾裡的設定和索引原樣保留。</translation>
+        <translation>你現在用的是 %1。下載並驗證後自動替換程式檔案並重新開啟，data 資料夾裡的設定和索引原樣保留。</translation>
     </message>
     <message>
         <source>你现在用的是 %1。下载并校验后自动安装并重新打开，设置和索引都会保留。</source>
-        <translation>你現在用的是 %1。下載並校驗後自動安裝並重新開啟，設定和索引都會保留。</translation>
+        <translation>你現在用的是 %1。下載並驗證後自動安裝並重新開啟，設定和索引都會保留。</translation>
     </message>
     <message>
         <source>查看完整说明</source>
@@ -14313,7 +14313,7 @@
     </message>
     <message>
         <source>正在校验…</source>
-        <translation>正在校驗…</translation>
+        <translation>正在驗證…</translation>
     </message>
     <message>
         <source>等待插件…</source>
@@ -14526,7 +14526,7 @@
     </message>
     <message>
         <source>例如 GitHub；留空用网站域名</source>
-        <translation>例如 GitHub；留空用網站域名</translation>
+        <translation>例如 GitHub；留空用網站網域</translation>
     </message>
     <message>
         <source>搜索网址</source>
@@ -14604,7 +14604,7 @@
     <name>ws</name>
     <message>
         <source>找不到后台读取程序 WinShunExtract.exe（可能被安全软件误删或隔离，或安装包文件不完整）。请先在安全软件隔离区恢复并加入白名单，或重新安装 / 覆盖解压 Win顺</source>
-        <translation>找不到背景讀取程式 WinShunExtract.exe（可能被安全軟體誤刪或隔離，或安裝包檔案不完整）。請先在安全軟體隔離區恢復並加入白名單，或重新安裝 / 覆蓋解壓 Win順</translation>
+        <translation>找不到背景讀取程式 WinShunExtract.exe（可能被安全軟體誤刪或隔離，或安裝檔檔案不完整）。請先在安全軟體隔離區恢復並加入白名單，或重新安裝 / 覆蓋解壓 Win順</translation>
     </message>
     <message>
         <source>后台读取程序 WinShunExtract.exe 被系统或安全软件拦截（错误 %1）。请将其加入安全软件白名单后重试</source>
@@ -14616,11 +14616,11 @@
     </message>
     <message>
         <source>后台读取程序 WinShunExtract.exe 未能启动（%1，错误 %2）。请稍后再试；若仍失败，请到「设置 › 常规 › 诊断日志」导出 WinShun-diagnostics.zip 发给开发者</source>
-        <translation>背景讀取程式 WinShunExtract.exe 未能啟動（%1，錯誤 %2）。請稍後再試；若仍失敗，請到「設定 › 常規 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者</translation>
+        <translation>背景讀取程式 WinShunExtract.exe 未能啟動（%1，錯誤 %2）。請稍後再試；若仍失敗，請到「設定 › 一般 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者</translation>
     </message>
     <message>
         <source>后台读取程序 WinShunExtract.exe 未能启动。请稍后再试；若仍失败，请到「设置 › 常规 › 诊断日志」导出 WinShun-diagnostics.zip 发给开发者</source>
-        <translation>背景讀取程式 WinShunExtract.exe 未能啟動。請稍後再試；若仍失敗，請到「設定 › 常規 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者</translation>
+        <translation>背景讀取程式 WinShunExtract.exe 未能啟動。請稍後再試；若仍失敗，請到「設定 › 一般 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者</translation>
     </message>
 </context>
 <context>
@@ -14699,7 +14699,7 @@
     </message>
     <message>
         <source>%1 已用于收藏夹里的一项，请换一个。</source>
-        <translation>%1 已用於收藏夾裡的一項，請換一個。</translation>
+        <translation>%1 已用於最愛裡的一項，請換一個。</translation>
     </message>
     <message>
         <source>%1 已用于一个插件命令，请换一个。</source>
@@ -14809,7 +14809,7 @@
     </message>
     <message>
         <source>双击 Ctrl 打开搜索。首次运行需要一点时间建立文件索引。</source>
-        <translation>雙擊 Ctrl 開啟搜尋。首次執行需要一點時間建立檔案索引。</translation>
+        <translation>按兩下 Ctrl 開啟搜尋。首次執行需要一點時間建立檔案索引。</translation>
     </message>
     <message>
         <source>Win顺 现在有剪贴板历史了</source>
@@ -14849,7 +14849,7 @@
     </message>
     <message>
         <source>没能重启资源管理器</source>
-        <translation>沒能重啟檔案總管</translation>
+        <translation>沒能重新啟動檔案總管</translation>
     </message>
     <message>
         <source>注销后重新登录 Windows 也能生效。</source>
@@ -14891,11 +14891,11 @@
     </message>
     <message>
         <source>双击 Ctrl 打开搜索。便携版按文件夹遍历建立索引；要快一些，可以在设置里安装索引服务，或以管理员身份运行。</source>
-        <translation>雙擊 Ctrl 開啟搜尋。可攜版按資料夾遍歷建立索引；要快一些，可以在設定裡安裝索引服務，或以系統管理員身分執行。</translation>
+        <translation>按兩下 Ctrl 開啟搜尋。可攜版按資料夾遍歷建立索引；要快一些，可以在設定裡安裝索引服務，或以系統管理員身分執行。</translation>
     </message>
     <message>
         <source>双击 Ctrl 打开搜索。Win顺 按文件夹遍历建立索引，首次运行需要一点时间。</source>
-        <translation>雙擊 Ctrl 開啟搜尋。Win順 按資料夾遍歷建立索引，首次執行需要一點時間。</translation>
+        <translation>按兩下 Ctrl 開啟搜尋。Win順 按資料夾遍歷建立索引，首次執行需要一點時間。</translation>
     </message>
     <message numerus="yes">
         <source>已收录 %Ln 个文件，占用 %1 磁盘空间</source>
@@ -14957,7 +14957,7 @@
     </message>
     <message>
         <source>输入 %1 上的账户（例如 NAS 的用户名）和密码。勾选“记住我的凭据”，资源管理器以后也不用再输入。</source>
-        <translation>輸入 %1 上的賬戶（例如 NAS 的使用者名稱）和密碼。勾選「記住我的認證」，檔案總管以後也不用再輸入。</translation>
+        <translation>輸入 %1 上的帳戶（例如 NAS 的使用者名稱）和密碼。勾選「記住我的認證」，檔案總管以後也不用再輸入。</translation>
     </message>
     <message>
         <source>连不上 %1</source>
@@ -15003,7 +15003,7 @@
     </message>
     <message>
         <source>升级前开机自启是以管理员身份运行的，所以记成了“管理员直读”；改选别的方式，开机自启就改用普通权限。</source>
-        <translation>升級前開機自啟是以系統管理員身分執行的，所以記成了「系統管理員直讀」；改選別的方式，開機自啟就改用普通權限。</translation>
+        <translation>升級前開機自動啟動是以系統管理員身分執行的，所以記成了「系統管理員直讀」；改選別的方式，開機自動啟動就改用普通權限。</translation>
     </message>
     <message>
         <source>没有安装索引服务，现在按文件夹遍历整个磁盘。装上服务可以更快。</source>
@@ -15045,15 +15045,15 @@
     </message>
     <message>
         <source>双击 %1</source>
-        <translation>雙擊 %1</translation>
+        <translation>按兩下 %1</translation>
     </message>
     <message>
         <source>双击左 %1</source>
-        <translation>雙擊左 %1</translation>
+        <translation>按兩下左 %1</translation>
     </message>
     <message>
         <source>双击右 %1</source>
-        <translation>雙擊右 %1</translation>
+        <translation>按兩下右 %1</translation>
     </message>
     <message>
         <source>截图历史</source>
@@ -15209,7 +15209,7 @@
     </message>
     <message>
         <source>请启用对应插件，并在“快捷键”的双击设置中重新选择动作。</source>
-        <translation>請啟用對應外掛，並在「快捷鍵」的雙擊設定中重新選擇動作。</translation>
+        <translation>請啟用對應外掛，並在「快捷鍵」的按兩下設定中重新選擇動作。</translation>
     </message>
     <message>
         <source>它在最前面时，Win顺 收不到%1，可以改按 %2。点这里去装上索引服务，%1 就也能用了。</source>
@@ -15293,15 +15293,15 @@
     </message>
     <message>
         <source>开机自启没有开启</source>
-        <translation>開機自啟沒有開啟</translation>
+        <translation>開機自動啟動沒有開啟</translation>
     </message>
     <message>
         <source>Windows 或安全软件拦下了启动项设置。请检查安全软件的启动项防护；如仍无法开启，可在 设置 › 常规 › 诊断日志 导出 WinShun-diagnostics.zip 发给开发者。</source>
-        <translation>Windows 或安全軟體攔下了啟動項設定。請檢查安全軟體的啟動項防護；如仍無法開啟，可在 設定 › 常規 › 診斷日誌 匯出 WinShun-diagnostics.zip 發給開發者。</translation>
+        <translation>Windows 或安全軟體攔下了啟動項設定。請檢查安全軟體的啟動項防護；如仍無法開啟，可在 設定 › 一般 › 診斷日誌 匯出 WinShun-diagnostics.zip 發給開發者。</translation>
     </message>
     <message>
         <source>开机自启没有关闭</source>
-        <translation>開機自啟沒有關閉</translation>
+        <translation>開機自動啟動沒有關閉</translation>
     </message>
     <message>
         <source>Windows 没有让 Win顺 删除它。</source>
@@ -15325,15 +15325,15 @@
     </message>
     <message>
         <source>这个账户不是管理员，“管理员直读”在这里没有意义，请改选别的方式。</source>
-        <translation>這個賬戶不是系統管理員，「系統管理員直讀」在這裡沒有意義，請改選別的方式。</translation>
+        <translation>這個帳戶不是系統管理員，「系統管理員直讀」在這裡沒有意義，請改選別的方式。</translation>
     </message>
     <message>
         <source>开机自启的任务还在以管理员身份启动 Win顺：下次登录由它启动时会改成普通权限。</source>
-        <translation>開機自啟的任務還在以系統管理員身分啟動 Win順：下次登入由它啟動時會改成普通權限。</translation>
+        <translation>開機自動啟動的任務還在以系統管理員身分啟動 Win順：下次登入由它啟動時會改成普通權限。</translation>
     </message>
     <message>
         <source>开机自启的任务还在以普通权限启动 Win顺：以管理员身份重新启动后会改过来。</source>
-        <translation>開機自啟的任務還在以普通權限啟動 Win順：以系統管理員身分重新啟動後會改過來。</translation>
+        <translation>開機自動啟動的任務還在以普通權限啟動 Win順：以系統管理員身分重新啟動後會改過來。</translation>
     </message>
     <message>
         <source>缺少 WinShunService.exe（可能被安全软件误报隔离），现在只索引你选的文件夹。</source>
@@ -15425,7 +15425,7 @@
     </message>
     <message>
         <source>这个账户装不了索引服务（需要管理员权限）。</source>
-        <translation>這個賬戶裝不了索引服務（需要系統管理員權限）。</translation>
+        <translation>這個帳戶裝不了索引服務（需要系統管理員權限）。</translation>
     </message>
     <message>
         <source>这份 Win顺 是“只为我安装”的，不带索引服务。</source>
@@ -15445,7 +15445,7 @@
     </message>
     <message>
         <source>索引服务在运行，但没有接上按键监听。可以在“常规 › 诊断日志”导出诊断日志发给作者。</source>
-        <translation>索引服務在執行，但沒有接上按鍵監聽。可以在「常規 › 診斷日誌」匯出診斷日誌發給作者。</translation>
+        <translation>索引服務在執行，但沒有接上按鍵監聽。可以在「一般 › 診斷日誌」匯出診斷日誌發給作者。</translation>
     </message>
     <message>
         <source>任务管理器、注册表编辑器这类管理员窗口在前面时，Windows 不让普通程序听到按键：%1组合键在那些窗口里照常能用。</source>
@@ -15737,7 +15737,7 @@
     </message>
     <message>
         <source>双击 Ctrl 打开搜索。Win顺 先索引你常用的文件夹（桌面、文档、下载等），可以在设置里增减。</source>
-        <translation>雙擊 Ctrl 開啟搜尋。Win順 先索引你常用的資料夾（桌面、文件、下載等），可以在設定裡增減。</translation>
+        <translation>按兩下 Ctrl 開啟搜尋。Win順 先索引你常用的資料夾（桌面、文件、下載等），可以在設定裡增減。</translation>
     </message>
     <message>
         <source>没有索引服务，只索引选中的文件夹</source>
@@ -15825,7 +15825,7 @@
     </message>
     <message>
         <source>双击 Ctrl 打开搜索。还没有要索引的文件夹，点这里在设置里添加；放在服务器上的文件夹，请加到“网络共享”里。</source>
-        <translation>雙擊 Ctrl 開啟搜尋。還沒有要索引的資料夾，點這裡在設定裡新增；放在伺服器上的資料夾，請加到「網路共用」裡。</translation>
+        <translation>按兩下 Ctrl 開啟搜尋。還沒有要索引的資料夾，點這裡在設定裡新增；放在伺服器上的資料夾，請加到「網路共用」裡。</translation>
     </message>
     <message>
         <source>快捷粘贴</source>
@@ -15885,7 +15885,7 @@
     </message>
     <message>
         <source>双击动作暂不可用</source>
-        <translation>雙擊動作暫不可用</translation>
+        <translation>按兩下動作暫不可用</translation>
     </message>
     <message>
         <source>截图历史暂不可用</source>
@@ -15933,7 +15933,7 @@
     </message>
     <message>
         <source>这个快捷键读不了，请在“设置 › 收藏夹”里重新录制。</source>
-        <translation>這個快捷鍵讀不了，請在「設定 › 收藏夾」裡重新錄製。</translation>
+        <translation>這個快捷鍵讀不了，請在「設定 › 最愛」裡重新錄製。</translation>
     </message>
     <message>
         <source>功能一览…</source>
@@ -15997,7 +15997,7 @@
     </message>
     <message>
         <source>正在校验更新包</source>
-        <translation>正在校驗更新包</translation>
+        <translation>正在驗證更新包</translation>
     </message>
     <message>
         <source>正在下载顺带更新的插件</source>
@@ -16095,7 +16095,7 @@
     </message>
     <message>
         <source>Win顺 现在是用另一个账户（管理员）运行的，PATH 是那个账户的，不是你登录的这个。请先退出 Win顺，再正常打开它，然后在这里启用。</source>
-        <translation>Win順 現在是用另一個賬戶（系統管理員）執行的，PATH 是那個賬戶的，不是你登入的這個。請先退出 Win順，再正常開啟它，然後在這裡啟用。</translation>
+        <translation>Win順 現在是用另一個帳戶（系統管理員）執行的，PATH 是那個帳戶的，不是你登入的這個。請先退出 Win順，再正常開啟它，然後在這裡啟用。</translation>
     </message>
     <message>
         <source>连接已打开，但没找到 ws.exe（应在 %1）。重新安装 Win顺 就有了。</source>
@@ -16242,7 +16242,7 @@
     <name>ws::Clipboard</name>
     <message>
         <source>贴首帧到屏幕</source>
-        <translation>貼首幀到螢幕</translation>
+        <translation>貼首格畫面到螢幕</translation>
     </message>
     <message>
         <source>那一条已不在列表里，没有粘贴</source>
@@ -16250,7 +16250,7 @@
     </message>
     <message>
         <source>编辑首帧</source>
-        <translation>編輯首幀</translation>
+        <translation>編輯首格畫面</translation>
     </message>
     <message>
         <source>剪贴板图片</source>
@@ -16372,23 +16372,23 @@
     </message>
     <message>
         <source>%1 · 双击粘贴</source>
-        <translation>%1 · 雙擊貼上</translation>
+        <translation>%1 · 按兩下貼上</translation>
     </message>
     <message>
         <source>%1 · 单击粘贴</source>
-        <translation>%1 · 單擊貼上</translation>
+        <translation>%1 · 按一下貼上</translation>
     </message>
     <message>
         <source>%1 · 单击复制</source>
-        <translation>%1 · 單擊複製</translation>
+        <translation>%1 · 按一下複製</translation>
     </message>
     <message>
         <source>%1 · 单击粘贴纯文本</source>
-        <translation>%1 · 單擊貼上純文字</translation>
+        <translation>%1 · 按一下貼上純文字</translation>
     </message>
     <message>
         <source>%1 · 双击粘贴纯文本</source>
-        <translation>%1 · 雙擊貼上純文字</translation>
+        <translation>%1 · 按兩下貼上純文字</translation>
     </message>
     <message numerus="yes">
         <source>%Ln 条</source>
@@ -16596,7 +16596,7 @@
     </message>
     <message>
         <source>请松开修饰键后再逐字输入</source>
-        <translation>請鬆開修飾鍵後再逐字輸入</translation>
+        <translation>請放開修飾鍵後再逐字輸入</translation>
     </message>
     <message>
         <source>那个窗口没有回到前面，未能逐字输入</source>
@@ -16832,7 +16832,7 @@
     </message>
     <message>
         <source>已取消快捷粘贴，请松开修饰键后重试</source>
-        <translation>已取消快捷貼上，請鬆開修飾鍵後重試</translation>
+        <translation>已取消快捷貼上，請放開修飾鍵後重試</translation>
     </message>
     <message>
         <source>内容已复制；窗口已切换，未自动粘贴</source>
@@ -16840,7 +16840,7 @@
     </message>
     <message>
         <source>内容已复制，请松开修饰键后按 Ctrl+V 粘贴</source>
-        <translation>內容已複製，請鬆開修飾鍵後按 Ctrl+V 貼上</translation>
+        <translation>內容已複製，請放開修飾鍵後按 Ctrl+V 貼上</translation>
     </message>
     <message>
         <source>内容已复制，自动粘贴失败，请按 Ctrl+V 粘贴</source>
@@ -17042,7 +17042,7 @@
     </message>
     <message>
         <source>正在向插件获取详情…</source>
-        <translation>正在向外掛獲取詳情…</translation>
+        <translation>正在向外掛獲取詳細資訊…</translation>
     </message>
     <message>
         <source>插件结果（不是文件，不计入报告）：%1</source>
@@ -17394,7 +17394,7 @@
     </message>
     <message>
         <source>从收藏夹移除“%1”</source>
-        <translation>從收藏夾移除「%1」</translation>
+        <translation>從最愛移除「%1」</translation>
     </message>
     <message>
         <source>收藏“%1”</source>
@@ -17454,11 +17454,11 @@
     </message>
     <message>
         <source>从收藏夹移除</source>
-        <translation>從收藏夾移除</translation>
+        <translation>從最愛移除</translation>
     </message>
     <message>
         <source>加入收藏夹</source>
-        <translation>加入收藏夾</translation>
+        <translation>加入最愛</translation>
     </message>
     <message>
         <source>收藏所在的文件夹</source>
@@ -17601,7 +17601,7 @@
     <message numerus="yes">
         <source>另有 %n 项已在收藏夹里</source>
         <translation>
-            <numerusform>另有 %n 項已在收藏夾裡</numerusform>
+            <numerusform>另有 %n 項已在最愛裡</numerusform>
         </translation>
     </message>
     <message>
@@ -17614,11 +17614,11 @@
     </message>
     <message>
         <source>朝文件夹拖，松开就放进去</source>
-        <translation>朝資料夾拖，鬆開就放進去</translation>
+        <translation>朝資料夾拖，放開就放進去</translation>
     </message>
     <message>
         <source>在中间松开或按 Esc 取消</source>
-        <translation>在中間鬆開或按 Esc 取消</translation>
+        <translation>在中間放開或按 Esc 取消</translation>
     </message>
     <message>
         <source>Tab 下一页</source>
@@ -17682,7 +17682,7 @@
     </message>
     <message>
         <source>暂时无法接收文件拖放，请松开鼠标后重试。</source>
-        <translation>暫時無法接收檔案拖放，請鬆開滑鼠後重試。</translation>
+        <translation>暫時無法接收檔案拖放，請放開滑鼠後重試。</translation>
     </message>
     <message>
         <source>收藏圆盘打不开</source>
@@ -17690,7 +17690,7 @@
     </message>
     <message>
         <source>Esc 下面的 ` 键被另一个程序设成了快捷键，拖动文件时按它打不开圆盘。请在那个程序里换掉这个快捷键；点鼠标中键也能打开。</source>
-        <translation>Esc 下面的 ` 鍵被另一個程式設成了快捷鍵，拖動檔案時按它打不開圓盤。請在那個程式裡換掉這個快捷鍵；點滑鼠中鍵也能開啟。</translation>
+        <translation>Esc 下面的 ` 鍵被另一個程式設成了快捷鍵，拖曳檔案時按它打不開圓盤。請在那個程式裡換掉這個快捷鍵；點滑鼠中鍵也能開啟。</translation>
     </message>
 </context>
 <context>
@@ -17755,7 +17755,7 @@
     </message>
     <message>
         <source>收藏夹还没准备好</source>
-        <translation>收藏夾還沒準備好</translation>
+        <translation>最愛還沒準備好</translation>
     </message>
     <message>
         <source>最多建 %1 个分组</source>
@@ -17767,7 +17767,7 @@
     </message>
     <message>
         <source>已新建分组“%1”</source>
-        <translation>已新建分組「%1」</translation>
+        <translation>已新增分組「%1」</translation>
     </message>
     <message>
         <source>这个分组已经不在了</source>
@@ -17815,11 +17815,11 @@
     </message>
     <message>
         <source>已把“%1”加入收藏夹</source>
-        <translation>已把「%1」加入收藏夾</translation>
+        <translation>已把「%1」加入最愛</translation>
     </message>
     <message>
         <source>已从收藏夹移除“%1”</source>
-        <translation>已從收藏夾移除「%1」</translation>
+        <translation>已從最愛移除「%1」</translation>
     </message>
     <message>
         <source>选择要收藏的程序</source>
@@ -17861,12 +17861,12 @@
     </message>
     <message>
         <source>它已经在收藏夹里了</source>
-        <translation>它已經在收藏夾裡了</translation>
+        <translation>它已經在最愛裡了</translation>
     </message>
     <message numerus="yes">
         <source>这 %n 项都已在收藏夹里</source>
         <translation>
-            <numerusform>這 %n 項都已在收藏夾裡</numerusform>
+            <numerusform>這 %n 項都已在最愛裡</numerusform>
         </translation>
     </message>
     <message>
@@ -17901,15 +17901,15 @@
     </message>
     <message>
         <source>“%1”已经在收藏夹里了</source>
-        <translation>「%1」已經在收藏夾裡了</translation>
+        <translation>「%1」已經在最愛裡了</translation>
     </message>
     <message>
         <source>导入收藏夹</source>
-        <translation>匯入收藏夾</translation>
+        <translation>匯入最愛</translation>
     </message>
     <message>
         <source>收藏夹（JSON）</source>
-        <translation>收藏夾（JSON）</translation>
+        <translation>最愛（JSON）</translation>
     </message>
     <message>
         <source>读不了这个文件</source>
@@ -17929,7 +17929,7 @@
     </message>
     <message>
         <source>这不是 Win顺 导出的收藏夹文件</source>
-        <translation>這不是 Win順 匯出的收藏夾檔案</translation>
+        <translation>這不是 Win順 匯出的最愛檔案</translation>
     </message>
     <message numerus="yes">
         <source>新增 %n 项</source>
@@ -17959,11 +17959,11 @@
     </message>
     <message>
         <source>导出收藏夹</source>
-        <translation>匯出收藏夾</translation>
+        <translation>匯出最愛</translation>
     </message>
     <message>
         <source>Win顺 收藏夹.json</source>
-        <translation>Win順 收藏夾.json</translation>
+        <translation>Win順 最愛.json</translation>
     </message>
     <message>
         <source>写不了这个文件：%1</source>
@@ -18272,19 +18272,19 @@
     </message>
     <message>
         <source>预览程序之前多次没有响应，已暂时跳过；可点“重试”再试一次，或导出诊断包发给开发者</source>
-        <translation>預覽程式之前多次沒有響應，已暫時跳過；可點「重試」再試一次，或匯出診斷包發給開發者</translation>
+        <translation>預覽程式之前多次沒有回應，已暫時跳過；可點「重試」再試一次，或匯出診斷包發給開發者</translation>
     </message>
     <message>
         <source>预览程序（%1）之前多次没有响应，已暂时跳过；可点“重试”再试一次，或导出诊断包发给开发者</source>
-        <translation>預覽程式（%1）之前多次沒有響應，已暫時跳過；可點「重試」再試一次，或匯出診斷包發給開發者</translation>
+        <translation>預覽程式（%1）之前多次沒有回應，已暫時跳過；可點「重試」再試一次，或匯出診斷包發給開發者</translation>
     </message>
     <message>
         <source>预览程序长时间没有响应，可能正在启动或卡住，可点“重试”；若一直如此，请导出诊断包发给开发者</source>
-        <translation>預覽程式長時間沒有響應，可能正在啟動或卡住，可點「重試」；若一直如此，請匯出診斷包發給開發者</translation>
+        <translation>預覽程式長時間沒有回應，可能正在啟動或卡住，可點「重試」；若一直如此，請匯出診斷包發給開發者</translation>
     </message>
     <message>
         <source>预览程序（%1）长时间没有响应，可能正在启动或卡住，可点“重试”；若一直如此，请导出诊断包发给开发者</source>
-        <translation>預覽程式（%1）長時間沒有響應，可能正在啟動或卡住，可點「重試」；若一直如此，請匯出診斷包發給開發者</translation>
+        <translation>預覽程式（%1）長時間沒有回應，可能正在啟動或卡住，可點「重試」；若一直如此，請匯出診斷包發給開發者</translation>
     </message>
     <message>
         <source>预览区域还没准备好，请点“重试”；若仍无法显示，请导出诊断包发给开发者</source>
@@ -18340,7 +18340,7 @@
     </message>
     <message>
         <source>响应超时</source>
-        <translation>響應超時</translation>
+        <translation>回應逾時</translation>
     </message>
     <message>
         <source>准备预览区域</source>
@@ -18395,7 +18395,7 @@
     </message>
     <message>
         <source>从收藏夹移除这个文件夹</source>
-        <translation>從收藏夾移除這個資料夾</translation>
+        <translation>從最愛移除這個資料夾</translation>
     </message>
     <message>
         <source>收藏这个文件夹</source>
@@ -18445,7 +18445,7 @@
     </message>
     <message>
         <source>收藏夹</source>
-        <translation>收藏夾</translation>
+        <translation>最愛</translation>
     </message>
     <message>
         <source>应用</source>
@@ -18570,7 +18570,7 @@
     </message>
     <message>
         <source>小工具</source>
-        <translation>小工具</translation>
+        <translation>實用工具</translation>
     </message>
     <message>
         <source>AI 助手连接</source>
@@ -18729,7 +18729,7 @@
     </message>
     <message>
         <source>有按键一直按着。请松开键盘上的键，再试一次</source>
-        <translation>有按鍵一直按著。請鬆開鍵盤上的鍵，再試一次</translation>
+        <translation>有按鍵一直按著。請放開鍵盤上的鍵，再試一次</translation>
     </message>
     <message>
         <source>没有按下“%1”</source>
@@ -19207,7 +19207,7 @@
     </message>
     <message>
         <source>已始终开启模糊匹配（常规结果仍排在前面）</source>
-        <translation>已始終開啟模糊匹配（常規結果仍排在前面）</translation>
+        <translation>已始終開啟模糊匹配（一般結果仍排在前面）</translation>
     </message>
     <message>
         <source>已关闭模糊匹配（仍可用 fz: 按需触发）</source>
@@ -19215,7 +19215,7 @@
     </message>
     <message>
         <source>已切回无结果时自动模糊兜底</source>
-        <translation>已切回無結果時自動模糊兜底</translation>
+        <translation>已切回無結果時自動模糊備援</translation>
     </message>
     <message numerus="yes">
         <source>已停止，找到 %Ln 条</source>
@@ -19301,15 +19301,15 @@
     </message>
     <message>
         <source>正在向插件获取详情…</source>
-        <translation>正在向外掛獲取詳情…</translation>
+        <translation>正在向外掛獲取詳細資訊…</translation>
     </message>
     <message>
         <source>插件没有给出可显示的详情</source>
-        <translation>外掛沒有給出可顯示的詳情</translation>
+        <translation>外掛沒有給出可顯示的詳細資訊</translation>
     </message>
     <message>
         <source>无法获取详情：插件没有回答</source>
-        <translation>無法獲取詳情：外掛沒有回答</translation>
+        <translation>無法獲取詳細資訊：外掛沒有回答</translation>
     </message>
     <message>
         <source>、</source>
@@ -19568,18 +19568,18 @@
     <message numerus="yes">
         <source>加入收藏夹（%Ln 项）</source>
         <translation>
-            <numerusform>加入收藏夾（%Ln 項）</numerusform>
+            <numerusform>加入最愛（%Ln 項）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>从收藏夹移除（%Ln 项）</source>
         <translation>
-            <numerusform>從收藏夾移除（%Ln 項）</numerusform>
+            <numerusform>從最愛移除（%Ln 項）</numerusform>
         </translation>
     </message>
     <message>
         <source>从收藏夹移除</source>
-        <translation>從收藏夾移除</translation>
+        <translation>從最愛移除</translation>
     </message>
     <message>
         <source>编辑收藏（名称、关键词）…</source>
@@ -19587,7 +19587,7 @@
     </message>
     <message>
         <source>加入收藏夹</source>
-        <translation>加入收藏夾</translation>
+        <translation>加入最愛</translation>
     </message>
     <message>
         <source>收藏所在的文件夹</source>
@@ -19727,11 +19727,11 @@
     </message>
     <message>
         <source>“%1”的插件已不在（卸载了，或新版本没有这项）；右键可从收藏夹移除</source>
-        <translation>「%1」的外掛已不在（解除安裝了，或新版本沒有這項）；右鍵可從收藏夾移除</translation>
+        <translation>「%1」的外掛已不在（解除安裝了，或新版本沒有這項）；右鍵可從最愛移除</translation>
     </message>
     <message>
         <source>收藏夹</source>
-        <translation>收藏夾</translation>
+        <translation>最愛</translation>
     </message>
     <message>
         <source>已复制</source>
@@ -19925,19 +19925,19 @@
     </message>
     <message>
         <source>“%1” 已不存在；右键可从收藏夹移除</source>
-        <translation>「%1」 已不存在；右鍵可從收藏夾移除</translation>
+        <translation>「%1」 已不存在；右鍵可從最愛移除</translation>
     </message>
     <message>
         <source>已加入收藏夹</source>
-        <translation>已加入收藏夾</translation>
+        <translation>已加入最愛</translation>
     </message>
     <message>
         <source>已在收藏夹里</source>
-        <translation>已在收藏夾裡</translation>
+        <translation>已在最愛裡</translation>
     </message>
     <message>
         <source>已从收藏夹移除</source>
-        <translation>已從收藏夾移除</translation>
+        <translation>已從最愛移除</translation>
     </message>
     <message>
         <source>不在常用应用里显示</source>
@@ -19965,26 +19965,26 @@
     </message>
     <message>
         <source>已把“%1”加入收藏夹</source>
-        <translation>已把「%1」加入收藏夾</translation>
+        <translation>已把「%1」加入最愛</translation>
     </message>
     <message>
         <source>“%1”已在收藏夹里</source>
-        <translation>「%1」已在收藏夾裡</translation>
+        <translation>「%1」已在最愛裡</translation>
     </message>
     <message numerus="yes">
         <source>已加入收藏夹 %Ln 项</source>
         <translation>
-            <numerusform>已加入收藏夾 %Ln 項</numerusform>
+            <numerusform>已加入最愛 %Ln 項</numerusform>
         </translation>
     </message>
     <message>
         <source>选中的项目都已在收藏夹里</source>
-        <translation>選中的專案都已在收藏夾裡</translation>
+        <translation>選中的專案都已在最愛裡</translation>
     </message>
     <message numerus="yes">
         <source>已从收藏夹移除 %Ln 项</source>
         <translation>
-            <numerusform>已從收藏夾移除 %Ln 項</numerusform>
+            <numerusform>已從最愛移除 %Ln 項</numerusform>
         </translation>
     </message>
     <message>
@@ -20213,7 +20213,7 @@
     </message>
     <message>
         <source>给“%1”设全局快捷键：按下就生效并加入收藏夹，Esc 取消</source>
-        <translation>給「%1」設全域快捷鍵：按下就生效並加入收藏夾，Esc 取消</translation>
+        <translation>給「%1」設全域快捷鍵：按下就生效並加入最愛，Esc 取消</translation>
     </message>
     <message>
         <source>已去掉“%1”的快捷键</source>
@@ -20221,7 +20221,7 @@
     </message>
     <message>
         <source>按 %1 打开“%2”（已加入收藏夹）</source>
-        <translation>按 %1 開啟「%2」（已加入收藏夾）</translation>
+        <translation>按 %1 開啟「%2」（已加入最愛）</translation>
     </message>
     <message>
         <source>按 %1 打开“%2”</source>
@@ -20742,7 +20742,7 @@
     <message numerus="yes">
         <source>%n 个插件；没连上插件库，这是安装包自带的列表</source>
         <translation>
-            <numerusform>%n 個外掛；沒連上外掛庫，這是安裝包自帶的列表</numerusform>
+            <numerusform>%n 個外掛；沒連上外掛庫，這是安裝檔自帶的列表</numerusform>
         </translation>
     </message>
     <message>
@@ -20767,7 +20767,7 @@
     </message>
     <message>
         <source>下载的文件校验不对，没有安装。再试一次；还不行就过一会儿再试。</source>
-        <translation>下載的檔案校驗不對，沒有安裝。再試一次；還不行就過一會兒再試。</translation>
+        <translation>下載的檔案驗證不對，沒有安裝。再試一次；還不行就過一會兒再試。</translation>
     </message>
     <message>
         <source>下载的文件存不下：%1</source>
@@ -20871,7 +20871,7 @@
     </message>
     <message>
         <source>未审核的原生插件</source>
-        <translation>未稽核的原生外掛</translation>
+        <translation>未審核的原生外掛</translation>
     </message>
     <message>
         <source>原生插件 · 审核状态未标注</source>
@@ -20978,7 +20978,7 @@
     </message>
     <message>
         <source>关机、重启、睡眠</source>
-        <translation>關機、重啟、睡眠</translation>
+        <translation>關機、重新啟動、睡眠</translation>
     </message>
     <message>
         <source>算出选中的算式</source>
@@ -21050,7 +21050,7 @@
     </message>
     <message>
         <source>只能通过 Win顺 关机、重启、睡眠，插件自己没有这个权限</source>
-        <translation>只能透過 Win順 關機、重啟、睡眠，外掛自己沒有這個權限</translation>
+        <translation>只能透過 Win順 關機、重新啟動、睡眠，外掛自己沒有這個權限</translation>
     </message>
     <message>
         <source>由 Win顺 读前台窗口里选中的字，不经过剪贴板；浏览器等 Chromium 程序不读</source>
@@ -21115,12 +21115,12 @@
     <message numerus="yes">
         <source> · 超时 %n 次</source>
         <translation>
-            <numerusform> · 超時 %n 次</numerusform>
+            <numerusform> · 逾時 %n 次</numerusform>
         </translation>
     </message>
     <message>
         <source>崩溃，稍后重启：%1</source>
-        <translation>當機，稍後重啟：%1</translation>
+        <translation>當機，稍後重新啟動：%1</translation>
     </message>
     <message>
         <source>连续崩溃，已停用：%1</source>
@@ -21328,7 +21328,7 @@
     </message>
     <message>
         <source>小工具</source>
-        <translation>小工具</translation>
+        <translation>實用工具</translation>
     </message>
     <message>
         <source>= 计算，# 颜色，ts 时间戳</source>
@@ -21441,7 +21441,7 @@
     </message>
     <message>
         <source>退出当前 Windows 账户 · 需二次确认</source>
-        <translation>退出目前 Windows 賬戶 · 需二次確認</translation>
+        <translation>退出目前 Windows 帳戶 · 需二次確認</translation>
     </message>
     <message>
         <source>锁定当前 Windows 会话</source>
@@ -21664,7 +21664,7 @@
     </message>
     <message>
         <source>自定义命令 · %1</source>
-        <translation>自定義命令 · %1</translation>
+        <translation>自訂命令 · %1</translation>
     </message>
     <message>
         <source>外观、快捷键与插件</source>
@@ -22228,7 +22228,7 @@
     </message>
     <message>
         <source>%1 只允许来宾（不用密码）访问，Windows 默认不允许这样连接。请在 %1 上建一个带密码的账户，再点“登录”；或者请管理员在组策略里启用“不安全的来宾登录”（会降低安全性）</source>
-        <translation>%1 只允許來賓（不用密碼）存取，Windows 預設不允許這樣連線。請在 %1 上建一個帶密碼的賬戶，再點「登入」；或者請系統管理員在組策略裡啟用「不安全的來賓登入」（會降低安全性）</translation>
+        <translation>%1 只允許來賓（不用密碼）存取，Windows 預設不允許這樣連線。請在 %1 上建一個帶密碼的帳戶，再點「登入」；或者請系統管理員在組策略裡啟用「不安全的來賓登入」（會降低安全性）</translation>
     </message>
     <message>
         <source>%1 不支持 Windows 要求的 SMB 签名，多见于老 NAS：请升级它的固件，或请管理员调整签名设置</source>
@@ -22240,7 +22240,7 @@
     </message>
     <message>
         <source>没有权限读取这个文件夹：换一个有权限的账户登录试试</source>
-        <translation>沒有權限讀取這個資料夾：換一個有權限的賬戶登入試試</translation>
+        <translation>沒有權限讀取這個資料夾：換一個有權限的帳戶登入試試</translation>
     </message>
     <message>
         <source>出错了（错误 %1），稍后自动重试</source>
@@ -22284,7 +22284,7 @@
     </message>
     <message>
         <source>实时跟踪变化</source>
-        <translation>實時跟蹤變化</translation>
+        <translation>即時跟蹤變化</translation>
     </message>
     <message>
         <source>服务器不会通知变化，每小时核对一次</source>
@@ -22556,7 +22556,7 @@
     </message>
     <message>
         <source>没有实时更新：改动等下次核对时补上</source>
-        <translation>沒有實時更新：改動等下次核對時補上</translation>
+        <translation>沒有即時更新：改動等下次核對時補上</translation>
     </message>
     <message>
         <source>只能添加文件夹</source>
@@ -22710,7 +22710,7 @@
     </message>
     <message>
         <source>已读取 %1 个文件的内容；读取时服务器没有响应，稍后再试</source>
-        <translation>已讀取 %1 個檔案的內容；讀取時伺服器沒有響應，稍後再試</translation>
+        <translation>已讀取 %1 個檔案的內容；讀取時伺服器沒有回應，稍後再試</translation>
     </message>
     <message>
         <source>已读取 %1 个文件的内容，电脑空闲时继续</source>
@@ -22838,11 +22838,11 @@
     </message>
     <message>
         <source>PowerToys 的“查找鼠标”也是双击这个键，两边会一起出来</source>
-        <translation>PowerToys 的「查詢滑鼠」也是雙擊這個鍵，兩邊會一起出來</translation>
+        <translation>PowerToys 的「查詢滑鼠」也是按兩下這個鍵，兩邊會一起出來</translation>
     </message>
     <message>
         <source>Pulse 的全局搜索也是双击 Ctrl，两边会一起出来</source>
-        <translation>Pulse 的全域搜尋也是雙擊 Ctrl，兩邊會一起出來</translation>
+        <translation>Pulse 的全域搜尋也是按兩下 Ctrl，兩邊會一起出來</translation>
     </message>
     <message>
         <source>单按 Win 键会打开开始菜单，换一个</source>
@@ -22854,15 +22854,15 @@
     </message>
     <message>
         <source>双击 %1 已经在“快捷键”里用掉了（左右都算，那里可以改成只认一边）</source>
-        <translation>雙擊 %1 已經在「快捷鍵」裡用掉了（左右都算，那裡可以改成只認一邊）</translation>
+        <translation>按兩下 %1 已經在「快捷鍵」裡用掉了（左右都算，那裡可以改成只認一邊）</translation>
     </message>
     <message>
         <source>双击 %1 已经在“快捷键”里用掉了，换一个</source>
-        <translation>雙擊 %1 已經在「快捷鍵」裡用掉了，換一個</translation>
+        <translation>按兩下 %1 已經在「快捷鍵」裡用掉了，換一個</translation>
     </message>
     <message>
         <source>%1 已经是别处的快捷键，双击会没反应，换一个</source>
-        <translation>%1 已經是別處的快捷鍵，雙擊會沒反應，換一個</translation>
+        <translation>%1 已經是別處的快捷鍵，按兩下會沒反應，換一個</translation>
     </message>
     <message>
         <source>选择程序</source>
@@ -22905,7 +22905,7 @@
     </message>
     <message>
         <source>云备份插件还不支持同步，请到插件库把它更新到 1.3.0 或更新版</source>
-        <translation>雲備份外掛還不支援同步，請到外掛庫把它更新到 1.3.0 或更新版</translation>
+        <translation>雲端備份外掛還不支援同步，請到外掛庫把它更新到 1.3.0 或更新版</translation>
     </message>
 </context>
 <context>
@@ -23103,11 +23103,11 @@
     <name>ws::SwitchTheme</name>
     <message>
         <source>自定义：应用深色，系统浅色</source>
-        <translation>自定義：應用深色，系統淺色</translation>
+        <translation>自訂：應用深色，系統淺色</translation>
     </message>
     <message>
         <source>自定义：应用浅色，系统深色</source>
-        <translation>自定義：應用淺色，系統深色</translation>
+        <translation>自訂：應用淺色，系統深色</translation>
     </message>
     <message>
         <source>对比度主题开着时，深浅色不起作用</source>
@@ -23146,7 +23146,7 @@
     </message>
     <message>
         <source>连接更新服务器超时，请检查网络（或代理）后重试。</source>
-        <translation>連線更新伺服器超時，請檢查網路（或代理）後重試。</translation>
+        <translation>連線更新伺服器逾時，請檢查網路（或代理）後重試。</translation>
     </message>
     <message>
         <source>连不上更新服务器，请检查网络（或代理）后重试。</source>
@@ -23162,7 +23162,7 @@
     </message>
     <message>
         <source>更新服务器给出的安装包信息不完整（没有校验值），为了安全没有下载。请稍后再试。</source>
-        <translation>更新伺服器給出的安裝包資訊不完整（沒有校驗值），為了安全沒有下載。請稍後再試。</translation>
+        <translation>更新伺服器給出的安裝檔資訊不完整（沒有驗證值），為了安全沒有下載。請稍後再試。</translation>
     </message>
     <message>
         <source>更新服务器没有给出可用的下载地址，请稍后再试。</source>
@@ -23174,11 +23174,11 @@
     </message>
     <message>
         <source>下载没有成功：几个下载地址都连不上，或下载到的文件没有通过校验（已删除）。请检查网络后重试。</source>
-        <translation>下載沒有成功：幾個下載地址都連不上，或下載到的檔案沒有透過校驗（已刪除）。請檢查網路後重試。</translation>
+        <translation>下載沒有成功：幾個下載地址都連不上，或下載到的檔案沒有透過驗證（已刪除）。請檢查網路後重試。</translation>
     </message>
     <message>
         <source>下载的安装包没有通过检查（已删除），没有安装。请重试。</source>
-        <translation>下載的安裝包沒有透過檢查（已刪除），沒有安裝。請重試。</translation>
+        <translation>下載的安裝檔沒有透過檢查（已刪除），沒有安裝。請重試。</translation>
     </message>
     <message>
         <source>更新已经下载好，但被这台电脑上的程序拦下了（多半是安全软件删除、隔离或一直占着它），这次没有更新，旧版本照常可用。可以在安全软件里放行后重试，或打开下载页手动下载。</source>
@@ -23202,7 +23202,7 @@
     </message>
     <message>
         <source>更新助手没有响应，旧版本照常可用。请重试。</source>
-        <translation>更新助手沒有響應，舊版本照常可用。請重試。</translation>
+        <translation>更新助手沒有回應，舊版本照常可用。請重試。</translation>
     </message>
     <message>
         <source>这份 Win顺 要用 Scoop 更新，请在 PowerShell 里运行下面的命令。</source>
@@ -23260,7 +23260,7 @@
     </message>
     <message>
         <source>%1 还占着 Win顺 的文件。关掉它（关不掉就重启电脑）再试；现在仍是 %2，照常可用。</source>
-        <translation>%1 還佔著 Win順 的檔案。關掉它（關不掉就重啟電腦）再試；現在仍是 %2，照常可用。</translation>
+        <translation>%1 還佔著 Win順 的檔案。關掉它（關不掉就重新啟動電腦）再試；現在仍是 %2，照常可用。</translation>
     </message>
     <message>
         <source>替换文件失败（错误 %1，可能是文件被占用或安全软件拦截）。现在仍是 %2，照常可用；如需排查可在设置里导出诊断日志。</source>
@@ -23272,11 +23272,11 @@
     </message>
     <message>
         <source>新版本启动超时（可能是安全软件拦截），已自动回退到 %1。如需排查可在设置里导出诊断日志。</source>
-        <translation>新版本啟動超時（可能是安全軟體攔截），已自動回退到 %1。如需排查可在設定裡匯出診斷日誌。</translation>
+        <translation>新版本啟動逾時（可能是安全軟體攔截），已自動回退到 %1。如需排查可在設定裡匯出診斷日誌。</translation>
     </message>
     <message>
         <source>旧版 Win顺 退出超时，没有替换文件。请先手动退出 Win顺 再试；现在仍是 %1，如需排查可在设置里导出诊断日志。</source>
-        <translation>舊版 Win順 退出超時，沒有替換檔案。請先手動退出 Win順 再試；現在仍是 %1，如需排查可在設定裡匯出診斷日誌。</translation>
+        <translation>舊版 Win順 退出逾時，沒有替換檔案。請先手動退出 Win順 再試；現在仍是 %1，如需排查可在設定裡匯出診斷日誌。</translation>
     </message>
     <message>
         <source>无法准备备份目录（可能是上次残留的备份目录被占用或安全软件拦截）。现在仍是 %1，照常可用；如需排查可在设置里导出诊断日志。</source>
@@ -23322,7 +23322,7 @@
     </message>
     <message>
         <source>媒体预览增强插件没能启动（%1），请重新安装该插件；若仍失败，请到「设置 › 常规 › 诊断日志」导出 WinShun-diagnostics.zip 发给开发者。</source>
-        <translation>媒體預覽增強外掛沒能啟動（%1），請重新安裝該外掛；若仍失敗，請到「設定 › 常規 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者。</translation>
+        <translation>媒體預覽增強外掛沒能啟動（%1），請重新安裝該外掛；若仍失敗，請到「設定 › 一般 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者。</translation>
     </message>
     <message>
         <source>播放不了这个文件（%1，阶段 %2）：文件可能已损坏或编码不受支持。异常问题请导出诊断日志发给开发者。</source>
@@ -23439,7 +23439,7 @@
     </message>
     <message>
         <source>这是设置的备份，不是剪贴板历史的；请到 设置 › 常规 里恢复</source>
-        <translation>這是設定的備份，不是剪貼簿歷史的；請到 設定 › 常規 裡恢復</translation>
+        <translation>這是設定的備份，不是剪貼簿歷史的；請到 設定 › 一般 裡恢復</translation>
     </message>
     <message>
         <source>不支持这个备份格式，请更新 Win顺 后再试</source>
@@ -23455,7 +23455,7 @@
     </message>
     <message>
         <source>剪贴板历史正被别的程序占用，没有还原；重启 Win顺 会再试一次</source>
-        <translation>剪貼簿歷史正被別的程式佔用，沒有還原；重啟 Win順 會再試一次</translation>
+        <translation>剪貼簿歷史正被別的程式佔用，沒有還原；重新啟動 Win順 會再試一次</translation>
     </message>
 </context>
 <context>
@@ -23497,7 +23497,7 @@
     </message>
     <message>
         <source>下载的模型文件未通过校验，请稍后重试。</source>
-        <translation>下載的模型檔案未透過校驗，請稍後重試。</translation>
+        <translation>下載的模型檔案未透過驗證，請稍後重試。</translation>
     </message>
     <message>
         <source>下载没有完成，请检查网络后重试，或从本地安装模型文件。</source>
@@ -23536,7 +23536,7 @@
     </message>
     <message>
         <source>增强识别包未通过校验，请重新下载。</source>
-        <translation>增強辨識包未透過校驗，請重新下載。</translation>
+        <translation>增強辨識包未透過驗證，請重新下載。</translation>
     </message>
     <message>
         <source>无法保存增强识别文件。</source>
@@ -23572,7 +23572,7 @@
     </message>
     <message>
         <source>高精度模型未通过校验，请重新下载。</source>
-        <translation>高精度模型未透過校驗，請重新下載。</translation>
+        <translation>高精度模型未透過驗證，請重新下載。</translation>
     </message>
     <message>
         <source>无法创建高精度模型的安装目录。</source>

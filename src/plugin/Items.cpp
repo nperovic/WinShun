@@ -138,7 +138,7 @@ QList<Action> parseActions(const QJsonValue& value)
         if (title.isString())
             action.title = {title.toString(), title.toString()};
         else if (title.isObject())
-            action.title = {title.toObject().value(u"zh"_s).toString(), title.toObject().value(u"en"_s).toString()};
+            action.title = Text::fromObject(title.toObject());
         action.key = o.value(u"key"_s).toString();
         actions.push_back(action);
     }

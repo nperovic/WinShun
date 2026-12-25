@@ -1,33 +1,182 @@
 {
   "manifest": 1,
   "id": "winshun.localsend",
-  "name": {"zh": "局域网传输", "en": "LAN transfer"},
+  "name": {
+    "zh": "局域网传输",
+    "zh_TW": "區域網路傳輸",
+    "en": "LAN transfer"
+  },
   "version": "1.0.16",
-  "description": {"zh": "兼容 LocalSend，手机电脑互传文件", "en": "Works with LocalSend: send files between phones and computers"},
+  "description": {
+    "zh": "兼容 LocalSend，手机电脑互传文件",
+    "zh_TW": "相容 LocalSend，手機電腦互傳檔案",
+    "en": "Works with LocalSend: send files between phones and computers"
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",
   "minWinShun": "0.17.0",
-  "runtime": {"mode": "resident", "program": "WinShunLocalSend.exe", "start": "eager", "sandbox": "normal", "timeoutMs": 3000, "idleExitSec": 0, "memoryMB": 256},
-  "permissions": ["network", {"network:listen": ["TCP 53317-53320", "UDP 53317"]}, "files:write", "clipboard:read", "notifications"],
-  "commands": [{
-    "id": "send",
-    "keyword": ["传", "ls"],
-    "title": {"zh": "局域网传输", "en": "LAN transfer"},
-    "description": {"zh": "和附近开着 LocalSend 的手机、电脑互传文件和文字", "en": "Send files and text to and from phones and computers nearby running LocalSend"},
-    "icon": "glyph:U+E724",
-    "hint": {"zh": "在这里打字发文字", "en": "type to send text"},
-    "triggers": [{"files": {"kind": "any", "max": 1000, "title": {"zh": "用局域网发送…", "en": "Send over LAN…"}}}]
-  }],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunLocalSend.exe",
+    "start": "eager",
+    "sandbox": "normal",
+    "timeoutMs": 3000,
+    "idleExitSec": 0,
+    "memoryMB": 256
+  },
+  "permissions": [
+    "network",
+    {
+      "network:listen": [
+        "TCP 53317-53320",
+        "UDP 53317"
+      ]
+    },
+    "files:write",
+    "clipboard:read",
+    "notifications"
+  ],
+  "commands": [
+    {
+      "id": "send",
+      "keyword": [
+        "传",
+        "ls"
+      ],
+      "title": {
+        "zh": "局域网传输",
+        "zh_TW": "區域網路傳輸",
+        "en": "LAN transfer"
+      },
+      "description": {
+        "zh": "和附近开着 LocalSend 的手机、电脑互传文件和文字",
+        "zh_TW": "和附近開著 LocalSend 的手機、電腦互傳檔案和文字",
+        "en": "Send files and text to and from phones and computers nearby running LocalSend"
+      },
+      "icon": "glyph:U+E724",
+      "hint": {
+        "zh": "在这里打字发文字",
+        "zh_TW": "在這裡打字發文字",
+        "en": "type to send text"
+      },
+      "triggers": [
+        {
+          "files": {
+            "kind": "any",
+            "max": 1000,
+            "title": {
+              "zh": "用局域网发送…",
+              "zh_TW": "用區域網路傳送…",
+              "en": "Send over LAN…"
+            }
+          }
+        }
+      ]
+    }
+  ],
   "settings": [
-    {"key": "receive", "type": "bool", "title": {"zh": "接收文件", "en": "Receive files"}, "hint": {"zh": "让附近的设备找到这台电脑，发文件过来。每次都会先问你，除非打开下面的「自动接收」", "en": "Devices nearby can find this PC and send files. You are asked every time, unless Accept automatically is on"}, "default": true},
-    {"key": "auto", "type": "bool", "title": {"zh": "自动接收", "en": "Accept automatically"}, "hint": {"zh": "发来的文件不用点接收，直接收下。同一网络里的任何设备都能发文件过来，只在信得过的网络里打开；不放心可以再设一个接收密码", "en": "Files sent here are taken without asking. Any device on the same network can then send files, so turn it on only on networks you trust; a PIN below adds a check"}, "default": false},
-    {"key": "alias", "type": "text", "title": {"zh": "设备名", "en": "Device name"}, "hint": {"zh": "别的设备看到的名字；留空用这台电脑的名字", "en": "The name other devices see; empty for this PC's name"}, "default": ""},
-    {"key": "folder", "type": "folder", "title": {"zh": "保存到", "en": "Save to"}, "hint": {"zh": "留空存到「下载」", "en": "Empty for Downloads"}, "default": ""},
-    {"key": "pin", "type": "password", "title": {"zh": "接收密码", "en": "PIN"}, "hint": {"zh": "设了以后，别人要输入它才能发过来；留空不用。存在 Windows 凭据管理器里", "en": "Others must type it to send to this PC; empty for none. Kept in Windows Credential Manager"}},
-    {"key": "networks", "type": "choice", "title": {"zh": "在哪些网络上接收", "en": "Receive on"}, "options": [
-      {"value": "private", "title": {"zh": "专用网络、域网络和这台电脑开的热点（公用网络在「传」里点一下才接收）", "en": "Private and domain networks and this PC's hotspot (a public network once you allow it in the list)"}},
-      {"value": "all", "title": {"zh": "所有网络，包括公用网络", "en": "All networks, public ones too"}}
-    ], "default": "private"}
+    {
+      "key": "receive",
+      "type": "bool",
+      "title": {
+        "zh": "接收文件",
+        "zh_TW": "接收檔案",
+        "en": "Receive files"
+      },
+      "hint": {
+        "zh": "让附近的设备找到这台电脑，发文件过来。每次都会先问你，除非打开下面的「自动接收」",
+        "zh_TW": "讓附近的裝置找到這臺電腦，發檔案過來。每次都會先問你，除非開啟下面的「自動接收」",
+        "en": "Devices nearby can find this PC and send files. You are asked every time, unless Accept automatically is on"
+      },
+      "default": true
+    },
+    {
+      "key": "auto",
+      "type": "bool",
+      "title": {
+        "zh": "自动接收",
+        "zh_TW": "自動接收",
+        "en": "Accept automatically"
+      },
+      "hint": {
+        "zh": "发来的文件不用点接收，直接收下。同一网络里的任何设备都能发文件过来，只在信得过的网络里打开；不放心可以再设一个接收密码",
+        "zh_TW": "發來的檔案不用點接收，直接收下。同一網路裡的任何裝置都能發檔案過來，只在信得過的網路裡開啟；不放心可以再設一個接收密碼",
+        "en": "Files sent here are taken without asking. Any device on the same network can then send files, so turn it on only on networks you trust; a PIN below adds a check"
+      },
+      "default": false
+    },
+    {
+      "key": "alias",
+      "type": "text",
+      "title": {
+        "zh": "设备名",
+        "zh_TW": "裝置名",
+        "en": "Device name"
+      },
+      "hint": {
+        "zh": "别的设备看到的名字；留空用这台电脑的名字",
+        "zh_TW": "別的裝置看到的名字；留空用這臺電腦的名字",
+        "en": "The name other devices see; empty for this PC's name"
+      },
+      "default": ""
+    },
+    {
+      "key": "folder",
+      "type": "folder",
+      "title": {
+        "zh": "保存到",
+        "zh_TW": "儲存到",
+        "en": "Save to"
+      },
+      "hint": {
+        "zh": "留空存到「下载」",
+        "zh_TW": "留空存到「下載」",
+        "en": "Empty for Downloads"
+      },
+      "default": ""
+    },
+    {
+      "key": "pin",
+      "type": "password",
+      "title": {
+        "zh": "接收密码",
+        "zh_TW": "接收密碼",
+        "en": "PIN"
+      },
+      "hint": {
+        "zh": "设了以后，别人要输入它才能发过来；留空不用。存在 Windows 凭据管理器里",
+        "zh_TW": "設了以後，別人要輸入它才能發過來；留空不用。存在 Windows 認證管理員裡",
+        "en": "Others must type it to send to this PC; empty for none. Kept in Windows Credential Manager"
+      }
+    },
+    {
+      "key": "networks",
+      "type": "choice",
+      "title": {
+        "zh": "在哪些网络上接收",
+        "zh_TW": "在哪些網路上接收",
+        "en": "Receive on"
+      },
+      "options": [
+        {
+          "value": "private",
+          "title": {
+            "zh": "专用网络、域网络和这台电脑开的热点（公用网络在「传」里点一下才接收）",
+            "zh_TW": "專用網路、域網路和這臺電腦開的熱點（公用網路在「傳」裡點一下才接收）",
+            "en": "Private and domain networks and this PC's hotspot (a public network once you allow it in the list)"
+          }
+        },
+        {
+          "value": "all",
+          "title": {
+            "zh": "所有网络，包括公用网络",
+            "zh_TW": "所有網路，包括公用網路",
+            "en": "All networks, public ones too"
+          }
+        }
+      ],
+      "default": "private"
+    }
   ]
 }

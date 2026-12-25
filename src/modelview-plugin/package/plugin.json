@@ -1,24 +1,80 @@
 {
   "manifest": 1,
   "id": "winshun.models",
-  "name": {"zh": "模型预览", "en": "Model preview"},
+  "name": {
+    "zh": "模型预览",
+    "zh_TW": "模型預覽",
+    "en": "Model preview"
+  },
   "version": "1.1.6",
-  "description": {"zh": "打开 FBX、OBJ 模型看看：左键旋转、右键平移、滚轮缩放，多个模型各开一个标签页。右键模型文件选「预览模型」；想双击直接打开，在窗口右上角打开开关就行。", "en": "Look at an FBX or OBJ model: drag to turn it, right-drag to move it, the wheel to zoom; each model in its own tab. Right-click a model file for Preview model, or turn on the switch in the window to have a double-click open it."},
+  "description": {
+    "zh": "打开 FBX、OBJ 模型看看：左键旋转、右键平移、滚轮缩放，多个模型各开一个标签页。右键模型文件选「预览模型」；想双击直接打开，在窗口右上角打开开关就行。",
+    "zh_TW": "開啟 FBX、OBJ 模型看看：左鍵旋轉、右鍵平移、滾輪縮放，多個模型各開一個分頁。右鍵模型檔案選「預覽模型」；想按兩下直接開啟，在視窗右上角開啟開關就行。",
+    "en": "Look at an FBX or OBJ model: drag to turn it, right-drag to move it, the wheel to zoom; each model in its own tab. Right-click a model file for Preview model, or turn on the switch in the window to have a double-click open it."
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",
   "minWinShun": "0.22.0",
-  "runtime": {"mode": "resident", "program": "WinShunModels.exe", "start": "lazy", "idleExitSec": 600, "sandbox": "normal", "timeoutMs": 5000, "memoryMB": 2048},
-  "permissions": ["ui", {"files:read": ["你打开预览的 FBX、OBJ 模型和它用到的贴图 / FBX and OBJ models you open here, and their textures"]}],
-  "commands": [{
-    "id": "models",
-    "keyword": ["模型", "fbx", "obj", "model"],
-    "title": {"zh": "模型预览", "en": "Model preview"},
-    "description": {"zh": "打开 FBX、OBJ 模型，旋转、平移、缩放查看", "en": "Open an FBX or OBJ model; turn it, move it, zoom in"},
-    "hint": {"zh": "Enter 选一个模型文件", "en": "Enter to pick a model file"},
-    "icon": "ph:cube",
-    "triggers": [
-      {"files": {"kind": "file", "max": 8, "extensions": ["fbx", "obj"], "title": {"zh": "预览模型", "en": "Preview model"}}}
-    ]
-  }]
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunModels.exe",
+    "start": "lazy",
+    "idleExitSec": 600,
+    "sandbox": "normal",
+    "timeoutMs": 5000,
+    "memoryMB": 2048
+  },
+  "permissions": [
+    "ui",
+    {
+      "files:read": [
+        "你打开预览的 FBX、OBJ 模型和它用到的贴图 / FBX and OBJ models you open here, and their textures"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "id": "models",
+      "keyword": [
+        "模型",
+        "fbx",
+        "obj",
+        "model"
+      ],
+      "title": {
+        "zh": "模型预览",
+        "zh_TW": "模型預覽",
+        "en": "Model preview"
+      },
+      "description": {
+        "zh": "打开 FBX、OBJ 模型，旋转、平移、缩放查看",
+        "zh_TW": "開啟 FBX、OBJ 模型，旋轉、平移、縮放檢視",
+        "en": "Open an FBX or OBJ model; turn it, move it, zoom in"
+      },
+      "hint": {
+        "zh": "Enter 选一个模型文件",
+        "zh_TW": "Enter 選一個模型檔案",
+        "en": "Enter to pick a model file"
+      },
+      "icon": "ph:cube",
+      "triggers": [
+        {
+          "files": {
+            "kind": "file",
+            "max": 8,
+            "extensions": [
+              "fbx",
+              "obj"
+            ],
+            "title": {
+              "zh": "预览模型",
+              "zh_TW": "預覽模型",
+              "en": "Preview model"
+            }
+          }
+        }
+      ]
+    }
+  ]
 }

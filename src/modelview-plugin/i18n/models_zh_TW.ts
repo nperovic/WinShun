@@ -103,7 +103,7 @@
     </message>
     <message>
         <source>双击 .fbx、.obj 在这里打开</source>
-        <translation>雙擊 .fbx、.obj 在這裡開啟</translation>
+        <translation>按兩下 .fbx、.obj 在這裡開啟</translation>
     </message>
 </context>
 <context>
@@ -138,7 +138,7 @@
     </message>
     <message>
         <source>左键旋转 · 右键平移 · 滚轮缩放 · 双击复位</source>
-        <translation>左鍵旋轉 · 右鍵平移 · 滾輪縮放 · 雙擊復位</translation>
+        <translation>左鍵旋轉 · 右鍵平移 · 滾輪縮放 · 按兩下復位</translation>
     </message>
 </context>
 <context>
@@ -157,11 +157,11 @@
     </message>
     <message>
         <source>已取消：双击 .fbx、.obj 不再用这里打开</source>
-        <translation>已取消：雙擊 .fbx、.obj 不再用這裡開啟</translation>
+        <translation>已取消：按兩下 .fbx、.obj 不再用這裡開啟</translation>
     </message>
     <message>
         <source>好了。双击 .fbx、.obj 时如果出现的是别的程序：右键 →「打开方式」→ 选「Win顺 模型预览」→ 始终</source>
-        <translation>好了。雙擊 .fbx、.obj 時如果出現的是別的程式：右鍵 →「開啟方式」→ 選「Win順 模型預覽」→ 始終</translation>
+        <translation>好了。按兩下 .fbx、.obj 時如果出現的是別的程式：右鍵 →「開啟方式」→ 選「Win順 模型預覽」→ 始終</translation>
     </message>
     <message>
         <source>没能登记到 Windows</source>
@@ -230,7 +230,7 @@
     </message>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
 </context>
 </TS>

@@ -326,7 +326,7 @@
     </message>
     <message>
         <source>按住圈出任意形状，松开自动闭合；遮罩调到 100% 就只留圈出的部分</source>
-        <translation>按住圈出任意形狀，鬆開自動閉合；遮罩調到 100% 就只留圈出的部分</translation>
+        <translation>按住圈出任意形狀，放開自動閉合；遮罩調到 100% 就只留圈出的部分</translation>
     </message>
     <message>
         <source>遮罩不透明度 100%（全遮盖，只显示框选区域，支持多选区不连续截图）</source>
@@ -370,19 +370,19 @@
     </message>
     <message>
         <source>单击加点，点击起点闭合；双击/回车结束，退格撤回节点</source>
-        <translation>單擊加點，點選起點閉合；雙擊/Enter結束，退格撤回節點</translation>
+        <translation>按一下加點，點選起點閉合；按兩下/Enter結束，退格撤回節點</translation>
     </message>
     <message>
         <source>单击加点，双击/回车结束，箭头在最后一点；退格撤回节点</source>
-        <translation>單擊加點，雙擊/Enter結束，箭頭在最後一點；退格撤回節點</translation>
+        <translation>按一下加點，按兩下/Enter結束，箭頭在最後一點；退格撤回節點</translation>
     </message>
     <message>
         <source>单击逐点画连续曲线（双击/回车结束），或直接拖动再调控制点</source>
-        <translation>單擊逐點畫連續曲線（雙擊/Enter結束），或直接拖動再調控制點</translation>
+        <translation>按一下逐點畫連續曲線（按兩下/Enter結束），或直接拖曳再調控制點</translation>
     </message>
     <message>
         <source>拖动绘制直线，Shift 吸附角度</source>
-        <translation>拖動繪製直線，Shift 吸附角度</translation>
+        <translation>拖曳繪製直線，Shift 吸附角度</translation>
     </message>
     <message>
         <source>涂画</source>
@@ -461,7 +461,7 @@
     </message>
     <message>
         <source>按住拖动工具条；可在“截图设置 › 工具条”调整顺序或隐藏按钮</source>
-        <translation>按住拖動工具條；可在「截圖設定 › 工具條」調整順序或隱藏按鈕</translation>
+        <translation>按住拖曳工具條；可在「截圖設定 › 工具條」調整順序或隱藏按鈕</translation>
     </message>
     <message>
         <source>移动工具条</source>
@@ -493,7 +493,7 @@
     </message>
     <message>
         <source>挂到晾衣绳：挂在屏幕顶部，之后单击复制或拖进别的程序；不改剪贴板</source>
-        <translation>掛到晾衣繩：掛在螢幕頂部，之後單擊複製或拖進別的程式；不改剪貼簿</translation>
+        <translation>掛到晾衣繩：掛在螢幕頂部，之後按一下複製或拖進別的程式；不改剪貼簿</translation>
     </message>
     <message>
         <source>更新回晾衣绳：替换绳上原图，保留位置、固定状态和标注；右键另挂一张，不改剪贴板</source>
@@ -509,7 +509,7 @@
     </message>
     <message>
         <source>按住拖动；聚焦后可用方向键移动，Shift 加速</source>
-        <translation>按住拖動；聚焦後可用方向鍵移動，Shift 加速</translation>
+        <translation>按住拖曳；聚焦後可用方向鍵移動，Shift 加速</translation>
     </message>
     <message>
         <source>延时：关掉这次截图，倒计时后重新截（秒数在设置里选）</source>
@@ -605,7 +605,7 @@
     </message>
     <message>
         <source>贴图：留在屏幕上，可拖动、缩放</source>
-        <translation>貼圖：留在螢幕上，可拖動、縮放</translation>
+        <translation>貼圖：留在螢幕上，可拖曳、縮放</translation>
     </message>
     <message>
         <source>按键</source>
@@ -661,7 +661,7 @@
     </message>
     <message>
         <source>用序号时拖动</source>
-        <translation>用序號時拖動</translation>
+        <translation>用序號時拖曳</translation>
     </message>
     <message>
         <source>序号放在按下的地方，拉出一个箭头指到松手处</source>
@@ -677,7 +677,7 @@
     </message>
     <message>
         <source>双击</source>
-        <translation>雙擊</translation>
+        <translation>按兩下</translation>
     </message>
     <message>
         <source>文字：改文字；序号：改号，序号旁的字：改字</source>
@@ -765,7 +765,7 @@
     </message>
     <message>
         <source>空格 + 拖动，或中键拖动</source>
-        <translation>空格 + 拖動，或中鍵拖動</translation>
+        <translation>空格 + 拖曳，或中鍵拖曳</translation>
     </message>
     <message>
         <source>平移</source>
@@ -1012,7 +1012,7 @@
     </message>
     <message>
         <source>松开鼠标</source>
-        <translation>鬆開滑鼠</translation>
+        <translation>放開滑鼠</translation>
     </message>
     <message>
         <source>直接复制并结束，不出工具条（“选好就复制”开着）</source>
@@ -1171,7 +1171,7 @@
     <name>CaptureKeyList</name>
     <message>
         <source>画框、拖动标注时按住 Alt</source>
-        <translation>畫框、拖動標註時按住 Alt</translation>
+        <translation>畫框、拖曳標註時按住 Alt</translation>
     </message>
     <message>
         <source>不自动对齐（平时靠近别的标注，会对齐它的边和中线，或变得一样大）</source>
@@ -1207,7 +1207,7 @@
     </message>
     <message>
         <source>拖动时按住 Shift</source>
-        <translation>拖動時按住 Shift</translation>
+        <translation>拖曳時按住 Shift</translation>
     </message>
     <message>
         <source>框选时拖出正方形；拖选区的边或角时保持原来的比例</source>
@@ -1235,7 +1235,7 @@
     </message>
     <message>
         <source>矩形、椭圆、箭头、直线、打码、聚光灯、序号、拖控制柄、裁剪或框选时保持大小跟着鼠标走，松开继续拉</source>
-        <translation>矩形、橢圓、箭頭、直線、打碼、聚光燈、序號、拖控制柄、裁剪或框選時保持大小跟著滑鼠走，鬆開繼續拉</translation>
+        <translation>矩形、橢圓、箭頭、直線、打碼、聚光燈、序號、拖控制柄、裁剪或框選時保持大小跟著滑鼠走，放開繼續拉</translation>
     </message>
     <message>
         <source>框选 / 调选区时按住空格</source>
@@ -1243,7 +1243,7 @@
     </message>
     <message>
         <source>选框保持大小，跟着鼠标走；松开空格，接着从新位置拉大小</source>
-        <translation>選框保持大小，跟著滑鼠走；鬆開空格，接著從新位置拉大小</translation>
+        <translation>選框保持大小，跟著滑鼠走；放開空格，接著從新位置拉大小</translation>
     </message>
     <message>
         <source>写完文字、放下工具、放弃标注；都没有就关闭截图</source>
@@ -1331,7 +1331,7 @@
     </message>
     <message>
         <source>截图翻译：在原位置直接显示译文，可悬停对照或切换目标语言</source>
-        <translation>截圖翻譯：在原位置直接顯示譯文，可懸停對照或切換目標語言</translation>
+        <translation>截圖翻譯：在原位置直接顯示譯文，可游標停留對照或切換目標語言</translation>
     </message>
     <message>
         <source>原位翻译贴图里的文字</source>
@@ -1347,7 +1347,7 @@
     </message>
     <message>
         <source>按住 Alt 拖动</source>
-        <translation>按住 Alt 拖動</translation>
+        <translation>按住 Alt 拖曳</translation>
     </message>
     <message>
         <source>文字上也可直接移动贴图</source>
@@ -1359,7 +1359,7 @@
     </message>
     <message>
         <source>鼠标穿透的贴图暂时可以拖动和点</source>
-        <translation>滑鼠穿透的貼圖暫時可以拖動和點</translation>
+        <translation>滑鼠穿透的貼圖暫時可以拖曳和點</translation>
     </message>
     <message>
         <source>显示 / 隐藏屏幕角落的快捷键提示</source>
@@ -1382,7 +1382,7 @@
     <name>CaptureOptions</name>
     <message>
         <source>Win+Shift+S 平时归 Windows 的截图工具。接管后按它就用这里的截图，Win+S 照旧打开 Windows 搜索；Win顺 没运行时，这两个键都没有反应。接管时资源管理器会重启，打开的文件夹窗口会关闭</source>
-        <translation>Win+Shift+S 平時歸 Windows 的截圖工具。接管後按它就用這裡的截圖，Win+S 照舊開啟 Windows 搜尋；Win順 沒執行時，這兩個鍵都沒有反應。接管時檔案總管會重啟，開啟的資料夾視窗會關閉</translation>
+        <translation>Win+Shift+S 平時歸 Windows 的截圖工具。接管後按它就用這裡的截圖，Win+S 照舊開啟 Windows 搜尋；Win順 沒執行時，這兩個鍵都沒有反應。接管時檔案總管會重新啟動，開啟的資料夾視窗會關閉</translation>
     </message>
     <message>
         <source>没能修改 Windows 的设置，Win+Shift+S 还归 Windows 的截图工具</source>
@@ -1390,19 +1390,19 @@
     </message>
     <message>
         <source>正在重启资源管理器，马上就好…</source>
-        <translation>正在重啟檔案總管，馬上就好…</translation>
+        <translation>正在重新啟動檔案總管，馬上就好…</translation>
     </message>
     <message>
         <source>资源管理器重启后生效，重新登录 Windows 也行</source>
-        <translation>檔案總管重啟後生效，重新登入 Windows 也行</translation>
+        <translation>檔案總管重新啟動後生效，重新登入 Windows 也行</translation>
     </message>
     <message>
         <source>已从 Windows 接管，Win+S 照旧打开 Windows 搜索。还给 Windows 时资源管理器会重启，打开的文件夹窗口会关闭</source>
-        <translation>已從 Windows 接管，Win+S 照舊開啟 Windows 搜尋。還給 Windows 時檔案總管會重啟，開啟的資料夾視窗會關閉</translation>
+        <translation>已從 Windows 接管，Win+S 照舊開啟 Windows 搜尋。還給 Windows 時檔案總管會重新啟動，開啟的資料夾視窗會關閉</translation>
     </message>
     <message>
         <source>Win+Shift+S 还由 Win顺 接管着，现在按它打开 Windows 的截图工具。还给 Windows 时资源管理器会重启，打开的文件夹窗口会关闭</source>
-        <translation>Win+Shift+S 還由 Win順 接管著，現在按它開啟 Windows 的截圖工具。還給 Windows 時檔案總管會重啟，開啟的資料夾視窗會關閉</translation>
+        <translation>Win+Shift+S 還由 Win順 接管著，現在按它開啟 Windows 的截圖工具。還給 Windows 時檔案總管會重新啟動，開啟的資料夾視窗會關閉</translation>
     </message>
     <message>
         <source>还给 Windows</source>
@@ -1410,7 +1410,7 @@
     </message>
     <message>
         <source>现在重启资源管理器</source>
-        <translation>現在重啟檔案總管</translation>
+        <translation>現在重新啟動檔案總管</translation>
     </message>
     <message>
         <source>再试一次</source>
@@ -1426,11 +1426,11 @@
     </message>
     <message>
         <source>拖选区域或单击窗口后直接贴到原位置，不显示工具条；Esc 或右键取消。普通截图选好区域后按它也可直接贴图</source>
-        <translation>拖選區域或單擊視窗後直接貼到原位置，不顯示工具條；Esc 或右鍵取消。普通截圖選好區域後按它也可直接貼圖</translation>
+        <translation>拖選區域或按一下視窗後直接貼到原位置，不顯示工具條；Esc 或右鍵取消。普通截圖選好區域後按它也可直接貼圖</translation>
     </message>
     <message>
         <source>拖选区域或单击窗口后立即复制并关闭，不显示工具条；Esc 或右键取消。普通截图选好区域后按它也可直接复制</source>
-        <translation>拖選區域或單擊視窗後立即複製並關閉，不顯示工具條；Esc 或右鍵取消。普通截圖選好區域後按它也可直接複製</translation>
+        <translation>拖選區域或按一下視窗後立即複製並關閉，不顯示工具條；Esc 或右鍵取消。普通截圖選好區域後按它也可直接複製</translation>
     </message>
     <message>
         <source>接管 PrtScn 代替 Windows 自带截图工具；关闭此项或退出 Win顺 时自动恢复原设置</source>
@@ -1438,7 +1438,7 @@
     </message>
     <message>
         <source>“再按一次”先在屏幕上方提示，再次按下才截图（独占全屏无提示）；“不响应”直接将按键和单键贴图/演示热键交给游戏。从菜单启动截图不受影响</source>
-        <translation>「再按一次」先在螢幕上方提示，再次按下才截圖（獨佔全螢幕無提示）；「不響應」直接將按鍵和單鍵貼圖/演示熱鍵交給遊戲。從選單啟動截圖不受影響</translation>
+        <translation>「再按一次」先在螢幕上方提示，再次按下才截圖（獨佔全螢幕無提示）；「不回應」直接將按鍵和單鍵貼圖/演示熱鍵交給遊戲。從選單啟動截圖不受影響</translation>
     </message>
     <message>
         <source>在屏幕左下角列出当前可用按键，按鼠标即消失；关闭后按 ? 仍可临时查看</source>
@@ -1446,7 +1446,7 @@
     </message>
     <message>
         <source>拖选区域或单击窗口后直接识别文字并复制，不留截图；不设时可从托盘菜单或搜索“识别屏幕文字”使用</source>
-        <translation>拖選區域或單擊視窗後直接辨識文字並複製，不留截圖；不設時可從系統匣選單或搜尋「辨識螢幕文字」使用</translation>
+        <translation>拖選區域或按一下視窗後直接辨識文字並複製，不留截圖；不設時可從系統匣選單或搜尋「辨識螢幕文字」使用</translation>
     </message>
     <message>
         <source>拖选表格后识别并复制（保留合并单元格，可直接贴进 Excel / WPS）；不设时可从截图工具条或托盘菜单使用</source>
@@ -1506,7 +1506,7 @@
     </message>
     <message>
         <source>松开鼠标即复制并退出，不显示工具条</source>
-        <translation>鬆開滑鼠即複製並退出，不顯示工具條</translation>
+        <translation>放開滑鼠即複製並退出，不顯示工具條</translation>
     </message>
     <message>
         <source>关闭后可继续标注调整。若只想给单个热键直出复制，请在“快捷键”中设置“截图并直接复制”</source>
@@ -1542,7 +1542,7 @@
     </message>
     <message>
         <source>留空恢复默认；点下方标签可插入占位符</source>
-        <translation>留空恢復預設；點下方標籤可插入佔位符</translation>
+        <translation>留空恢復預設；點下方標籤可插入預留位置</translation>
     </message>
     <message>
         <source>保存截图时额外保存同名 .jxr 文件</source>
@@ -1554,7 +1554,7 @@
     </message>
     <message>
         <source>平时收在屏外；单击复制、拖出即文件、双击编辑</source>
-        <translation>平時收在屏外；單擊複製、拖出即檔案、雙擊編輯</translation>
+        <translation>平時收在屏外；按一下複製、拖出即檔案、按兩下編輯</translation>
     </message>
     <message>
         <source>右键可贴到屏幕、识别文字或固定；也可从托盘菜单“截图 › 贴图 › 截图晾衣绳”放下</source>
@@ -1570,7 +1570,7 @@
     </message>
     <message>
         <source>停在顶边中间直接放下，停在两侧先出小衣架防误触；全屏、拖动或路过时不触发</source>
-        <translation>停在頂邊中間直接放下，停在兩側先出小衣架防誤觸；全螢幕、拖動或路過時不觸發</translation>
+        <translation>停在頂邊中間直接放下，停在兩側先出小衣架防誤觸；全螢幕、拖曳或路過時不觸發</translation>
     </message>
     <message>
         <source>选 Ctrl 或 Shift 后，需按住该键并停在顶边才放下，平时碰顶边不误触</source>
@@ -1582,7 +1582,7 @@
     </message>
     <message>
         <source>单击始终为复制；三项操作右键菜单里也都有</source>
-        <translation>單擊始終為複製；三項操作右鍵選單裡也都有</translation>
+        <translation>按一下始終為複製；三項操作右鍵選單裡也都有</translation>
     </message>
     <message>
         <source>右键“固定在绳上”的不计入淘汰</source>
@@ -1590,7 +1590,7 @@
     </message>
     <message>
         <source>从托盘“截图 › 其他截图方式”或截图时按 Ctrl+Shift+D 触发，适合截菜单和悬停提示；再按快捷键或点倒计时取消</source>
-        <translation>從系統匣「截圖 › 其他截圖方式」或截圖時按 Ctrl+Shift+D 觸發，適合截選單和懸停提示；再按快捷鍵或點倒計時取消</translation>
+        <translation>從系統匣「截圖 › 其他截圖方式」或截圖時按 Ctrl+Shift+D 觸發，適合截選單和工具提示；再按快捷鍵或點倒計時取消</translation>
     </message>
     <message>
         <source>截图时按 , / . 切换历史画面；关闭将清除已存画面</source>
@@ -1602,7 +1602,7 @@
     </message>
     <message>
         <source>复位：恢复原大小；收起：缩成小方块，单击再展开。贴图快捷键见“按键”分类</source>
-        <translation>復位：恢復原大小；收起：縮成小方塊，單擊再展開。貼圖快捷鍵見「按鍵」分類</translation>
+        <translation>復位：恢復原大小；收起：縮成小方塊，按一下再展開。貼圖快捷鍵見「按鍵」分類</translation>
     </message>
     <message>
         <source>可在贴图上直接拖选复制文字，拖空白处或按住 Alt 仍可移动；关闭后可按选取文字键或右键开启</source>
@@ -1614,11 +1614,11 @@
     </message>
     <message>
         <source>重启后恢复贴图</source>
-        <translation>重啟後恢復貼圖</translation>
+        <translation>重新啟動後恢復貼圖</translation>
     </message>
     <message>
         <source>画图类与识别类各合为一个按钮，悬停展开</source>
-        <translation>畫圖類與辨識類各合為一個按鈕，懸停展開</translation>
+        <translation>畫圖類與辨識類各合為一個按鈕，游標停留展開</translation>
     </message>
     <message>
         <source>直接点按钮使用当前显示的那一项：画图工具记上次用的，识别类取排在最前的；快捷键不变</source>
@@ -2116,7 +2116,7 @@
     </message>
     <message>
         <source>选好区域后，或鼠标框住窗口时，使用以下动作；还没选区时右键退出截图。双击左键只在选区内生效（选区外单击用于扩大选区）；中键、侧键和右键在选区外也能触发。标注时右键撤回当前笔画，其他鼠标动作暂停；Esc 可取消选区、重新框选。</source>
-        <translation>選好區域後，或滑鼠框住視窗時，使用以下動作；還沒選區時右鍵退出截圖。雙擊左鍵只在選區內生效（選區外單擊用於擴大選區）；中鍵、側鍵和右鍵在選區外也能觸發。標註時右鍵撤回目前筆畫，其他滑鼠動作暫停；Esc 可取消選區、重新框選。</translation>
+        <translation>選好區域後，或滑鼠框住視窗時，使用以下動作；還沒選區時右鍵退出截圖。按兩下左鍵只在選區內生效（選區外按一下用於擴大選區）；中鍵、側鍵和右鍵在選區外也能觸發。標註時右鍵撤回目前筆畫，其他滑鼠動作暫停；Esc 可取消選區、重新框選。</translation>
     </message>
     <message>
         <source>识别出的文字可直接复制、送到 Win顺 搜索，或用网页搜索列表中的第一个网站查询。</source>
@@ -2124,7 +2124,7 @@
     </message>
     <message>
         <source>双击左键</source>
-        <translation>雙擊左鍵</translation>
+        <translation>按兩下左鍵</translation>
     </message>
     <message>
         <source>右键</source>
@@ -2144,7 +2144,7 @@
     </message>
     <message>
         <source>双击贴图</source>
-        <translation>雙擊貼圖</translation>
+        <translation>按兩下貼圖</translation>
     </message>
     <message>
         <source>复位</source>
@@ -2226,7 +2226,7 @@
     </message>
     <message>
         <source>新建</source>
-        <translation>新建</translation>
+        <translation>新增</translation>
     </message>
     <message>
         <source>显示全部</source>
@@ -2346,11 +2346,11 @@
     </message>
     <message>
         <source>拖动按钮调整位置，点击切换显示（隐藏后快捷键照常可用）。“二维码”仅在选区含二维码时出现。</source>
-        <translation>拖動按鈕調整位置，點選切換顯示（隱藏後快捷鍵照常可用）。「QR Code」僅在選區含QR Code時出現。</translation>
+        <translation>拖曳按鈕調整位置，點選切換顯示（隱藏後快捷鍵照常可用）。「QR Code」僅在選區含QR Code時出現。</translation>
     </message>
     <message>
         <source>“选好就复制”开着：松开鼠标或点选窗口就直接复制并结束。要用工具条标注，先把它关掉。</source>
-        <translation>「選好就複製」開著：鬆開滑鼠或點選視窗就直接複製並結束。要用工具條標註，先把它關掉。</translation>
+        <translation>「選好就複製」開著：放開滑鼠或點選視窗就直接複製並結束。要用工具條標註，先把它關掉。</translation>
     </message>
     <message>
         <source>关闭“选好就复制”</source>
@@ -2370,7 +2370,7 @@
     </message>
     <message>
         <source>不响应</source>
-        <translation>不響應</translation>
+        <translation>不回應</translation>
     </message>
     <message>
         <source>开始截图</source>
@@ -2450,7 +2450,7 @@
     </message>
     <message>
         <source>双击绳上的图</source>
-        <translation>雙擊繩上的圖</translation>
+        <translation>按兩下繩上的圖</translation>
     </message>
     <message>
         <source>编辑</source>
@@ -2485,7 +2485,7 @@
     </message>
     <message>
         <source>单击取色 · Esc 取消</source>
-        <translation>單擊取色 · Esc 取消</translation>
+        <translation>按一下取色 · Esc 取消</translation>
     </message>
     <message>
         <source>截图</source>
@@ -2711,7 +2711,7 @@
     </message>
     <message>
         <source>%1 张，拖动调整顺序</source>
-        <translation>%1 張，拖動調整順序</translation>
+        <translation>%1 張，拖曳調整順序</translation>
     </message>
     <message>
         <source>图片</source>
@@ -2862,7 +2862,7 @@
     <name>EditPinBar</name>
     <message>
         <source>拖动边或角，裁剪图片</source>
-        <translation>拖動邊或角，裁剪圖片</translation>
+        <translation>拖曳邊或角，裁剪圖片</translation>
     </message>
     <message>
         <source>缩放</source>
@@ -2873,7 +2873,7 @@
     <name>EditWindow</name>
     <message>
         <source>拖动边或角，裁剪图片</source>
-        <translation>拖動邊或角，裁剪圖片</translation>
+        <translation>拖曳邊或角，裁剪圖片</translation>
     </message>
     <message>
         <source>编辑图片</source>
@@ -3096,7 +3096,7 @@
     </message>
     <message>
         <source>等第一帧…</source>
-        <translation>等第一幀…</translation>
+        <translation>等第一格…</translation>
     </message>
     <message>
         <source>高 %1 像素</source>
@@ -3365,7 +3365,7 @@
     <name>PinGroupPrompt</name>
     <message>
         <source>新建贴图分组</source>
-        <translation>新建貼圖分組</translation>
+        <translation>新增貼圖分組</translation>
     </message>
     <message>
         <source>输入分组名称，用于按工作场景分组显示贴图</source>
@@ -3518,11 +3518,11 @@
     </message>
     <message>
         <source>按住拖动工具条</source>
-        <translation>按住拖動工具條</translation>
+        <translation>按住拖曳工具條</translation>
     </message>
     <message>
         <source>激光笔：按住拖动，留下渐隐的红色轨迹</source>
-        <translation>鐳射筆：按住拖動，留下漸隱的紅色軌跡</translation>
+        <translation>鐳射筆：按住拖曳，留下漸隱的紅色軌跡</translation>
     </message>
     <message>
         <source>颜色和粗细</source>
@@ -3577,7 +3577,7 @@
     </message>
     <message>
         <source>录屏路径已存在，或录制区域 / 帧率不可用</source>
-        <translation>螢幕錄影路徑已存在，或錄製區域 / 幀率不可用</translation>
+        <translation>螢幕錄影路徑已存在，或錄製區域 / 影格率不可用</translation>
     </message>
     <message>
         <source>无法写入录屏文件夹：%1</source>
@@ -3617,7 +3617,7 @@
     </message>
     <message>
         <source>录屏工作进程未响应或意外退出（%1）。请重试；已恢复操作。</source>
-        <translation>螢幕錄影工作處理程序未響應或意外退出（%1）。請重試；已恢復操作。</translation>
+        <translation>螢幕錄影工作處理程序未回應或意外退出（%1）。請重試；已恢復操作。</translation>
     </message>
     <message>
         <source>
@@ -3654,15 +3654,15 @@
     </message>
     <message>
         <source>10 帧/秒，最长边 960 像素，适合简单操作。</source>
-        <translation>10 幀/秒，最長邊 960 畫素，適合簡單操作。</translation>
+        <translation>10 FPS，最長邊 960 畫素，適合簡單操作。</translation>
     </message>
     <message>
         <source>20 帧/秒，最长边 1920 像素，文件可能较大。</source>
-        <translation>20 幀/秒，最長邊 1920 畫素，檔案可能較大。</translation>
+        <translation>20 FPS，最長邊 1920 畫素，檔案可能較大。</translation>
     </message>
     <message>
         <source>15 帧/秒，最长边 1280 像素，兼顾清晰度和体积。</source>
-        <translation>15 幀/秒，最長邊 1280 畫素，兼顧清晰度和體積。</translation>
+        <translation>15 FPS，最長邊 1280 畫素，兼顧清晰度和體積。</translation>
     </message>
     <message>
         <source>鼠标指针</source>
@@ -3706,7 +3706,7 @@
     </message>
     <message>
         <source>20 帧/秒，保持原始尺寸，文件最大。</source>
-        <translation>20 幀/秒，保持原始尺寸，檔案最大。</translation>
+        <translation>20 FPS，保持原始尺寸，檔案最大。</translation>
     </message>
     <message>
         <source>最清晰，文件也最大。选区不超过 1920 × 1080 时按 2 倍尺寸保存，彩色小字和屏幕上一样清楚。</source>
@@ -3714,35 +3714,35 @@
     </message>
     <message>
         <source>帧率</source>
-        <translation>幀率</translation>
+        <translation>影格率</translation>
     </message>
     <message>
         <source>15 帧</source>
-        <translation>15 幀</translation>
+        <translation>15 影格</translation>
     </message>
     <message>
         <source>每秒 15 帧，文件最小，适合文字和简单操作。</source>
-        <translation>每秒 15 幀，檔案最小，適合文字和簡單操作。</translation>
+        <translation>每秒 15 影格，檔案最小，適合文字和簡單操作。</translation>
     </message>
     <message>
         <source>30 帧</source>
-        <translation>30 幀</translation>
+        <translation>30 影格</translation>
     </message>
     <message>
         <source>每秒 30 帧，流畅，适合大多数情况。</source>
-        <translation>每秒 30 幀，流暢，適合大多數情況。</translation>
+        <translation>每秒 30 影格，流暢，適合大多數情況。</translation>
     </message>
     <message>
         <source>60 帧</source>
-        <translation>60 幀</translation>
+        <translation>60 影格</translation>
     </message>
     <message>
         <source>每秒 60 帧，最顺滑，适合游戏、动画和滚动；文件更大，也更吃电脑性能。</source>
-        <translation>每秒 60 幀，最順滑，適合遊戲、動畫和捲動；檔案更大，也更吃電腦效能。</translation>
+        <translation>每秒 60 影格，最順滑，適合遊戲、動畫和捲動；檔案更大，也更吃電腦效能。</translation>
     </message>
     <message>
         <source>%1 帧/秒，随画质</source>
-        <translation>%1 幀/秒，隨畫質</translation>
+        <translation>%1 FPS，隨畫質</translation>
     </message>
     <message>
         <source>鼠标</source>
@@ -3989,7 +3989,7 @@
     <name>ToggleSwitch</name>
     <message>
         <source>自定义</source>
-        <translation>自定義</translation>
+        <translation>自訂</translation>
     </message>
     <message>
         <source>开</source>
@@ -4044,11 +4044,11 @@
     </message>
     <message>
         <source>单击添加节点 · 点击起点闭合 · 双击/回车结束 · 退格撤回 · Esc 取消</source>
-        <translation>單擊新增節點 · 點選起點閉合 · 雙擊/Enter結束 · 退格撤回 · Esc 取消</translation>
+        <translation>按一下新增節點 · 點選起點閉合 · 按兩下/Enter結束 · 退格撤回 · Esc 取消</translation>
     </message>
     <message>
         <source>单击添加节点 · 双击/回车结束，箭头在最后一点 · 退格撤回 · Esc 取消</source>
-        <translation>單擊新增節點 · 雙擊/Enter結束，箭頭在最後一點 · 退格撤回 · Esc 取消</translation>
+        <translation>按一下新增節點 · 按兩下/Enter結束，箭頭在最後一點 · 退格撤回 · Esc 取消</translation>
     </message>
 </context>
 <context>
@@ -4067,15 +4067,15 @@
     </message>
     <message>
         <source>识别文字：拖选区域，或单击窗口 · Esc 取消</source>
-        <translation>辨識文字：拖選區域，或單擊視窗 · Esc 取消</translation>
+        <translation>辨識文字：拖選區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>识别表格：拖选表格区域，或单击窗口 · Esc 取消</source>
-        <translation>辨識表格：拖選表格區域，或單擊視窗 · Esc 取消</translation>
+        <translation>辨識表格：拖選表格區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>截图翻译：拖选区域，或单击窗口 · Esc 取消</source>
-        <translation>截圖翻譯：拖選區域，或單擊視窗 · Esc 取消</translation>
+        <translation>截圖翻譯：拖選區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>全屏的应用挡住了截图，请先退出全屏再截图</source>
@@ -4083,19 +4083,19 @@
     </message>
     <message>
         <source>截图并贴图：拖选区域，或单击窗口 · Esc 取消</source>
-        <translation>截圖並貼圖：拖選區域，或單擊視窗 · Esc 取消</translation>
+        <translation>截圖並貼圖：拖選區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>截图并复制：拖选区域，或单击窗口 · Esc 取消</source>
-        <translation>截圖並複製：拖選區域，或單擊視窗 · Esc 取消</translation>
+        <translation>截圖並複製：拖選區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>录屏：拖选要录的区域，或单击窗口 · Esc 取消</source>
-        <translation>螢幕錄影：拖選要錄的區域，或單擊視窗 · Esc 取消</translation>
+        <translation>螢幕錄影：拖選要錄的區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>长截图：拖选要滚动的区域，或单击窗口 · Esc 取消</source>
-        <translation>長截圖：拖選要捲動的區域，或單擊視窗 · Esc 取消</translation>
+        <translation>長截圖：拖選要捲動的區域，或按一下視窗 · Esc 取消</translation>
     </message>
     <message>
         <source>没有保存之前的画面，可在设置 › 截图里打开</source>
@@ -4414,7 +4414,7 @@
     </message>
     <message>
         <source>已锁定比例 %1 : %2 · 拖动框选</source>
-        <translation>已鎖定比例 %1 : %2 · 拖動框選</translation>
+        <translation>已鎖定比例 %1 : %2 · 拖曳框選</translation>
     </message>
     <message>
         <source>先完成或放弃标注</source>
@@ -4588,7 +4588,7 @@
     </message>
     <message>
         <source>最多可创建 %1 个自定义分组</source>
-        <translation>最多可建立 %1 個自定義分組</translation>
+        <translation>最多可建立 %1 個自訂分組</translation>
     </message>
     <message>
         <source>默认分组不能重命名</source>
@@ -4774,7 +4774,7 @@
     </message>
     <message>
         <source>已新建分组「%1」并移入贴图</source>
-        <translation>已新建分組「%1」並移入貼圖</translation>
+        <translation>已新增分組「%1」並移入貼圖</translation>
     </message>
     <message>
         <source>已移至「%1」</source>
@@ -4794,7 +4794,7 @@
     </message>
     <message>
         <source>新建分组并移入…</source>
-        <translation>新建分組並移入…</translation>
+        <translation>新增分組並移入…</translation>
     </message>
     <message>
         <source>切换当前分组</source>
@@ -5047,11 +5047,11 @@
     </message>
     <message>
         <source>这台电脑没跟上 %1 帧/秒，实际约 %2 帧/秒。下次可以把画质换成“高清”，或选低一档的帧率。</source>
-        <translation>這臺電腦沒跟上 %1 幀/秒，實際約 %2 幀/秒。下次可以把畫質換成「高畫質」，或選低一檔的幀率。</translation>
+        <translation>這臺電腦沒跟上 %1 FPS，實際約 %2 FPS。下次可以把畫質換成「高畫質」，或選低一檔的影格率。</translation>
     </message>
     <message>
         <source>这台电脑没跟上 %1 帧/秒，实际约 %2 帧/秒。下次可以选低一档的帧率。</source>
-        <translation>這臺電腦沒跟上 %1 幀/秒，實際約 %2 幀/秒。下次可以選低一檔的幀率。</translation>
+        <translation>這臺電腦沒跟上 %1 FPS，實際約 %2 FPS。下次可以選低一檔的影格率。</translation>
     </message>
     <message>
         <source>选择录屏保存文件夹</source>
@@ -5113,7 +5113,7 @@
     </message>
     <message>
         <source>%1 × %2 · %3 帧/秒</source>
-        <translation>%1 × %2 · %3 幀/秒</translation>
+        <translation>%1 × %2 · %3 FPS</translation>
     </message>
 </context>
 <context>
@@ -5232,7 +5232,7 @@
     </message>
     <message>
         <source>框选后松开鼠标直接贴到原位置</source>
-        <translation>框選後鬆開滑鼠直接貼到原位置</translation>
+        <translation>框選後放開滑鼠直接貼到原位置</translation>
     </message>
     <message>
         <source>截图并复制</source>
@@ -5240,7 +5240,7 @@
     </message>
     <message>
         <source>框选后松开鼠标直接复制，不出工具条</source>
-        <translation>框選後鬆開滑鼠直接複製，不出工具條</translation>
+        <translation>框選後放開滑鼠直接複製，不出工具條</translation>
     </message>
     <message>
         <source>识别屏幕文字</source>
@@ -5324,7 +5324,7 @@
     </message>
     <message>
         <source>新建并切换到贴图分组「%1」</source>
-        <translation>新建並切換到貼圖分組「%1」</translation>
+        <translation>新增並切換到貼圖分組「%1」</translation>
     </message>
     <message>
         <source>创建新分组并设为当前贴图分组</source>
@@ -5344,7 +5344,7 @@
     </message>
     <message>
         <source>已新建并切换到分组「%1」</source>
-        <translation>已新建並切換到分組「%1」</translation>
+        <translation>已新增並切換到分組「%1」</translation>
     </message>
     <message>
         <source>已显示全部分组（共 %1 张）</source>
@@ -5412,7 +5412,7 @@
     </message>
     <message>
         <source>%1。请检查截图设置里的保存文件夹权限或磁盘空间；如仍异常，请在“设置 › 常规 › 诊断日志”导出 WinShun-diagnostics.zip 发给开发者。</source>
-        <translation>%1。請檢查截圖設定裡的儲存資料夾權限或磁碟空間；如仍異常，請在「設定 › 常規 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者。</translation>
+        <translation>%1。請檢查截圖設定裡的儲存資料夾權限或磁碟空間；如仍異常，請在「設定 › 一般 › 診斷日誌」匯出 WinShun-diagnostics.zip 發給開發者。</translation>
     </message>
     <message>
         <source>没能保存到原文件</source>
@@ -5512,7 +5512,7 @@
     </message>
     <message>
         <source>还没有其他贴图分组，可在贴图右键菜单或截图设置里新建。</source>
-        <translation>還沒有其他貼圖分組，可在貼圖右鍵選單或截圖設定裡新建。</translation>
+        <translation>還沒有其他貼圖分組，可在貼圖右鍵選單或截圖設定裡新增。</translation>
     </message>
     <message>
         <source>已切换到「%1」（%2 张贴图）</source>
@@ -5524,11 +5524,11 @@
     </message>
     <message>
         <source>新建分组并移入贴图</source>
-        <translation>新建分組並移入貼圖</translation>
+        <translation>新增分組並移入貼圖</translation>
     </message>
     <message>
         <source>新建贴图分组</source>
-        <translation>新建貼圖分組</translation>
+        <translation>新增貼圖分組</translation>
     </message>
     <message>
         <source>为新分组命名，当前贴图将移入该分组</source>
@@ -5568,7 +5568,7 @@
     </message>
     <message>
         <source>新建分组…</source>
-        <translation>新建分組…</translation>
+        <translation>新增分組…</translation>
     </message>
     <message>
         <source>重命名当前分组…</source>
@@ -5672,7 +5672,7 @@
     </message>
     <message>
         <source>新建</source>
-        <translation>新建</translation>
+        <translation>新增</translation>
     </message>
     <message>
         <source>其他截图方式</source>

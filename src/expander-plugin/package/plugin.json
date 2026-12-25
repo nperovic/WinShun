@@ -1,27 +1,119 @@
 {
   "manifest": 1,
   "id": "winshun.expander",
-  "name": {"zh": "缩写展开", "en": "Text expander"},
+  "name": {
+    "zh": "缩写展开",
+    "zh_TW": "縮寫展開",
+    "en": "Text expander"
+  },
   "version": "1.1.2",
-  "description": {"zh": "在任何地方打出缩写，再按空格或标点，就换成设好的文字：cmd 变成 command，;addr 变成你的地址。紧接着按退格可以撤回。管理员身份运行的窗口里用不了", "en": "Type an abbreviation anywhere, then a space or punctuation, and it becomes the text you set: cmd becomes command, ;addr your address. Backspace right after takes it back. Not in windows run as administrator"},
+  "description": {
+    "zh": "在任何地方打出缩写，再按空格或标点，就换成设好的文字：cmd 变成 command，;addr 变成你的地址。紧接着按退格可以撤回。管理员身份运行的窗口里用不了",
+    "zh_TW": "在任何地方打出縮寫，再按空格或標點，就換成設好的文字：cmd 變成 command，;addr 變成你的地址。緊接著按退格可以撤回。系統管理員身份執行的視窗裡用不了",
+    "en": "Type an abbreviation anywhere, then a space or punctuation, and it becomes the text you set: cmd becomes command, ;addr your address. Backspace right after takes it back. Not in windows run as administrator"
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",
   "minWinShun": "0.41.0",
-  "runtime": {"mode": "resident", "program": "WinShunExpander.exe", "start": "eager", "sandbox": "normal", "timeoutMs": 1500, "idleExitSec": 0, "memoryMB": 32},
-  "permissions": ["ui"],
-  "commands": [{
-    "id": "expander",
-    "keyword": ["缩写", "expander"],
-    "title": {"zh": "缩写展开", "en": "Text expander"},
-    "description": {"zh": "设好的缩写；暂停、恢复", "en": "The abbreviations set; pause, resume"},
-    "icon": "ph:textbox",
-    "hint": {"zh": "Enter 暂停或恢复", "en": "Enter to pause or resume"}
-  }],
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunExpander.exe",
+    "start": "eager",
+    "sandbox": "normal",
+    "timeoutMs": 1500,
+    "idleExitSec": 0,
+    "memoryMB": 32
+  },
+  "permissions": [
+    "ui"
+  ],
+  "commands": [
+    {
+      "id": "expander",
+      "keyword": [
+        "缩写",
+        "expander"
+      ],
+      "title": {
+        "zh": "缩写展开",
+        "zh_TW": "縮寫展開",
+        "en": "Text expander"
+      },
+      "description": {
+        "zh": "设好的缩写；暂停、恢复",
+        "zh_TW": "設好的縮寫；暫停、恢復",
+        "en": "The abbreviations set; pause, resume"
+      },
+      "icon": "ph:textbox",
+      "hint": {
+        "zh": "Enter 暂停或恢复",
+        "zh_TW": "Enter 暫停或恢復",
+        "en": "Enter to pause or resume"
+      }
+    }
+  ],
   "settings": [
-    {"key": "phrases", "type": "text", "multiline": true, "title": {"zh": "缩写", "en": "Abbreviations"}, "hint": {"zh": "每行一条：缩写 = 换成的文字，如 cmd = command。内容要分几行时，接着往下写（下一行不带“=”）。缩写首字母大写或全大写时，内容跟着变（Btw → By the way）。# 开头的行不算", "en": "One a line: abbreviation = text, such as cmd = command. For text of several lines, go on below (lines without “=”). Typed with a capital first letter or in capitals, the text follows (Btw → By the way). Lines starting with # do not count"}, "default": ""},
-    {"key": "instant", "type": "bool", "title": {"zh": "打完缩写立刻换，不等空格或标点", "en": "Expand as soon as it is typed, without a space or punctuation"}, "hint": {"zh": "适合以 ; 之类符号开头、不会是别的词一部分的缩写，如 ;sig", "en": "For abbreviations that start with a sign such as ; and are part of no other word, such as ;sig"}, "default": false},
-    {"key": "dropSpace", "type": "bool", "title": {"zh": "用空格触发时，不打出这个空格", "en": "Do not type the space that triggers an expansion"}, "hint": {"zh": "a 加空格换成内容，后面不带空格。回车、Tab 和标点照常打出；刚换完按退格，照样换回原来打的字。“打完缩写立刻换”开着时本来就没有空格", "en": "The abbreviation and a space become the text, with no space after it. Enter, Tab and punctuation are typed as usual; Backspace right after still gives back what was typed. With \"as soon as it is typed\" on, there is no space anyway"}, "default": false},
-    {"key": "exclude", "type": "text", "title": {"zh": "这些程序里不展开", "en": "Not in these programs"}, "hint": {"zh": "程序名用分号隔开，例如 code.exe;mstsc.exe", "en": "Program names separated by semicolons, e.g. code.exe;mstsc.exe"}, "default": ""}
+    {
+      "key": "phrases",
+      "type": "text",
+      "multiline": true,
+      "title": {
+        "zh": "缩写",
+        "zh_TW": "縮寫",
+        "en": "Abbreviations"
+      },
+      "hint": {
+        "zh": "每行一条：缩写 = 换成的文字，如 cmd = command。内容要分几行时，接着往下写（下一行不带“=”）。缩写首字母大写或全大写时，内容跟着变（Btw → By the way）。# 开头的行不算",
+        "zh_TW": "每行一條：縮寫 = 換成的文字，如 cmd = command。內容要分幾行時，接著往下寫（下一行不帶「=」）。縮寫首字母大寫或全大寫時，內容跟著變（Btw → By the way）。# 開頭的行不算",
+        "en": "One a line: abbreviation = text, such as cmd = command. For text of several lines, go on below (lines without “=”). Typed with a capital first letter or in capitals, the text follows (Btw → By the way). Lines starting with # do not count"
+      },
+      "default": ""
+    },
+    {
+      "key": "instant",
+      "type": "bool",
+      "title": {
+        "zh": "打完缩写立刻换，不等空格或标点",
+        "zh_TW": "打完縮寫立刻換，不等空格或標點",
+        "en": "Expand as soon as it is typed, without a space or punctuation"
+      },
+      "hint": {
+        "zh": "适合以 ; 之类符号开头、不会是别的词一部分的缩写，如 ;sig",
+        "zh_TW": "適合以 ; 之類符號開頭、不會是別的詞一部分的縮寫，如 ;sig",
+        "en": "For abbreviations that start with a sign such as ; and are part of no other word, such as ;sig"
+      },
+      "default": false
+    },
+    {
+      "key": "dropSpace",
+      "type": "bool",
+      "title": {
+        "zh": "用空格触发时，不打出这个空格",
+        "zh_TW": "用空格觸發時，不打出這個空格",
+        "en": "Do not type the space that triggers an expansion"
+      },
+      "hint": {
+        "zh": "a 加空格换成内容，后面不带空格。回车、Tab 和标点照常打出；刚换完按退格，照样换回原来打的字。“打完缩写立刻换”开着时本来就没有空格",
+        "zh_TW": "a 加空格換成內容，後面不帶空格。Enter、Tab 和標點照常打出；剛換完按退格，照樣換回原來打的字。「打完縮寫立刻換」開著時本來就沒有空格",
+        "en": "The abbreviation and a space become the text, with no space after it. Enter, Tab and punctuation are typed as usual; Backspace right after still gives back what was typed. With \"as soon as it is typed\" on, there is no space anyway"
+      },
+      "default": false
+    },
+    {
+      "key": "exclude",
+      "type": "text",
+      "title": {
+        "zh": "这些程序里不展开",
+        "zh_TW": "這些程式裡不展開",
+        "en": "Not in these programs"
+      },
+      "hint": {
+        "zh": "程序名用分号隔开，例如 code.exe;mstsc.exe",
+        "zh_TW": "程式名用分號隔開，例如 code.exe;mstsc.exe",
+        "en": "Program names separated by semicolons, e.g. code.exe;mstsc.exe"
+      },
+      "default": ""
+    }
   ]
 }

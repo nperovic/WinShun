@@ -1,95 +1,669 @@
 {
   "manifest": 1,
   "id": "winshun.translate",
-  "name": {"zh": "翻译", "en": "Translate"},
+  "name": {
+    "zh": "翻译",
+    "zh_TW": "翻譯",
+    "en": "Translate"
+  },
   "version": "2.14.1",
-  "description": {"zh": "tr 翻译、dict 离线英语、中文和日语词典及在线英语查词、aidict AI 释义。支持百度翻译、DeepL、微软翻译，智谱 GLM、硅基流动、本地模型和 OpenAI 兼容服务", "en": "tr translates text, dict looks up offline English, Chinese and Japanese dictionaries and can query an online English dictionary, and aidict explains words with AI"},
+  "description": {
+    "zh": "tr 翻译、dict 离线英语、中文和日语词典及在线英语查词、aidict AI 释义。支持百度翻译、DeepL、微软翻译，智谱 GLM、硅基流动、本地模型和 OpenAI 兼容服务",
+    "zh_TW": "tr 翻譯、dict 離線英語、中文和日語詞典及線上英語查詞、aidict AI 釋義。支援百度翻譯、DeepL、微軟翻譯，智譜 GLM、矽基流動、本機模型和 OpenAI 相容服務",
+    "en": "tr translates text, dict looks up offline English, Chinese and Japanese dictionaries and can query an online English dictionary, and aidict explains words with AI"
+  },
   "author": "LingCore",
   "homepage": "https://github.com/LingCore/WinShun",
   "license": "MIT",
   "minWinShun": "0.17.0",
-  "runtime": {"mode": "resident", "program": "WinShunTranslate.exe", "timeoutMs": 10000, "idleExitSec": 900, "debounceMs": 100},
-  "permissions": ["network"],
-  "translate": "tr",
-  "commands": [{
-    "id": "tr",
-    "keyword": ["tr", "fy"],
-    "title": {"zh": "翻译", "en": "Translate"},
-    "description": {"zh": "自动判断中英方向；可用 :en、:zh、:ja、:ko、:fr、:de、:es、:ru 等前缀指定目标语言", "en": "Auto-detects Chinese/English direction; use prefixes such as :en, :zh, :ja, :ko, :fr, :de, :es or :ru to choose a target"},
-    "icon": "glyph:U+E8C1",
-    "shortcutTakesSelection": true,
-    "hint": {"zh": "要翻译的句子", "en": "a sentence to translate"},
-    "ai": {"description": "Translate a sentence with the user's configured translation service (an online API or the local model on this computer; the local model also stands in while the service's key is missing): Chinese to English, other languages to Chinese. The first item's title is the translation; when no service or key is set up the item says so."}
-  }, {
-    "id": "dict",
-    "keyword": ["dict", "词典"],
-    "title": {"zh": "词典", "en": "Dictionary"},
-    "description": {"zh": "查本地词库：英语、中文（拼音和英文释义）、日语；英语支持英汉、英英和在线释义偏好", "en": "Looks up local dictionaries: English, Chinese (pinyin and English meanings) and Japanese; bilingual and online definitions for English are configurable"},
-    "icon": "glyph:U+E8C1",
-    "shortcutTakesSelection": true,
-    "wordLookup": true,
-    "hint": {"zh": "要查的单词", "en": "a word to look up"}
-  }, {
-    "id": "aidict",
-    "keyword": ["aidict", "dictai", "AI释义"],
-    "title": {"zh": "AI 释义", "en": "AI explanation"},
-    "description": {"zh": "用已配置的通用模型解释词义、语境、用法和例句", "en": "Explain meaning, context, usage and examples with the configured general model"},
-    "icon": "glyph:U+E8C1",
-    "shortcutTakesSelection": true,
-    "hint": {"zh": "要解释的单词或短语", "en": "a word or phrase to explain"}
-  }, {
-    "id": "dictol",
-    "keyword": ["dictol", "在线词典"],
-    "title": {"zh": "在线英语词典", "en": "Online English dictionary"},
-    "description": {"zh": "直接查询在线英语释义", "en": "Look up an online English definition directly"},
-    "icon": "glyph:U+E8C1",
-    "shortcutTakesSelection": true,
-    "hint": {"zh": "要查的英语单词", "en": "an English word to look up"}
-  }],
-  "settings": [
-    {"key": "showChinese", "type": "bool", "title": {"zh": "显示英汉释义", "en": "Show English–Chinese definitions"}, "default": true},
-    {"key": "showEnglish", "type": "bool", "title": {"zh": "显示英英释义", "en": "Show English definitions"}, "default": true},
-    {"key": "autoOnline", "type": "bool", "title": {"zh": "自动补充在线释义", "en": "Automatically add online definitions"}, "default": false},
-    {"key": "dictionaryRows", "type": "choice", "title": {"zh": "每个来源显示的释义数", "en": "Definitions per source"}, "options": [
-      {"value": 2, "title": {"zh": "精简（2）", "en": "Compact (2)"}},
-      {"value": 5, "title": {"zh": "标准（5）", "en": "Standard (5)"}},
-      {"value": 8, "title": {"zh": "更多（8）", "en": "More (8)"}}
-    ], "default": 5},
-    {"key": "provider", "type": "choice", "title": {"zh": "翻译服务", "en": "Service"}, "options": [
-      {"value": "zhipu", "title": {"zh": "智谱 GLM（免费模型，注册拿密钥）", "en": "Zhipu GLM (free model, sign up for a key)"}},
-      {"value": "siliconflow", "title": {"zh": "硅基流动（免费的混元翻译模型，注册拿密钥）", "en": "SiliconFlow (free Hunyuan-MT model, sign up for a key)"}},
-      {"value": "local", "title": {"zh": "本地模型（离线免费，用“本地模型”插件）", "en": "Local model (offline and free, with the Local models plugin)"}},
-      {"value": "baidu", "title": {"zh": "百度翻译（机器翻译，填 APP ID 和密钥）", "en": "Baidu Translate (machine translation, APP ID & key)"}},
-      {"value": "deepl", "title": {"zh": "DeepL（机器翻译）", "en": "DeepL (machine translation)"}},
-      {"value": "microsoft", "title": {"zh": "微软翻译（机器翻译）", "en": "Microsoft Translator (machine translation)"}},
-      {"value": "openai", "title": {"zh": "OpenAI 兼容", "en": "OpenAI-compatible"}},
-      {"value": "deepseek", "title": "DeepSeek"},
-      {"value": "doubao", "title": {"zh": "豆包 / 火山方舟", "en": "Doubao / Volcengine Ark"}},
-      {"value": "hunyuan", "title": {"zh": "腾讯混元", "en": "Tencent Hunyuan"}},
-      {"value": "none", "title": {"zh": "不用（不联网）", "en": "None (nothing goes online)"}}
-    ], "default": "zhipu"},
-    {"key": "baiduAppId", "type": "text", "showWhen": {"provider": ["baidu"]}, "title": {"zh": "百度翻译 APP ID", "en": "Baidu Translate APP ID"}, "hint": {"zh": "在 fanyi-api.baidu.com 开通“通用翻译 API”，从管理控制台“开发者信息”复制 APP ID 填到这里", "en": "Enable General Translation API at fanyi-api.baidu.com and paste the APP ID from Developer Info here"}, "default": ""},
-    {"key": "baiduKey", "type": "password", "showWhen": {"provider": ["baidu"]}, "title": {"zh": "百度翻译密钥", "en": "Baidu Translate key"}, "hint": {"zh": "同一页里的密钥，粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste the key from the same page here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "zhipuKey", "type": "password", "showWhen": {"provider": ["zhipu"]}, "title": {"zh": "智谱 API 密钥", "en": "Zhipu API key"}, "hint": {"zh": "在 open.bigmodel.cn 免费注册，到“API Keys”新建一个，复制后粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Sign up free at open.bigmodel.cn, create one under API Keys, paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "siliconflowKey", "type": "password", "showWhen": {"provider": ["siliconflow"]}, "title": {"zh": "硅基流动 API 密钥", "en": "SiliconFlow API key"}, "hint": {"zh": "在 cloud.siliconflow.cn 免费注册，到“API 密钥”新建一个，复制后粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Sign up free at cloud.siliconflow.cn, create one under API keys, paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "deeplKey", "type": "password", "showWhen": {"provider": ["deepl"]}, "title": {"zh": "DeepL 密钥", "en": "DeepL key"}, "hint": {"zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "microsoftKey", "type": "password", "showWhen": {"provider": ["microsoft"]}, "title": {"zh": "微软翻译密钥", "en": "Microsoft Translator key"}, "hint": {"zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "openaiKey", "type": "password", "showWhen": {"provider": ["openai"]}, "title": {"zh": "OpenAI 兼容服务密钥", "en": "OpenAI-compatible key"}, "hint": {"zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "deepseekKey", "type": "password", "showWhen": {"provider": ["deepseek"]}, "title": {"zh": "DeepSeek 密钥", "en": "DeepSeek key"}, "hint": {"zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "doubaoKey", "type": "password", "showWhen": {"provider": ["doubao"]}, "title": {"zh": "豆包 / 方舟密钥", "en": "Doubao / Ark key"}, "hint": {"zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "hunyuanKey", "type": "password", "showWhen": {"provider": ["hunyuan"]}, "title": {"zh": "混元密钥", "en": "Hunyuan key"}, "hint": {"zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）", "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"}},
-    {"key": "endpoint", "type": "text", "showWhen": {"provider": ["openai"]}, "title": {"zh": "接口地址", "en": "Endpoint"}, "hint": {"zh": "留空用 OpenAI 官方地址；其他接口填到 /v1 等路径为止。Ollama、LM Studio 等本机服务填 http://127.0.0.1:端口/v1，不用密钥", "en": "Empty for OpenAI's own; another API up to its /v1 (or similar) path. Ollama, LM Studio and other services on this computer: http://127.0.0.1:port/v1, no key needed"}, "default": ""},
-    {"key": "model", "type": "text", "showWhen": {"provider": ["zhipu", "siliconflow", "openai", "deepseek", "doubao", "hunyuan"]}, "title": {"zh": "模型", "en": "Model"}, "hint": {"zh": "一般不用填：空着就用这个服务的默认模型（智谱、硅基流动的默认模型免费）。只有豆包 / 方舟必须填已开通的模型或推理接入点 ID。换了服务连不上时，先把这里清空", "en": "Usually left empty: the service's default model (free on Zhipu and SiliconFlow). Only Doubao / Ark needs your enabled model or endpoint ID. If another service cannot connect after a change, empty this first"}, "default": ""},
-    {"key": "extraBody", "type": "text", "showWhen": {"provider": ["openai"]}, "title": {"zh": "额外请求参数", "en": "Extra request fields"}, "hint": {"zh": "一般不用填：已默认让模型不先思考，接口不认时自动去掉。要自己指定时填一个 JSON 对象，原样并入请求，如 {\"reasoning_effort\":\"low\"}", "en": "Usually left empty: the model is already asked not to think first, and that is dropped by itself when the API refuses it. To set your own, a JSON object merged into the request as it is, e.g. {\"reasoning_effort\":\"low\"}"}, "default": ""},
-    {"key": "region", "type": "text", "showWhen": {"provider": ["microsoft"]}, "title": {"zh": "微软资源区域", "en": "Microsoft resource region"}, "hint": {"zh": "资源需要时填写，如 eastasia", "en": "When the resource requires one, e.g. eastasia"}, "default": ""},
-    {"key": "target", "type": "choice", "title": {"zh": "译成", "en": "Target"}, "options": [
-      {"value": "auto", "title": {"zh": "自动（中⇄英）", "en": "Auto (zh ⇄ en)"}},
-      {"value": "zh", "title": {"zh": "中文", "en": "Chinese"}},
-      {"value": "en", "title": {"zh": "英文", "en": "English"}},
-      {"value": "ja", "title": {"zh": "日文", "en": "Japanese"}}
-    ], "default": "auto"},
-    {"key": "style", "type": "text", "multiline": true, "showWhen": {"provider": ["zhipu", "openai", "deepseek", "doubao", "hunyuan"]}, "title": {"zh": "翻译风格", "en": "Translation style"}, "hint": {"zh": "一般不用填。想让译文有特定的风格或规则时，用一两句话写在这里，比如“口语化，像聊天”“专业术语和人名保持原文”“正式书面语”。会加在翻译指令后面，每次翻译都带上；不会改变译文的返回格式，也不影响 AI 释义。百度翻译、DeepL、微软翻译和只会翻译的模型（硅基流动的混元翻译、本地模型）不支持", "en": "Usually left empty. To give the translation a style or rules, write a sentence or two here, e.g. \"casual, like a chat\", \"keep technical terms and names as they are\", \"formal written language\". It is added to the translation instruction on every request; it does not change the reply format and AI explanations ignore it. Baidu Translate, DeepL, Microsoft Translator and translation-only models (SiliconFlow's Hunyuan-MT, the local models) do not support it"}, "default": ""},
-    {"key": "apiKey", "type": "password", "showWhen": {"provider": ["deepl", "microsoft", "openai", "deepseek", "doubao", "hunyuan"]}, "title": {"zh": "旧版共用密钥", "en": "Shared key (older versions)"}, "hint": {"zh": "所选服务没填自己的密钥时用它；各服务的密钥填好后可以清空", "en": "Used by a service without its own key; clear it once each service has its own"}}
+  "runtime": {
+    "mode": "resident",
+    "program": "WinShunTranslate.exe",
+    "timeoutMs": 10000,
+    "idleExitSec": 900,
+    "debounceMs": 100
+  },
+  "permissions": [
+    "network"
   ],
-  "ai": {"expose": true}
+  "translate": "tr",
+  "commands": [
+    {
+      "id": "tr",
+      "keyword": [
+        "tr",
+        "fy"
+      ],
+      "title": {
+        "zh": "翻译",
+        "zh_TW": "翻譯",
+        "en": "Translate"
+      },
+      "description": {
+        "zh": "自动判断中英方向；可用 :en、:zh、:ja、:ko、:fr、:de、:es、:ru 等前缀指定目标语言",
+        "zh_TW": "自動判斷中英方向；可用 :en、:zh、:ja、:ko、:fr、:de、:es、:ru 等字首指定目標語言",
+        "en": "Auto-detects Chinese/English direction; use prefixes such as :en, :zh, :ja, :ko, :fr, :de, :es or :ru to choose a target"
+      },
+      "icon": "glyph:U+E8C1",
+      "shortcutTakesSelection": true,
+      "hint": {
+        "zh": "要翻译的句子",
+        "zh_TW": "要翻譯的句子",
+        "en": "a sentence to translate"
+      },
+      "ai": {
+        "description": "Translate a sentence with the user's configured translation service (an online API or the local model on this computer; the local model also stands in while the service's key is missing): Chinese to English, other languages to Chinese. The first item's title is the translation; when no service or key is set up the item says so."
+      }
+    },
+    {
+      "id": "dict",
+      "keyword": [
+        "dict",
+        "词典"
+      ],
+      "title": {
+        "zh": "词典",
+        "zh_TW": "詞典",
+        "en": "Dictionary"
+      },
+      "description": {
+        "zh": "查本地词库：英语、中文（拼音和英文释义）、日语；英语支持英汉、英英和在线释义偏好",
+        "zh_TW": "查本地詞庫：英語、中文（拼音和英文釋義）、日語；英語支援英漢、英英和線上釋義偏好",
+        "en": "Looks up local dictionaries: English, Chinese (pinyin and English meanings) and Japanese; bilingual and online definitions for English are configurable"
+      },
+      "icon": "glyph:U+E8C1",
+      "shortcutTakesSelection": true,
+      "wordLookup": true,
+      "hint": {
+        "zh": "要查的单词",
+        "zh_TW": "要查的單詞",
+        "en": "a word to look up"
+      }
+    },
+    {
+      "id": "aidict",
+      "keyword": [
+        "aidict",
+        "dictai",
+        "AI释义"
+      ],
+      "title": {
+        "zh": "AI 释义",
+        "zh_TW": "AI 釋義",
+        "en": "AI explanation"
+      },
+      "description": {
+        "zh": "用已配置的通用模型解释词义、语境、用法和例句",
+        "zh_TW": "用已配置的通用模型解釋詞義、語境、用法和例句",
+        "en": "Explain meaning, context, usage and examples with the configured general model"
+      },
+      "icon": "glyph:U+E8C1",
+      "shortcutTakesSelection": true,
+      "hint": {
+        "zh": "要解释的单词或短语",
+        "zh_TW": "要解釋的單詞或短語",
+        "en": "a word or phrase to explain"
+      }
+    },
+    {
+      "id": "dictol",
+      "keyword": [
+        "dictol",
+        "在线词典"
+      ],
+      "title": {
+        "zh": "在线英语词典",
+        "zh_TW": "線上英語詞典",
+        "en": "Online English dictionary"
+      },
+      "description": {
+        "zh": "直接查询在线英语释义",
+        "zh_TW": "直接查詢線上英語釋義",
+        "en": "Look up an online English definition directly"
+      },
+      "icon": "glyph:U+E8C1",
+      "shortcutTakesSelection": true,
+      "hint": {
+        "zh": "要查的英语单词",
+        "zh_TW": "要查的英語單詞",
+        "en": "an English word to look up"
+      }
+    }
+  ],
+  "settings": [
+    {
+      "key": "showChinese",
+      "type": "bool",
+      "title": {
+        "zh": "显示英汉释义",
+        "zh_TW": "顯示英漢釋義",
+        "en": "Show English–Chinese definitions"
+      },
+      "default": true
+    },
+    {
+      "key": "showEnglish",
+      "type": "bool",
+      "title": {
+        "zh": "显示英英释义",
+        "zh_TW": "顯示英英釋義",
+        "en": "Show English definitions"
+      },
+      "default": true
+    },
+    {
+      "key": "autoOnline",
+      "type": "bool",
+      "title": {
+        "zh": "自动补充在线释义",
+        "zh_TW": "自動補充線上釋義",
+        "en": "Automatically add online definitions"
+      },
+      "default": false
+    },
+    {
+      "key": "dictionaryRows",
+      "type": "choice",
+      "title": {
+        "zh": "每个来源显示的释义数",
+        "zh_TW": "每個來源顯示的釋義數",
+        "en": "Definitions per source"
+      },
+      "options": [
+        {
+          "value": 2,
+          "title": {
+            "zh": "精简（2）",
+            "zh_TW": "精簡（2）",
+            "en": "Compact (2)"
+          }
+        },
+        {
+          "value": 5,
+          "title": {
+            "zh": "标准（5）",
+            "zh_TW": "標準（5）",
+            "en": "Standard (5)"
+          }
+        },
+        {
+          "value": 8,
+          "title": {
+            "zh": "更多（8）",
+            "zh_TW": "更多（8）",
+            "en": "More (8)"
+          }
+        }
+      ],
+      "default": 5
+    },
+    {
+      "key": "provider",
+      "type": "choice",
+      "title": {
+        "zh": "翻译服务",
+        "zh_TW": "翻譯服務",
+        "en": "Service"
+      },
+      "options": [
+        {
+          "value": "zhipu",
+          "title": {
+            "zh": "智谱 GLM（免费模型，注册拿密钥）",
+            "zh_TW": "智譜 GLM（免費模型，註冊拿金鑰）",
+            "en": "Zhipu GLM (free model, sign up for a key)"
+          }
+        },
+        {
+          "value": "siliconflow",
+          "title": {
+            "zh": "硅基流动（免费的混元翻译模型，注册拿密钥）",
+            "zh_TW": "矽基流動（免費的混元翻譯模型，註冊拿金鑰）",
+            "en": "SiliconFlow (free Hunyuan-MT model, sign up for a key)"
+          }
+        },
+        {
+          "value": "local",
+          "title": {
+            "zh": "本地模型（离线免费，用“本地模型”插件）",
+            "zh_TW": "本機模型（離線免費，用「本機模型」外掛）",
+            "en": "Local model (offline and free, with the Local models plugin)"
+          }
+        },
+        {
+          "value": "baidu",
+          "title": {
+            "zh": "百度翻译（机器翻译，填 APP ID 和密钥）",
+            "zh_TW": "百度翻譯（機器翻譯，填 APP ID 和金鑰）",
+            "en": "Baidu Translate (machine translation, APP ID & key)"
+          }
+        },
+        {
+          "value": "deepl",
+          "title": {
+            "zh": "DeepL（机器翻译）",
+            "zh_TW": "DeepL（機器翻譯）",
+            "en": "DeepL (machine translation)"
+          }
+        },
+        {
+          "value": "microsoft",
+          "title": {
+            "zh": "微软翻译（机器翻译）",
+            "zh_TW": "微軟翻譯（機器翻譯）",
+            "en": "Microsoft Translator (machine translation)"
+          }
+        },
+        {
+          "value": "openai",
+          "title": {
+            "zh": "OpenAI 兼容",
+            "zh_TW": "OpenAI 相容",
+            "en": "OpenAI-compatible"
+          }
+        },
+        {
+          "value": "deepseek",
+          "title": "DeepSeek"
+        },
+        {
+          "value": "doubao",
+          "title": {
+            "zh": "豆包 / 火山方舟",
+            "zh_TW": "豆包 / 火山方舟",
+            "en": "Doubao / Volcengine Ark"
+          }
+        },
+        {
+          "value": "hunyuan",
+          "title": {
+            "zh": "腾讯混元",
+            "zh_TW": "騰訊混元",
+            "en": "Tencent Hunyuan"
+          }
+        },
+        {
+          "value": "none",
+          "title": {
+            "zh": "不用（不联网）",
+            "zh_TW": "不用（不聯網）",
+            "en": "None (nothing goes online)"
+          }
+        }
+      ],
+      "default": "zhipu"
+    },
+    {
+      "key": "baiduAppId",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "baidu"
+        ]
+      },
+      "title": {
+        "zh": "百度翻译 APP ID",
+        "zh_TW": "百度翻譯 APP ID",
+        "en": "Baidu Translate APP ID"
+      },
+      "hint": {
+        "zh": "在 fanyi-api.baidu.com 开通“通用翻译 API”，从管理控制台“开发者信息”复制 APP ID 填到这里",
+        "zh_TW": "在 fanyi-api.baidu.com 開通「通用翻譯 API」，從管理控制檯「開發者資訊」複製 APP ID 填到這裡",
+        "en": "Enable General Translation API at fanyi-api.baidu.com and paste the APP ID from Developer Info here"
+      },
+      "default": ""
+    },
+    {
+      "key": "baiduKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "baidu"
+        ]
+      },
+      "title": {
+        "zh": "百度翻译密钥",
+        "zh_TW": "百度翻譯金鑰",
+        "en": "Baidu Translate key"
+      },
+      "hint": {
+        "zh": "同一页里的密钥，粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "同一頁裡的金鑰，貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste the key from the same page here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "zhipuKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "zhipu"
+        ]
+      },
+      "title": {
+        "zh": "智谱 API 密钥",
+        "zh_TW": "智譜 API 金鑰",
+        "en": "Zhipu API key"
+      },
+      "hint": {
+        "zh": "在 open.bigmodel.cn 免费注册，到“API Keys”新建一个，复制后粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "在 open.bigmodel.cn 免費註冊，到「API Keys」新增一個，複製後貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Sign up free at open.bigmodel.cn, create one under API Keys, paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "siliconflowKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "siliconflow"
+        ]
+      },
+      "title": {
+        "zh": "硅基流动 API 密钥",
+        "zh_TW": "矽基流動 API 金鑰",
+        "en": "SiliconFlow API key"
+      },
+      "hint": {
+        "zh": "在 cloud.siliconflow.cn 免费注册，到“API 密钥”新建一个，复制后粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "在 cloud.siliconflow.cn 免費註冊，到「API 金鑰」新增一個，複製後貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Sign up free at cloud.siliconflow.cn, create one under API keys, paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "deeplKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "deepl"
+        ]
+      },
+      "title": {
+        "zh": "DeepL 密钥",
+        "zh_TW": "DeepL 金鑰",
+        "en": "DeepL key"
+      },
+      "hint": {
+        "zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "microsoftKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "microsoft"
+        ]
+      },
+      "title": {
+        "zh": "微软翻译密钥",
+        "zh_TW": "微軟翻譯金鑰",
+        "en": "Microsoft Translator key"
+      },
+      "hint": {
+        "zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "openaiKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "openai"
+        ]
+      },
+      "title": {
+        "zh": "OpenAI 兼容服务密钥",
+        "zh_TW": "OpenAI 相容服務金鑰",
+        "en": "OpenAI-compatible key"
+      },
+      "hint": {
+        "zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "deepseekKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "deepseek"
+        ]
+      },
+      "title": {
+        "zh": "DeepSeek 密钥",
+        "zh_TW": "DeepSeek 金鑰",
+        "en": "DeepSeek key"
+      },
+      "hint": {
+        "zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "doubaoKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "doubao"
+        ]
+      },
+      "title": {
+        "zh": "豆包 / 方舟密钥",
+        "zh_TW": "豆包 / 方舟金鑰",
+        "en": "Doubao / Ark key"
+      },
+      "hint": {
+        "zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "hunyuanKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "hunyuan"
+        ]
+      },
+      "title": {
+        "zh": "混元密钥",
+        "zh_TW": "混元金鑰",
+        "en": "Hunyuan key"
+      },
+      "hint": {
+        "zh": "粘贴到这里，按 Enter 保存（存在 Windows 凭据管理器里）",
+        "zh_TW": "貼上到這裡，按 Enter 儲存（存在 Windows 認證管理員裡）",
+        "en": "Paste it here and press Enter to save (kept in Windows Credential Manager)"
+      }
+    },
+    {
+      "key": "endpoint",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "openai"
+        ]
+      },
+      "title": {
+        "zh": "接口地址",
+        "zh_TW": "介面地址",
+        "en": "Endpoint"
+      },
+      "hint": {
+        "zh": "留空用 OpenAI 官方地址；其他接口填到 /v1 等路径为止。Ollama、LM Studio 等本机服务填 http://127.0.0.1:端口/v1，不用密钥",
+        "zh_TW": "留空用 OpenAI 官方地址；其他介面填到 /v1 等路徑為止。Ollama、LM Studio 等本機服務填 http://127.0.0.1:端口/v1，不用金鑰",
+        "en": "Empty for OpenAI's own; another API up to its /v1 (or similar) path. Ollama, LM Studio and other services on this computer: http://127.0.0.1:port/v1, no key needed"
+      },
+      "default": ""
+    },
+    {
+      "key": "model",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "zhipu",
+          "siliconflow",
+          "openai",
+          "deepseek",
+          "doubao",
+          "hunyuan"
+        ]
+      },
+      "title": {
+        "zh": "模型",
+        "zh_TW": "模型",
+        "en": "Model"
+      },
+      "hint": {
+        "zh": "一般不用填：空着就用这个服务的默认模型（智谱、硅基流动的默认模型免费）。只有豆包 / 方舟必须填已开通的模型或推理接入点 ID。换了服务连不上时，先把这里清空",
+        "zh_TW": "一般不用填：空著就用這個服務的預設模型（智譜、矽基流動的預設模型免費）。只有豆包 / 方舟必須填已開通的模型或推理接入點 ID。換了服務連不上時，先把這裡清空",
+        "en": "Usually left empty: the service's default model (free on Zhipu and SiliconFlow). Only Doubao / Ark needs your enabled model or endpoint ID. If another service cannot connect after a change, empty this first"
+      },
+      "default": ""
+    },
+    {
+      "key": "extraBody",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "openai"
+        ]
+      },
+      "title": {
+        "zh": "额外请求参数",
+        "zh_TW": "額外請求引數",
+        "en": "Extra request fields"
+      },
+      "hint": {
+        "zh": "一般不用填：已默认让模型不先思考，接口不认时自动去掉。要自己指定时填一个 JSON 对象，原样并入请求，如 {\"reasoning_effort\":\"low\"}",
+        "zh_TW": "一般不用填：已預設讓模型不先思考，介面不認時自動去掉。要自己指定時填一個 JSON 物件，原樣併入請求，如 {\"reasoning_effort\":\"low\"}",
+        "en": "Usually left empty: the model is already asked not to think first, and that is dropped by itself when the API refuses it. To set your own, a JSON object merged into the request as it is, e.g. {\"reasoning_effort\":\"low\"}"
+      },
+      "default": ""
+    },
+    {
+      "key": "region",
+      "type": "text",
+      "showWhen": {
+        "provider": [
+          "microsoft"
+        ]
+      },
+      "title": {
+        "zh": "微软资源区域",
+        "zh_TW": "微軟資源區域",
+        "en": "Microsoft resource region"
+      },
+      "hint": {
+        "zh": "资源需要时填写，如 eastasia",
+        "zh_TW": "資源需要時填寫，如 eastasia",
+        "en": "When the resource requires one, e.g. eastasia"
+      },
+      "default": ""
+    },
+    {
+      "key": "target",
+      "type": "choice",
+      "title": {
+        "zh": "译成",
+        "zh_TW": "譯成",
+        "en": "Target"
+      },
+      "options": [
+        {
+          "value": "auto",
+          "title": {
+            "zh": "自动（中⇄英）",
+            "zh_TW": "自動（中⇄英）",
+            "en": "Auto (zh ⇄ en)"
+          }
+        },
+        {
+          "value": "zh",
+          "title": {
+            "zh": "中文",
+            "zh_TW": "中文",
+            "en": "Chinese"
+          }
+        },
+        {
+          "value": "en",
+          "title": {
+            "zh": "英文",
+            "zh_TW": "英文",
+            "en": "English"
+          }
+        },
+        {
+          "value": "ja",
+          "title": {
+            "zh": "日文",
+            "zh_TW": "日文",
+            "en": "Japanese"
+          }
+        }
+      ],
+      "default": "auto"
+    },
+    {
+      "key": "style",
+      "type": "text",
+      "multiline": true,
+      "showWhen": {
+        "provider": [
+          "zhipu",
+          "openai",
+          "deepseek",
+          "doubao",
+          "hunyuan"
+        ]
+      },
+      "title": {
+        "zh": "翻译风格",
+        "zh_TW": "翻譯風格",
+        "en": "Translation style"
+      },
+      "hint": {
+        "zh": "一般不用填。想让译文有特定的风格或规则时，用一两句话写在这里，比如“口语化，像聊天”“专业术语和人名保持原文”“正式书面语”。会加在翻译指令后面，每次翻译都带上；不会改变译文的返回格式，也不影响 AI 释义。百度翻译、DeepL、微软翻译和只会翻译的模型（硅基流动的混元翻译、本地模型）不支持",
+        "zh_TW": "一般不用填。想讓譯文有特定的風格或規則時，用一兩句話寫在這裡，比如「口語化，像聊天」「專業術語和人名保持原文」「正式書面語」。會加在翻譯指令後面，每次翻譯都帶上；不會改變譯文的返回格式，也不影響 AI 釋義。百度翻譯、DeepL、微軟翻譯和只會翻譯的模型（矽基流動的混元翻譯、本機模型）不支援",
+        "en": "Usually left empty. To give the translation a style or rules, write a sentence or two here, e.g. \"casual, like a chat\", \"keep technical terms and names as they are\", \"formal written language\". It is added to the translation instruction on every request; it does not change the reply format and AI explanations ignore it. Baidu Translate, DeepL, Microsoft Translator and translation-only models (SiliconFlow's Hunyuan-MT, the local models) do not support it"
+      },
+      "default": ""
+    },
+    {
+      "key": "apiKey",
+      "type": "password",
+      "showWhen": {
+        "provider": [
+          "deepl",
+          "microsoft",
+          "openai",
+          "deepseek",
+          "doubao",
+          "hunyuan"
+        ]
+      },
+      "title": {
+        "zh": "旧版共用密钥",
+        "zh_TW": "舊版共用金鑰",
+        "en": "Shared key (older versions)"
+      },
+      "hint": {
+        "zh": "所选服务没填自己的密钥时用它；各服务的密钥填好后可以清空",
+        "zh_TW": "所選服務沒填自己的金鑰時用它；各服務的金鑰填好後可以清空",
+        "en": "Used by a service without its own key; clear it once each service has its own"
+      }
+    }
+  ],
+  "ai": {
+    "expose": true
+  }
 }
